@@ -1,0 +1,149 @@
+[
+ {
+  "id_ciego": "X022",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien el árbol, lo ubica en ATAM y prioriza por importancia y dificultad, pero omite el nivel de refinamientos y el ejemplo salta del atributo al escenario."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 0,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Niega que ADD 3.0 sea un término reconocido y lo inventa como registro de decisiones; no describe el método de Cervantes y Kazman ni sus drivers ni sus pasos."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y los tres viewtypes correctos y caracterizados, pero no explica la relación viewtype, estilo y vista ni da estilos o un sistema de ejemplo."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Define el escenario, enumera las seis partes, da usos y dos ejemplos cuantitativos con sus partes; no distingue escenarios generales de concretos."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Define el proxy, nombra proxies remoto, de protección, perezoso y de caché, con costos y ejemplo concreto; no menciona proxy inverso ni la táctica de usar un intermediario."
+ },
+ {
+  "id_ciego": "X027",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Explica bien Factory como patrón creacional, cuándo usarlo y cuándo no, con ejemplo de pagos y compromisos; la distinción entre Factory Method y Abstract Factory es apenas mencionada."
+ },
+ {
+  "id_ciego": "X028",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Define el viewtype, caracteriza los tres, relaciona estilos con viewtypes y da un sistema documentado con las tres vistas y costos; citas de página no verificables y alguna redacción confusa."
+ },
+ {
+  "id_ciego": "X029",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Confunde el escenario con criterios de aceptación y pruebas, no enumera las seis partes ni distingue general de concreto, y el ejemplo es un requisito funcional."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y caracterización de los tres viewtypes correctas, pero sin estilos de ejemplo, sin sistema documentado y sin la relación viewtype, estilo y vista; poco aplicable."
+ },
+ {
+  "id_ciego": "X031",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Confunde viewtype con viewpoint de ISO 42010 y presenta como viewtypes vistas de 4+1, C4 y arc42; no identifica los tres viewtypes de módulos, C&C y asignación."
+ },
+ {
+  "id_ciego": "X032",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Define el viewtype, caracteriza los tres, relaciona estilos con viewtypes y da un sistema documentado con las tres vistas y costos; citas de página no verificables y alguna redacción confusa."
+ },
+ {
+  "id_ciego": "X033",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Define el escenario como requisito verificable, enumera las seis partes, distingue general y concreto, da usos, costos y un ejemplo de disponibilidad con medidas cuantitativas."
+ },
+ {
+  "id_ciego": "X034",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Describe bien los proxies de red, directo e inverso, con Nginx, CDN y API gateway, pero omite el proxy como sustituto con la misma interfaz, la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X035",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Responde que ADD 3.0 no está en el contexto y no aporta definición, drivers, pasos ni ejemplos; sin contenido evaluable."
+ },
+ {
+  "id_ciego": "X036",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Estructura jerárquica con refinamientos, ubicada en ATAM y con propósito claro, pero no explica la priorización por importancia y dificultad y el ejemplo mezcla refinamientos con escenarios."
+ },
+ {
+  "id_ciego": "X037",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Define el escenario como requisito verificable, enumera las seis partes, distingue general y concreto, da usos, costos y un ejemplo de disponibilidad con medidas cuantitativas."
+ },
+ {
+  "id_ciego": "X038",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Define el utility tree como un conjunto de servicios auxiliares del sistema, concepto inexistente; no menciona ATAM, atributos de calidad, escenarios ni priorización."
+ },
+ {
+  "id_ciego": "X039",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y usos de proxy remoto, de protección, perezoso y de caché, pero breve, sin la misma interfaz, sin táctica de intermediario y sin costos."
+ },
+ {
+  "id_ciego": "X040",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Estructura jerárquica con refinamientos, ubicada en ATAM y con propósito claro, pero no explica la priorización por importancia y dificultad y el ejemplo mezcla refinamientos con escenarios."
+ },
+ {
+  "id_ciego": "X041",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define el proxy como sustituto con la misma interfaz, con usos y ejemplos concretos como RPC y proxies dinámicos de Java; no lo relaciona con la táctica de intermediario ni menciona costos."
+ },
+ {
+  "id_ciego": "X042",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Explica bien Factory como patrón creacional, cuándo usarlo y cuándo no, con ejemplo de pagos y compromisos; la distinción entre Factory Method y Abstract Factory es apenas mencionada."
+ }
+]

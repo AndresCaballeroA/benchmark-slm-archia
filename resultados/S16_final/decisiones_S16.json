@@ -1,0 +1,865 @@
+{
+ "actualizado": "2026-11-22 23:28 UTC (18:28 del 22 de noviembre, hora de Colombia)",
+ "regla": "Igual que el S14 (regla 5): dev de 40 casos, un evaluador ciego por ítem, diferencia pareada con IC95 bootstrap; validez >= 98.5%; latencia dentro de 1.5x.",
+ "barrido_fase1": {
+  "hoja": "calif_barrido1/ (200 ítems, 5 configuraciones, misma hoja)",
+  "pila": "pila_v1 (L1 + L2 en T1 y T2 + L3 en T4), sin razonamiento (reasoning_effort none), descrito, contexto 8192",
+  "resultados": {
+   "granite_8b": {
+    "media": 4.0,
+    "ejes": {
+     "correccion": 4.125,
+     "viabilidad": 3.775,
+     "alineacion": 4.1
+    },
+    "por_tarea": {
+     "T1": 2.967,
+     "T2": 4.467,
+     "T3": 4.1,
+     "T4": 4.467
+    },
+    "dif_frente_a_q25_7b": {
+     "diferencia": 0.592,
+     "ic95": [
+      0.225,
+      0.933
+     ],
+     "n": 40
+    },
+    "validez": 0.9556,
+    "consulta_p95_s": 24.7,
+    "evidencia": "calif_barrido1/comparacion_q25_7b_vs_granite_8b.json"
+   },
+   "q25_7b": {
+    "media": 3.408,
+    "por_tarea": {
+     "T1": 3.4,
+     "T2": 4.133,
+     "T3": 3.1,
+     "T4": 3.0
+    },
+    "validez": 0.9889,
+    "consulta_p95_s": 6.9
+   },
+   "q35_4b": {
+    "media": 3.708,
+    "ejes": {
+     "correccion": 3.95,
+     "viabilidad": 3.5,
+     "alineacion": 3.675
+    },
+    "por_tarea": {
+     "T1": 3.4,
+     "T2": 4.533,
+     "T3": 3.4,
+     "T4": 3.5
+    },
+    "dif_frente_a_q25_7b": {
+     "diferencia": 0.3,
+     "ic95": [
+      0.117,
+      0.483
+     ],
+     "n": 40
+    },
+    "validez": 0.9222,
+    "consulta_p95_s": 15.66,
+    "evidencia": "calif_barrido1/comparacion_q25_7b_vs_q35_4b.json"
+   },
+   "q35_9b": {
+    "media": 3.85,
+    "ejes": {
+     "correccion": 4.1,
+     "viabilidad": 3.675,
+     "alineacion": 3.775
+    },
+    "por_tarea": {
+     "T1": 3.5,
+     "T2": 4.733,
+     "T3": 3.533,
+     "T4": 3.633
+    },
+    "dif_frente_a_q25_7b": {
+     "diferencia": 0.442,
+     "ic95": [
+      0.233,
+      0.65
+     ],
+     "n": 40
+    },
+    "validez": 0.8667,
+    "consulta_p95_s": 18.91,
+    "evidencia": "calif_barrido1/comparacion_q25_7b_vs_q35_9b.json"
+   },
+   "q38_27b": {
+    "media": 4.075,
+    "ejes": {
+     "correccion": 4.25,
+     "viabilidad": 3.875,
+     "alineacion": 4.1
+    },
+    "por_tarea": {
+     "T1": 3.033,
+     "T2": 4.8,
+     "T3": 4.367,
+     "T4": 4.1
+    },
+    "dif_frente_a_q25_7b": {
+     "diferencia": 0.667,
+     "ic95": [
+      0.308,
+      0.983
+     ],
+     "n": 40
+    },
+    "validez": 1.0,
+    "consulta_p95_s": 53.46,
+    "evidencia": "calif_barrido1/comparacion_q25_7b_vs_q38_27b.json"
+   }
+  }
+ },
+ "hallazgos": [
+  "Granite 4.2 8B (catálogo S6, Apache-2.0) sube la media del dev de 3.41 a 4.00 (+0.59, IC95 0.23 a 0.93); T3 +1.00 y T4 +1.47 frente a qwen2.5 7B.",
+  "La caída de Granite en T1 (2.97) viene de 2 de 10 casos fuera del corpus (D-T1-07 Circuit Breaker, D-T1-10 Strangler Fig): obedece la instrucción de L2 ('di que el material no lo cubre') y no responde (0 en los tres ejes). Se prueba L2c en T1: decirlo en una frase y responder con conocimiento general.",
+  "Validez al primer intento en descrito bajo 98.5% en los modelos nuevos pequeños (qwen3.5 4B 92.2%, Granite 8B 95.6%, qwen3.5 9B 86.7%); qwen3.8 27B 100%. Se prueba el modo guiado (json_schema), que es el que usa ArchIA (with_structured_output).",
+  "Con razonamiento (qwen3.5 4B, humo de 4 casos) la consulta p95 llega a 86 s en el arnés: se deja para los finalistas."
+ ],
+ "palancas_s16": [
+  {
+   "palanca": "L2c",
+   "que_es": "En T1, si el libro no cubre la pregunta, decirlo en una frase y responder con conocimiento general sin atribuirlo a los libros (en T2 se mantiene la abstención).",
+   "granite_T1": {
+    "diferencia": 0.933,
+    "ic95": [
+     0.167,
+     1.9
+    ],
+    "n": 10
+   },
+   "qwen38_27b_T1": {
+    "diferencia": 0.9,
+    "ic95": [
+     -0.067,
+     2.133
+    ],
+    "n": 10
+   },
+   "decision": "se queda en T1 (Granite y 27B)",
+   "evidencia": [
+    "calif_barrido2/comparacion_gr_sin_vs_gr_l2c_T1.json",
+    "calif_barrido2/comparacion_q38_sin_vs_q38_l2c_T1.json"
+   ]
+  },
+  {
+   "palanca": "modo guiado (json_schema)",
+   "que_es": "Salida restringida por el servidor con el esquema (lo que hace with_structured_output de ArchIA).",
+   "granite_dif": {
+    "diferencia": -0.333,
+    "ic95": [
+     -0.467,
+     -0.208
+    ],
+    "n": 40
+   },
+   "por_tarea": {
+    "T1": -0.4,
+    "T2": -0.133,
+    "T3": -0.567,
+    "T4": -0.233
+   },
+   "validez": 0.9333,
+   "validez_descrito": 0.9556,
+   "decision": "se descarta: baja la calidad en las 4 tareas y no sube la validez (en T4 una lista enumerada dentro de un campo llegó al tope de 2048 tokens)",
+   "evidencia": "calif_barrido2/comparacion_gr_desc_vs_gr_json.json"
+  },
+  {
+   "palanca": "L9",
+   "que_es": "Refuerzo de formato al final de cada llamada con esquema (saltos de línea como \\n dentro de strings, todas las claves, exactamente 3 objetos cuando se piden 3).",
+   "granite_validez": {
+    "antes": 0.9556,
+    "despues": 0.9667
+   },
+   "evidencia": "barrido/granite4.2-8b-q4_K_M@sin+L2c+L9/dev-r1 (validaciones.jsonl)",
+   "decision": "pendiente de la calificación (no debe bajar la calidad)"
+  },
+  {
+   "palanca": "L10",
+   "que_es": "En T3, el mismo posproceso determinista de ArchIA (utils/json_helpers.py: extract_json_array y normalize_tactics_json, top 3) antes de validar; la respuesta guardada es la normalizada.",
+   "granite_validez": {
+    "antes": 0.9667,
+    "despues": 0.9778
+   },
+   "fallos_restantes": "2 de 90: JSON inválido en una lista de tácticas y en una salida de viability_tool",
+   "evidencia": "barrido/granite4.2-8b-q4_K_M@sin+L2c+L9+L10/dev-r1 (validaciones.jsonl)",
+   "decision": "pendiente de la calificación"
+  }
+ ],
+ "granite_l2c_descrito_dev": {
+  "correccion": 4.275,
+  "viabilidad": 4.15,
+  "alineacion": 4.25,
+  "media": 4.225,
+  "por_tarea": {
+   "T1": 3.867,
+   "T2": 4.5,
+   "T3": 4.233,
+   "T4": 4.3
+  },
+  "n": 40
+ },
+ "fallos_validez_granite_descrito": "barrido/granite4.2-8b-q4_K_M@sin+L2c+descrito_registro/dev-r1/validaciones.jsonl: 4 de 104 validaciones fallan; 2 tácticas sin rank (una con 4 tácticas) y 2 needs_tool con saltos de línea crudos dentro de strings (JSON inválido). Se prueba L9 (refuerzo de formato).",
+ "parametros_hf": {
+  "ibm-granite/granite-4.2-8b": 8.79,
+  "Qwen/Qwen3.5-4B": 4.66,
+  "Qwen/Qwen3.5-9B": 9.65,
+  "Qwen/Qwen2.5-7B-Instruct": 7.62,
+  "Qwen/Qwen3.8-27B": 27.78,
+  "nota": "Miles de millones de parámetros (safetensors en Hugging Face, 6 nov 2026). Granite 4.2 8B pasa del límite de 1 a 8B del S6 por 0.79B: se reporta como clase 8B y se mide también qwen3.5:4b, dentro del límite."
+ },
+ "prerregistro_techo_27b": {
+  "fecha": "2026-11-22 23:23 UTC (18:23 del 22 de noviembre, hora de Colombia)",
+  "momento": "antes de correr el test congelado del 27B y antes de abrir la calificación de finalistas del dev",
+  "decision": "Techo local: qwen3.8:27b-q4_K_M con la combinación del S16 (L1 + L2 en T1 y T2 + L2c en T1 + L3 en T4 + L9 + L10, descrito, sin razonamiento, contexto 8192, tope 2048). Se midió en el dev (paso 1) y cabe al 100% en la GPU, así que entra al test como techo de referencia, no como candidato (27.3B, muy fuera del catálogo S6 de 1 a 8B).",
+  "por_que_ahora": "Ninguna decisión depende de la calificación del dev para el 27B: su configuración es la combinación del S16 tal cual, fijada el 6 de noviembre. Se corre su test primero (orden del disco: luego ollama rm y pull de Granite y el 4B) mientras se califica el dev. Su salida del test no se mira para decidir nada de Granite ni del 4B.",
+  "dev": {
+   "corrida": "barrido/qwen3.8-27b-q4_K_M@pila_s16/dev-r1",
+   "digest": "25b843619e94",
+   "verificacion": "verificacion_27b.txt y dev-r1/estado_servidor.txt (100% GPU, CONTEXT 8192)"
+  },
+  "etiqueta_test": "q38_27b_techo",
+  "config_dev": "resultados/S16_final/barrido/cfg_pila_s16_qwen3.8-27b-q4_K_M.json",
+  "config_congelada": {
+   "nombre": "qwen3.8:27b-q4_K_M@pila_s16",
+   "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+   "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+   "rag_tareas": [
+    "T1"
+   ],
+   "prompt_t2": "l2",
+   "sistema_por_tarea": [
+    "T4"
+   ],
+   "modelo": "qwen3.8:27b-q4_K_M",
+   "max_tokens": 2048,
+   "extra_cuerpo": {
+    "reasoning_effort": "none"
+   },
+   "extra_cuerpo_clasificador": {
+    "reasoning_effort": "none"
+   },
+   "instr_ctx_tareas": {
+    "T1": "general"
+   },
+   "modo_formato": "descrito",
+   "refuerzo_formato": true,
+   "registrar_validacion": true,
+   "posproceso_archia_t3": true
+  },
+  "sha256_codigo": {
+   "arnes/correr_s14.py": "1b58b8165f7a0d1a",
+   "arnes/prompts_s14.py": "31d1f7cd53a06dbe",
+   "arnes/prompts.py": "5faa5d1b24c98943",
+   "arnes/runner.py": "2a107d8df53fd783",
+   "arnes/esquemas.py": "a4b6e092e3583afa",
+   "arnes/experimento_recorte.py": "71b21dd06ebd1a2b",
+   "arnes/backends.py": "7f558970d7825455",
+   "arnes/validacion_juez.py": "42d1faf436657374",
+   "~/archia_s14/back/src/utils/json_helpers.py (L10)": "f5aef97dd9660c73"
+  },
+  "test": "21 casos de casos_sin_T5.jsonl, 3 repeticiones desde arranque en frío con precarga: PRECARGA=1 ~/logs/S16_final/test_s16.sh <cfg> q38_27b_techo qwen3.8:27b-q4_K_M"
+ },
+ "prerregistro_cierre": {
+  "fecha": "2026-11-22 23:28 UTC (18:28 del 22 de noviembre, hora de Colombia)",
+  "momento": "antes de correr el test congelado del S16",
+  "regla_L9_L10": {
+   "regla": "L9 y L10 se quedan si suben la validez al primer intento sin bajar la calidad más de 0.2 en ningún eje (Granite con la combinación del S16 frente a Granite con L2c, en el dev).",
+   "validez_gr_l2c": 0.9556,
+   "validez_gr_s16": 0.9778,
+   "sube_validez": true,
+   "diferencias_por_eje": {
+    "correccion": {
+     "diferencia": 0.025,
+     "ic95": [
+      -0.15,
+      0.225
+     ],
+     "n": 40
+    },
+    "viabilidad": {
+     "diferencia": -0.175,
+     "ic95": [
+      -0.35,
+      -0.025
+     ],
+     "n": 40
+    },
+    "alineacion": {
+     "diferencia": -0.025,
+     "ic95": [
+      -0.2,
+      0.15
+     ],
+     "n": 40
+    }
+   },
+   "media": {
+    "diferencia": -0.058,
+    "ic95": [
+     -0.184,
+     0.067
+    ],
+    "n": 40
+   },
+   "ningun_eje_baja_mas_de_0.2": {
+    "correccion": true,
+    "viabilidad": true,
+    "alineacion": true
+   },
+   "decision": "se quedan",
+   "evidencia": "calif_finalistas/comparacion_gr_l2c_vs_gr_s16.json"
+  },
+  "configuraciones": {
+   "recomendada": {
+    "etiqueta_test": "granite_rec",
+    "config_dev": "resultados/S16_final/barrido/cfg_granite_sin_L2c_L9_L10.json",
+    "corrida_dev": "barrido/granite4.2-8b-q4_K_M@sin+L2c+L9+L10/dev-r1",
+    "modelo": "granite4.2:8b-q4_K_M",
+    "digest_dev": "f586c02fdecd",
+    "parametros": "8.79 mil millones (Hugging Face, IBM Granite 4.2 8B); 0.79 por encima del límite de 8B del catálogo S6",
+    "presentacion": "clase 8B, con la salvedad del tamaño exacto (8.79B > 8B)",
+    "licencia": "Apache-2.0",
+    "palancas": [
+     "L1",
+     "L2 en T1 y T2",
+     "L2c en T1",
+     "L3 en T4",
+     "L9",
+     "L10"
+    ],
+    "modo": "descrito, sin razonamiento (reasoning_effort none), contexto 8192, tope 2048 tokens"
+   },
+   "alternativa": {
+    "etiqueta_test": "q35_4b_alt",
+    "config_dev": "resultados/S16_final/barrido/cfg_pila_s16_qwen3.5-4b-q4_K_M.json",
+    "corrida_dev": "barrido/qwen3.5-4b-q4_K_M@pila_s16/dev-r1",
+    "modelo": "qwen3.5:4b-q4_K_M",
+    "digest_dev": "d8b0f5e9760c",
+    "parametros": "4.66 mil millones (Hugging Face); dentro del catálogo S6 (1 a 8B)",
+    "licencia": "Apache-2.0",
+    "palancas": [
+     "L1",
+     "L2 en T1 y T2",
+     "L2c en T1",
+     "L3 en T4",
+     "L9",
+     "L10"
+    ],
+    "modo": "descrito, sin razonamiento (reasoning_effort none), contexto 8192, tope 2048 tokens"
+   },
+   "techo_local": {
+    "etiqueta_test": "q38_27b_techo",
+    "config_dev": "resultados/S16_final/barrido/cfg_pila_s16_qwen3.8-27b-q4_K_M.json",
+    "corrida_dev": "barrido/qwen3.8-27b-q4_K_M@pila_s16/dev-r1",
+    "modelo": "qwen3.8:27b-q4_K_M",
+    "digest_dev": "25b843619e94",
+    "parametros": "27.3 mil millones (/api/show: 27320697856); muy fuera del catálogo S6, solo referencia de techo",
+    "licencia": "Apache-2.0",
+    "palancas": [
+     "L1",
+     "L2 en T1 y T2",
+     "L2c en T1",
+     "L3 en T4",
+     "L9",
+     "L10"
+    ],
+    "modo": "descrito, sin razonamiento, contexto 8192, tope 2048 tokens; precarga del modelo antes del runner (la carga desde el disco tarda de 3 a 5 min y el calentamiento del runner corta a 180 s)"
+   }
+  },
+  "techo_local_medido": true,
+  "ajuste_fino": "No se hace: la condición era que el modelo elegido quedara bajo 3.5 en el dev, y Granite con L2c dio 4.23. El pipeline queda como trabajo futuro (ft/ESTADO_FT.md).",
+  "test": "21 casos de casos_sin_T5.jsonl, 3 repeticiones desde arranque en frío, ~/logs/S16_final/test_s16.sh; hoja ciega con 3 evaluadores y mediana por eje.",
+  "calidad_dev": {
+   "hoja": "calif_finalistas/ (una sola hoja ciega, 1 evaluador por ítem, semilla 20261122)",
+   "items": 160,
+   "configuraciones": {
+    "gr_l2c": "barrido/granite4.2-8b-q4_K_M@sin+L2c+descrito/dev-r1",
+    "gr_s16": "barrido/granite4.2-8b-q4_K_M@sin+L2c+L9+L10/dev-r1",
+    "q35_s16": "barrido/qwen3.5-4b-q4_K_M@pila_s16/dev-r1",
+    "q38_s16": "barrido/qwen3.8-27b-q4_K_M@pila_s16/dev-r1"
+   },
+   "calidad": {
+    "gr_l2c": {
+     "correccion": 4.125,
+     "viabilidad": 4.075,
+     "alineacion": 4.175,
+     "media": 4.125,
+     "por_tarea": {
+      "T1": 3.933,
+      "T2": 4.3,
+      "T3": 3.933,
+      "T4": 4.333
+     },
+     "n": 40
+    },
+    "gr_s16": {
+     "correccion": 4.15,
+     "viabilidad": 3.9,
+     "alineacion": 4.15,
+     "media": 4.067,
+     "por_tarea": {
+      "T1": 3.967,
+      "T2": 4.333,
+      "T3": 3.767,
+      "T4": 4.2
+     },
+     "n": 40
+    },
+    "q35_s16": {
+     "correccion": 3.6,
+     "viabilidad": 3.425,
+     "alineacion": 3.525,
+     "media": 3.517,
+     "por_tarea": {
+      "T1": 3.133,
+      "T2": 4.5,
+      "T3": 3.233,
+      "T4": 3.2
+     },
+     "n": 40
+    },
+    "q38_s16": {
+     "correccion": 4.425,
+     "viabilidad": 4.275,
+     "alineacion": 4.275,
+     "media": 4.325,
+     "por_tarea": {
+      "T1": 3.867,
+      "T2": 4.767,
+      "T3": 4.433,
+      "T4": 4.233
+     },
+     "n": 40
+    }
+   },
+   "runner": {
+    "gr_l2c": {
+     "validez_primer_intento": 0.9556,
+     "n_estructuradas": 90,
+     "fallos_finales": 0,
+     "llamadas": 100,
+     "reintentos": 4,
+     "llamada_p50_s": 4.21,
+     "llamada_p95_s": 11.69,
+     "consulta_p50_s": 9.51,
+     "consulta_p95_s": 24.46,
+     "ttft_p50_ms": 240.95
+    },
+    "gr_s16": {
+     "validez_primer_intento": 0.9778,
+     "n_estructuradas": 90,
+     "fallos_finales": 0,
+     "llamadas": 100,
+     "reintentos": 2,
+     "llamada_p50_s": 4.11,
+     "llamada_p95_s": 11.43,
+     "consulta_p50_s": 9.25,
+     "consulta_p95_s": 24.77,
+     "ttft_p50_ms": 262.05,
+     "validaciones_fallidas": 2,
+     "fallos_por_categoria": {
+      "json_invalido": 2
+     }
+    },
+    "q35_s16": {
+     "validez_primer_intento": 0.9889,
+     "n_estructuradas": 90,
+     "fallos_finales": 0,
+     "llamadas": 100,
+     "reintentos": 1,
+     "llamada_p50_s": 2.59,
+     "llamada_p95_s": 5.55,
+     "consulta_p50_s": 4.81,
+     "consulta_p95_s": 13.06,
+     "ttft_p50_ms": 251.4,
+     "validaciones_fallidas": 1,
+     "fallos_por_categoria": {
+      "fuera_de_esquema": 1
+     }
+    },
+    "q38_s16": {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 90,
+     "fallos_finales": 0,
+     "llamadas": 100,
+     "reintentos": 0,
+     "llamada_p50_s": 12.03,
+     "llamada_p95_s": 30.35,
+     "consulta_p50_s": 29.74,
+     "consulta_p95_s": 53.8,
+     "ttft_p50_ms": 884.0,
+     "validaciones_fallidas": 0,
+     "fallos_por_categoria": {}
+    }
+   },
+   "comparaciones": {
+    "gr_s16_menos_gr_l2c": {
+     "media": {
+      "diferencia": -0.058,
+      "ic95": [
+       -0.184,
+       0.067
+      ],
+      "n": 40
+     },
+     "ejes": {
+      "correccion": {
+       "diferencia": 0.025,
+       "ic95": [
+        -0.15,
+        0.225
+       ],
+       "n": 40
+      },
+      "viabilidad": {
+       "diferencia": -0.175,
+       "ic95": [
+        -0.35,
+        -0.025
+       ],
+       "n": 40
+      },
+      "alineacion": {
+       "diferencia": -0.025,
+       "ic95": [
+        -0.2,
+        0.15
+       ],
+       "n": 40
+      }
+     },
+     "por_tarea": {
+      "T1": {
+       "diferencia": 0.033,
+       "ic95": [
+        -0.267,
+        0.333
+       ],
+       "n": 10
+      },
+      "T2": {
+       "diferencia": 0.033,
+       "ic95": [
+        0.0,
+        0.1
+       ],
+       "n": 10
+      },
+      "T3": {
+       "diferencia": -0.167,
+       "ic95": [
+        -0.467,
+        0.133
+       ],
+       "n": 10
+      },
+      "T4": {
+       "diferencia": -0.133,
+       "ic95": [
+        -0.4,
+        0.133
+       ],
+       "n": 10
+      }
+     },
+     "archivo": "comparacion_gr_l2c_vs_gr_s16.json"
+    },
+    "q35_s16_menos_gr_s16": {
+     "media": {
+      "diferencia": -0.55,
+      "ic95": [
+       -0.808,
+       -0.267
+      ],
+      "n": 40
+     },
+     "ejes": {
+      "correccion": {
+       "diferencia": -0.55,
+       "ic95": [
+        -0.85,
+        -0.275
+       ],
+       "n": 40
+      },
+      "viabilidad": {
+       "diferencia": -0.475,
+       "ic95": [
+        -0.825,
+        -0.1
+       ],
+       "n": 40
+      },
+      "alineacion": {
+       "diferencia": -0.625,
+       "ic95": [
+        -0.925,
+        -0.3
+       ],
+       "n": 40
+      }
+     },
+     "por_tarea": {
+      "T1": {
+       "diferencia": -0.833,
+       "ic95": [
+        -1.2,
+        -0.499
+       ],
+       "n": 10
+      },
+      "T2": {
+       "diferencia": 0.167,
+       "ic95": [
+        -0.267,
+        0.8
+       ],
+       "n": 10
+      },
+      "T3": {
+       "diferencia": -0.533,
+       "ic95": [
+        -1.067,
+        0.0
+       ],
+       "n": 10
+      },
+      "T4": {
+       "diferencia": -1.0,
+       "ic95": [
+        -1.4,
+        -0.667
+       ],
+       "n": 10
+      }
+     },
+     "archivo": "comparacion_gr_s16_vs_q35_s16.json"
+    },
+    "q38_s16_menos_gr_s16": {
+     "media": {
+      "diferencia": 0.258,
+      "ic95": [
+       0.058,
+       0.475
+      ],
+      "n": 40
+     },
+     "ejes": {
+      "correccion": {
+       "diferencia": 0.275,
+       "ic95": [
+        0.05,
+        0.5
+       ],
+       "n": 40
+      },
+      "viabilidad": {
+       "diferencia": 0.375,
+       "ic95": [
+        0.1,
+        0.675
+       ],
+       "n": 40
+      },
+      "alineacion": {
+       "diferencia": 0.125,
+       "ic95": [
+        -0.125,
+        0.375
+       ],
+       "n": 40
+      }
+     },
+     "por_tarea": {
+      "T1": {
+       "diferencia": -0.1,
+       "ic95": [
+        -0.4,
+        0.233
+       ],
+       "n": 10
+      },
+      "T2": {
+       "diferencia": 0.433,
+       "ic95": [
+        0.0,
+        1.0
+       ],
+       "n": 10
+      },
+      "T3": {
+       "diferencia": 0.667,
+       "ic95": [
+        0.4,
+        0.967
+       ],
+       "n": 10
+      },
+      "T4": {
+       "diferencia": 0.033,
+       "ic95": [
+        -0.267,
+        0.333
+       ],
+       "n": 10
+      }
+     },
+     "archivo": "comparacion_gr_s16_vs_q38_s16.json"
+    },
+    "q35_s16_menos_gr_l2c": {
+     "media": {
+      "diferencia": -0.608,
+      "ic95": [
+       -0.867,
+       -0.333
+      ],
+      "n": 40
+     },
+     "ejes": {
+      "correccion": {
+       "diferencia": -0.525,
+       "ic95": [
+        -0.85,
+        -0.175
+       ],
+       "n": 40
+      },
+      "viabilidad": {
+       "diferencia": -0.65,
+       "ic95": [
+        -1.0,
+        -0.275
+       ],
+       "n": 40
+      },
+      "alineacion": {
+       "diferencia": -0.65,
+       "ic95": [
+        -0.9,
+        -0.375
+       ],
+       "n": 40
+      }
+     },
+     "por_tarea": {
+      "T1": {
+       "diferencia": -0.8,
+       "ic95": [
+        -1.167,
+        -0.433
+       ],
+       "n": 10
+      },
+      "T2": {
+       "diferencia": 0.2,
+       "ic95": [
+        -0.233,
+        0.833
+       ],
+       "n": 10
+      },
+      "T3": {
+       "diferencia": -0.7,
+       "ic95": [
+        -1.1,
+        -0.267
+       ],
+       "n": 10
+      },
+      "T4": {
+       "diferencia": -1.133,
+       "ic95": [
+        -1.467,
+        -0.8
+       ],
+       "n": 10
+      }
+     },
+     "archivo": "comparacion_gr_l2c_vs_q35_s16.json"
+    },
+    "q38_s16_menos_gr_l2c": {
+     "media": {
+      "diferencia": 0.2,
+      "ic95": [
+       0.008,
+       0.417
+      ],
+      "n": 40
+     },
+     "ejes": {
+      "correccion": {
+       "diferencia": 0.3,
+       "ic95": [
+        0.025,
+        0.575
+       ],
+       "n": 40
+      },
+      "viabilidad": {
+       "diferencia": 0.2,
+       "ic95": [
+        -0.075,
+        0.475
+       ],
+       "n": 40
+      },
+      "alineacion": {
+       "diferencia": 0.1,
+       "ic95": [
+        -0.15,
+        0.35
+       ],
+       "n": 40
+      }
+     },
+     "por_tarea": {
+      "T1": {
+       "diferencia": -0.067,
+       "ic95": [
+        -0.367,
+        0.267
+       ],
+       "n": 10
+      },
+      "T2": {
+       "diferencia": 0.467,
+       "ic95": [
+        0.067,
+        1.033
+       ],
+       "n": 10
+      },
+      "T3": {
+       "diferencia": 0.5,
+       "ic95": [
+        0.167,
+        0.867
+       ],
+       "n": 10
+      },
+      "T4": {
+       "diferencia": -0.1,
+       "ic95": [
+        -0.367,
+        0.167
+       ],
+       "n": 10
+      }
+     },
+     "archivo": "comparacion_gr_l2c_vs_q38_s16.json"
+    }
+   }
+  },
+  "nota_orden": "Todas las decisiones se registraron antes de correr el test de Granite y del 4B. El test del techo 27B arrancó antes, a las 23:23 UTC (18:23 hora de Colombia), con su propio prerregistro (prerregistro_techo_27b, 23:23 UTC), porque su configuración no dependía de esta calificación; su salida no se miró para ninguna decisión. Código con los mismos hashes en ambos.",
+  "nota_escala": "El ancla Granite con L2c dio 4.125 en esta hoja (160 ítems, 6 evaluadores, 1 por ítem) y 4.233 en calif_barrido2: la diferencia es ruido de evaluador y de hoja. Las comparaciones válidas son las de la misma hoja."
+ }
+}

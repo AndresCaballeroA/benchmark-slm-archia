@@ -1,0 +1,60 @@
+{
+  "id_corrida": "q35_4b",
+  "config": {
+    "modelo": "qwen3.5:4b-q4_K_M",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/b4_holdout_eval/contextos_L1_holdout.json",
+    "rag_tareas": [
+      "T1"
+    ],
+    "posproceso_archia_t3": true,
+    "refuerzo_formato": true,
+    "registrar_validacion": true,
+    "instr_ctx_tareas": {
+      "T1": "general"
+    },
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+      "T4"
+    ],
+    "dos_pasos": [],
+    "fewshot": "",
+    "contextos_ref": "",
+    "rag_ref_tareas": [],
+    "post_rangos": false,
+    "cove": [],
+    "cove_config_l1": "",
+    "prompt_t1": "",
+    "largo_t1": [],
+    "contextos_t1": "",
+    "sin_contexto_t1": "",
+    "bon": [],
+    "bon_n": 4,
+    "bon_temperatura": 0.7,
+    "bon_top_p": 0.8,
+    "bon_selector": "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "max_tokens": 2048,
+    "modo_formato": "descrito",
+    "extra_cuerpo": {
+      "reasoning_effort": "none"
+    },
+    "extra_cuerpo_clasificador": {
+      "reasoning_effort": "none"
+    },
+    "nombre": "q35_4b_holdout",
+    "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+    "nota_test": "misma configuración que en el dev; solo cambia la ruta de los contextos (L1 sobre las preguntas del test)"
+  },
+  "casos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/holdout/holdout_fresco.jsonl",
+  "casos_sha256": "aafec09ebc70c901862a39c4ea9fa266b883ae2cb5e450d487d23e04de85bb2d",
+  "modo_formato": "descrito",
+  "retro": true,
+  "num_ctx": 8192,
+  "temperatura": 0,
+  "semilla": 42,
+  "reintentos": 1,
+  "hash_codigo": {
+    "prompts.py": "5faa5d1b24c98943",
+    "correr_s14.py": "366d6ec6b3f4130a",
+    "prompts_s14.py": "31d1f7cd53a06dbe"
+  }
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X163",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Propone microservicios y CI/CD, poco ajustados a modificabilidad en tiempo de desarrollo; la configuración cubre reglas tributarias, pero no aísla a los proveedores de firma tras una interfaz o intermediario."
+  },
+  {
+    "id_ciego": "X164",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien el viewtype y caracteriza los tres; no explica la relación estilo y vista ni da estilos o un sistema de ejemplo."
+  },
+  {
+    "id_ciego": "X165",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición y tres viewtypes correctos; menciona que los estilos especializan viewtypes con dos ejemplos, pero falta un estilo de asignación y la noción de vista como estilo aplicado."
+  },
+  {
+    "id_ciego": "X166",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto, con las seis partes y la distinción general frente a concreto, citadas; la medida de respuesta no trae ejemplo como latencia o tiempo de reparación."
+  },
+  {
+    "id_ciego": "X167",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel y citado: define táctica, un solo atributo, tradeoffs a cargo del diseñador e incorporados en patrones; omite las razones para catalogar tácticas y su refinamiento."
+  },
+  {
+    "id_ciego": "X168",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Señala big bang riesgoso, falta de reversa, tecnología nueva y operación pospuesta con sugerencias genéricas; no objeta la fecha previa a matrículas e incluso la lee como ventaja, y trata poco el volumen de 2 TB."
+  },
+  {
+    "id_ciego": "X169",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Presenta los elementos genéricos del viewtype de asignación como si fueran del estilo de despliegue, no reconoce que el contexto no alcanza y rellena la parte de desempeño y confiabilidad con generalidades."
+  },
+  {
+    "id_ciego": "X170",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Nombra y describe las tres estrategias y el tradeoff riesgo frente a costo, fiel al contexto de Rozanski y Woods y sin atribuirlo a SAIP ni DSA."
+  },
+  {
+    "id_ciego": "X171",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Define viewtype como una representación visual genérica y da ejemplos erróneos (microservicios, nube, seguridad); no menciona módulos, C&C ni asignación."
+  },
+  {
+    "id_ciego": "X172",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Cubre redundancia del nodo, réplica de base de datos y monitoreo con tradeoffs, pero no exige replicación síncrona para no perder commits, el rank no coincide con las probabilidades y las tácticas son genéricas."
+  },
+  {
+    "id_ciego": "X173",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Responde que el contexto no define ADD 3.0 en una tarea conceptual sin contexto; no aporta ningún contenido evaluable."
+  },
+  {
+    "id_ciego": "X174",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición, casos de uso y ejemplos concretos correctos, con el beneficio de extender sin tocar al cliente; no distingue Factory Method de Abstract Factory ni menciona costos."
+  },
+  {
+    "id_ciego": "X175",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Fiel al contexto y reconoce sus límites, aunque mezcla elementos genéricos de asignación con los del despliegue; cubre allocated to pero no relaciones dinámicas ni usos concretos de desempeño o confiabilidad."
+  },
+  {
+    "id_ciego": "X176",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición correcta tipo Factory Method con ejemplos de botones y conexiones según configuración; no menciona beneficios o costos y la distinción entre variantes es implícita."
+  },
+  {
+    "id_ciego": "X177",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Pooling con PgBouncer concreto y bien ligado a 10000 usuarios y 200 ms, con PostgreSQL y presupuesto respetados; el escritor único puede volverse cuello de botella y el esquema mínimo no es una táctica arquitectónica."
+  },
+  {
+    "id_ciego": "X178",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce honestamente que el contexto es insuficiente y marca lo no citado, pero desaprovecha lo que el fragmento sí dice sobre particionar y consolidar y no cubre condiciones ni tradeoff."
+  },
+  {
+    "id_ciego": "X179",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Sin pasajes recuperados, reconoce correctamente que el contexto no cubre la pregunta y no inventa citas, pero no aporta contenido útil."
+  },
+  {
+    "id_ciego": "X180",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Identifica la contención entre reporte y facturación y sugiere réplica de lectura, pero elogia la capa de abstracción como mejora de desempeño, no cuestiona el requisito vago ni pide pruebas de carga."
+  },
+  {
+    "id_ciego": "X181",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Fiel y citado: distingue escenarios generales y concretos y lista las seis partes, pero no explica medida de respuesta, entorno ni artefacto."
+  },
+  {
+    "id_ciego": "X182",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Muy concreta en limitar event sourcing al dominio financiero, piloto y carga para cuatro personas, pero respalda la saga con notificaciones y sugiere revertir movimientos si la notificación falla; no trata consistencia eventual de saldos."
+  },
+  {
+    "id_ciego": "X183",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Cubre las tres estrategias y el tradeoff riesgo frente a costo con citas fieles; respuesta duplicada con razonamiento filtrado y una etiqueta de sección mal ubicada."
+  },
+  {
+    "id_ciego": "X184",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Declara la propuesta teóricamente correcta y elogia la saga; no detecta la sobreingeniería en perfil y configuración ni la consistencia eventual, y sus sugerencias son genéricas."
+  },
+  {
+    "id_ciego": "X185",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Tres tácticas genéricas de desempeño con rank coherente y tradeoffs; no ataca la contención de escrituras en PostgreSQL, apoya demasiado en caché y casi no trata el presupuesto."
+  },
+  {
+    "id_ciego": "X186",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Fiel al único fragmento: reconoce que no explica la finalidad e infiere ejecución paralela y consolidación; no cubre reducción de tiempo de respuesta, condiciones ni tradeoff."
+  },
+  {
+    "id_ciego": "X187",
+    "correccion": 3,
+    "viabilidad": 1,
+    "alineacion": 0,
+    "justificacion": "Se niega a responder aunque el fragmento sí distingue escenarios concretos y generales; no lista las partes ni aporta nada fundado en el contexto."
+  },
+  {
+    "id_ciego": "X188",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Tácticas concretas de validación de tokens en gateway con revocación, auditoría inmutable con alerta antes de 1 minuto y detección de credential stuffing, con tradeoffs; sobreestima el 100 % con tokens robados y una probabilidad de 1.0."
+  },
+  {
+    "id_ciego": "X189",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Evaluación completa y concreta: requisito vago con escenarios medibles, consulta del cajero síncrona, contención con el reporte, costo de la indirección, límites del servidor y pruebas de carga; pequeñas incoherencias en metas de ejemplo."
+  }
+]

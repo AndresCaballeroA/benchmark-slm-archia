@@ -1,0 +1,184 @@
+[
+  {
+    "id_ciego": "X079",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición correcta y uso para volver verificables los atributos; ejemplo general sin fuente del estímulo ni medida cuantitativa y la distinción general y concreto apenas insinuada."
+  },
+  {
+    "id_ciego": "X080",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel al contexto sobre tradeoffs en tácticas y patrones y cita SAIP p.30; define táctica como 'diseño técnico' sin la noción de decisión y omite las razones para catalogarlas."
+  },
+  {
+    "id_ciego": "X081",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel al contexto en elementos y relaciones, incluidas las tres de migración, y reconoce que los fragmentos no explican el uso para desempeño y confiabilidad; mucha transcripción literal."
+  },
+  {
+    "id_ciego": "X082",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Tres tácticas válidas (cola asíncrona, pooling con partición, servicio sin estado con caché) ligadas a 200 ms y 10.000 usuarios, con riesgos y trade-offs; persistir la factura de forma asíncrona es discutible aunque se declara."
+  },
+  {
+    "id_ciego": "X083",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre métricas, réplica para el reporte, cajero síncrono y límites del escalamiento vertical, con migración por fases; elogia en partes la abstracción y la asincronía total y afirma deadlocks por lecturas en PostgreSQL."
+  },
+  {
+    "id_ciego": "X084",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Trata habilidades, costo, Kubernetes gestionado y migración incremental con rollback; confunde hexagonal con microservicios, no aborda estado ni base de datos redundante y no pide escenarios medibles."
+  },
+  {
+    "id_ciego": "X085",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Tácticas del conjunto aceptable (réplicas, pooling, asíncrono) con riesgos, pero el rango no sigue las probabilidades, llama sharding a las réplicas, invierte el trade-off de consistencia y no trata el presupuesto."
+  },
+  {
+    "id_ciego": "X086",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre reversa con el sistema viejo en solo lectura, piloto, monitoreo previo, capacitación y fases; no reconoce que el big bang es lo más barato y un aspecto positivo justifica salir antes de matrículas."
+  },
+  {
+    "id_ciego": "X087",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define el árbol con atributos, refinamientos y su propósito, y menciona prioridad por importancia y dificultad; no lo ubica en ATAM y el ejemplo no llega a escenarios medibles."
+  },
+  {
+    "id_ciego": "X088",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel a SAIP p.30 en el enfoque de un solo atributo y los tradeoffs incorporados en los patrones, con cita; no define la táctica como decisión ni menciona razones para catalogarlas."
+  },
+  {
+    "id_ciego": "X089",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel y bien citada en la diferencia de manejo de tradeoffs; la definición de táctica queda parcial y omite las razones para catalogarlas."
+  },
+  {
+    "id_ciego": "X090",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre todos los puntos: escenarios medibles, cajero síncrono, réplica y vistas materializadas para el reporte, sobrecarga de la abstracción, límites del hardware y piloto con carga 8x; algún aspecto positivo contradice el análisis."
+  },
+  {
+    "id_ciego": "X091",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Strategy para reglas tributarias en un módulo, adaptador para proveedores de firma y contextos acotados, con trade-offs y rangos coherentes; el binding tardío no se justifica por costo y DDD es más enfoque que táctica."
+  },
+  {
+    "id_ciego": "X092",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre reversa con el sistema en lectura, ventana insuficiente para 2 TB con reconciliación, capacitación o expertos y observabilidad previa; no dice que el big bang es lo más barato ni pide mover la ventana, y aplica mal 'you build it, you run it'."
+  },
+  {
+    "id_ciego": "X093",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 1,
+    "justificacion": "Reconoce correctamente que el contexto no define la redundancia activa y no inventa citas, aunque ubica la entrada del índice en el fragmento equivocado; no aporta contenido sobre la táctica."
+  },
+  {
+    "id_ciego": "X094",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Fuera de tema: describe un viewtype como plantilla de interfaz de usuario y no los viewtypes de módulos, C&C y asignación."
+  },
+  {
+    "id_ciego": "X095",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Reconoce auditoría y escalado de lecturas y sugiere piloto en transferencias, pero no señala sobreingeniería en perfil y configuración, ni la consistencia eventual de saldos, ni cuestiona la saga para notificaciones."
+  },
+  {
+    "id_ciego": "X096",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Incorrecta: confunde ADD 3.0 con documentación de decisiones arquitectónicas en lugar de Attribute-Driven Design de Cervantes y Kazman."
+  },
+  {
+    "id_ciego": "X097",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Muy concreta en piloto, capacitación, costos, Kubernetes gestionado, rollback y escenarios de failover; asocia hexagonal con bounded contexts y microservicios y no trata estado ni base de datos redundante."
+  },
+  {
+    "id_ciego": "X098",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición y usos correctos (remoto, protección, inicialización perezosa) con ejemplos; no lo relaciona con la táctica de usar un intermediario ni menciona costos o proxies inversos."
+  },
+  {
+    "id_ciego": "X099",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Propone microservicios, CI/CD y feature toggles, que no son tácticas de modificabilidad localizadas; no aísla a los proveedores de firma tras una interfaz y los rangos no siguen las probabilidades."
+  },
+  {
+    "id_ciego": "X100",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Invierte el contexto al decir que se usa cuando el proceso no puede dividirse y no explica el propósito de reducir el tiempo de respuesta; sí recoge el costo de consolidación y la necesidad de recursos libres."
+  },
+  {
+    "id_ciego": "X101",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Correcta como patrón creacional que desacopla la creación y centraliza la lógica, con familias de productos y ejemplos concretos; no explicita beneficios como abierto y cerrado ni costos."
+  },
+  {
+    "id_ciego": "X102",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Cubre auditoría con monitoreo, revocación de tokens y rate limiting con trade-offs, pero no incluye autenticación ni autorización para el rechazo total y la detección en 1 minuto queda vaga."
+  },
+  {
+    "id_ciego": "X103",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel a SAIP p.30 con citas, cubre los tradeoffs en tácticas y patrones y la razón de aumentar patrones; la definición de táctica como decisión queda parcial."
+  },
+  {
+    "id_ciego": "X104",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Incluye clustering, replicación y monitoreo con trade-offs de costo y latencia, pero no exige replicación síncrona, la detección no concreta heartbeat de 5 s y el rango no sigue las probabilidades."
+  }
+]

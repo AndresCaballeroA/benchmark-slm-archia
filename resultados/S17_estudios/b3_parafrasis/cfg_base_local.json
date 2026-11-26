@@ -1,0 +1,5 @@
+{
+ "nombre": "base_local_b3",
+ "descripcion": "Configuración óptima con recuperación local (nomic-embed-text, índice corregido 2 x 2000), solo T2 con contexto",
+ "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/b3_parafrasis/contextos_base_b3.json"
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "modelo": "qwen3.8:27b-q4_K_M",
+  "id_digest": "25b843619e94",
+  "tamano": "17 GB",
+  "borrado": "2026-11-23 02:30 UTC",
+  "motivo": "cierre S16: liberar disco tras su dev y su test (techo local) para bajar Granite y el 4B",
+  "como_bajar": "ollama pull qwen3.8:27b-q4_K_M",
+  "digest_esperado": "25b843619e94"
+ }
+]

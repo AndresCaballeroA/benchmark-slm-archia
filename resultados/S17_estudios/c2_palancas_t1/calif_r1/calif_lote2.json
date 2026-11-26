@@ -1,0 +1,212 @@
+[
+  {
+    "id_ciego": "X031",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define bien CQRS y cuándo usarlo con ejemplos concretos; trata solo de forma parcial las proyecciones actualizadas desde la escritura y los costos de complejidad."
+  },
+  {
+    "id_ciego": "X032",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición y criterios de uso correctos con ejemplos concretos; casi no trata los compromisos (más servicios, lógica duplicada) ni la propiedad del equipo frontend."
+  },
+  {
+    "id_ciego": "X033",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Cubre todos los puntos de variabilidad y dinamismo; el ejemplo de Hogwarts para variabilidad es confuso y usa realimentación en lugar de reasignación."
+  },
+  {
+    "id_ciego": "X034",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien el estilo e incluye COTS y herramientas, pero no explica por qué la estructura de equipos es arquitectónica ni que refleja la descomposición de módulos."
+  },
+  {
+    "id_ciego": "X035",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición y usos correctos; no menciona cómo se documenta (matriz o UML <<use>>) y el ejemplo es genérico."
+  },
+  {
+    "id_ciego": "X036",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define bien el view packet y las relaciones entre vistas con buen ejemplo; no nombra a los hermanos y presenta un caso entre vistas como si fuera dentro de una vista."
+  },
+  {
+    "id_ciego": "X037",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Correcta y con un ejemplo bancario concreto; omite los compromisos del patrón y no dice que la lógica de negocio queda en los servicios compartidos."
+  },
+  {
+    "id_ciego": "X038",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre todos los puntos con un ejemplo detallado y costos; algunas afirmaciones imprecisas (hijos que se adaptan solos, restricción sobre módulos abstractos)."
+  },
+  {
+    "id_ciego": "X039",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Cubre definición, asimetría, análisis y contraste con peer to peer; los ejemplos son genéricos y aluden a un texto no entregado."
+  },
+  {
+    "id_ciego": "X040",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien el aporte de Harel, el anidamiento y las regiones ortogonales con un ejemplo; omite su lugar entre los modelos de comportamiento completos y sus limitaciones."
+  },
+  {
+    "id_ciego": "X041",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Explica bien el origen y las tres vistas, pero omite la limitación para software que pide la pregunta y no da ejemplo de uso; clasifica mal algunos productos esenciales."
+  },
+  {
+    "id_ciego": "X042",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Define la saga y las compensaciones con ejemplos de ambos estilos, pero no da ventajas o desventajas de cada uno ni compromisos como consistencia eventual."
+  },
+  {
+    "id_ciego": "X043",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Define los statecharts correctamente, pero el ejemplo remite a figuras y capítulos no entregados; omite la comparación con modelos de trazas, las limitaciones y un ejemplo propio."
+  },
+  {
+    "id_ciego": "X044",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Explica bien el análisis global, pero confunde la vista de código con la de despliegue, describe mal la vista de ejecución y mezcla la correspondencia con estilos."
+  },
+  {
+    "id_ciego": "X045",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre todos los puntos: las dos estrategias, cuándo usar cada una, la clave de notación y un ejemplo de capas concreto con costos explícitos."
+  },
+  {
+    "id_ciego": "X046",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Correcta en relación, reglas, visibilidad y usos con el ejemplo de ocultamiento de información; no enumera criterios de descomposición ni su límite para el análisis de impacto."
+  },
+  {
+    "id_ciego": "X047",
+    "correccion": 2,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Ejemplo concreto y compromisos explícitos, pero nombra mal las vistas (despliegue e implementación), omite la vista de código y confunde la correspondencia con estilos."
+  },
+  {
+    "id_ciego": "X048",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Describe bien elementos, relaciones y COTS, pero no explica por qué la estructura de equipos es arquitectónica y en un uso ubica el estilo en el viewtype de módulos."
+  },
+  {
+    "id_ciego": "X049",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Análisis global correcto, pero llama técnica a la vista de módulos, trata la de código como despliegue en hardware y mezcla estilos de RUP."
+  },
+  {
+    "id_ciego": "X050",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 4,
+    "justificacion": "Correcta y concisa: incluye las vistas, los productos y la limitación, pero no da ejemplo de uso ni dice cómo documentar aparte la arquitectura de software."
+  },
+  {
+    "id_ciego": "X051",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre notación, propósito, problemas de concurrencia y el ejemplo de conexión punto a punto; correcta aunque cita una figura no entregada."
+  },
+  {
+    "id_ciego": "X052",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Distingue bien variabilidad y dinamismo, con puntos de extensión, tiempo de enlace, réplicas y reasignación, y ejemplos concretos."
+  },
+  {
+    "id_ciego": "X053",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Elementos, cómputo y variantes correctos con ejemplos de Unix y ETL; no menciona ningún compromiso ni caso en que el estilo no convenga."
+  },
+  {
+    "id_ciego": "X054",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre las dos estrategias, cuándo usarlas y la clave de notación; ejemplos abstractos con figuras no entregadas y una refinación que agrega elementos sin notar el conflicto con la completitud."
+  },
+  {
+    "id_ciego": "X055",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define la saga y las compensaciones con ejemplos, pero no trata la diferencia entre coreografía y orquestación que pide la pregunta ni los compromisos."
+  },
+  {
+    "id_ciego": "X056",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre elementos, relaciones, propiedades y uso, con ejemplo concreto, costos y diferencia explícita con los estilos de despliegue y de asignación de trabajo."
+  },
+  {
+    "id_ciego": "X057",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define bien el BFF, la propiedad del equipo frontend y cuándo usarlo con un ejemplo concreto; omite los compromisos del patrón."
+  },
+  {
+    "id_ciego": "X058",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define los microservicios y sus ventajas con un ejemplo, pero omite por completo los compromisos frente al monolito que pide la pregunta."
+  },
+  {
+    "id_ciego": "X059",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Correcta en las dos estrategias, cuándo usarlas y la clave; el ejemplo remite a figuras de un libro no entregado y es poco concreto."
+  },
+  {
+    "id_ciego": "X060",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Correcta y cubre hermanos, hijos, recorridos y elementos puente con un ejemplo, aunque de forma muy breve."
+  }
+]

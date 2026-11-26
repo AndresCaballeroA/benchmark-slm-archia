@@ -1,0 +1,27 @@
+{
+ "nombre": "ref",
+ "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+ "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/c2_palancas_t1/contextos_L1_devT1.json",
+ "rag_tareas": [
+  "T1"
+ ],
+ "prompt_t2": "l2",
+ "sistema_por_tarea": [
+  "T4"
+ ],
+ "modelo": "granite4.2:8b-q4_K_M",
+ "max_tokens": 2048,
+ "extra_cuerpo": {
+  "reasoning_effort": "none"
+ },
+ "extra_cuerpo_clasificador": {
+  "reasoning_effort": "none"
+ },
+ "instr_ctx_tareas": {
+  "T1": "general"
+ },
+ "modo_formato": "descrito",
+ "refuerzo_formato": true,
+ "registrar_validacion": true,
+ "posproceso_archia_t3": true
+}

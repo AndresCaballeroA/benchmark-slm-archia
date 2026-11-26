@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X053",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "La evaluación identifica bien los riesgos del big bang, la falta de rollback y la necesidad de monitoreo y validación tecnológica, pero incurre en una imprecisión menor sobre minimizar downtime en pico, es algo genérica en planes de migración de 2 TB (no menciona ETL/reconciliación) y omite criticar explícitamente la ventana justo antes de matrículas, por lo que cubre solo parte de los puntos clave."
+ },
+ {
+  "id_ciego": "X054",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "La respuesta es fiel al texto y correcta, responde directo a la pregunta, pero no explica el papel medible del response measure con ejemplos ni detalla environment y artifact como piden los puntos clave."
+ },
+ {
+  "id_ciego": "X055",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Respuesta fiel al contexto y correcta al explicar objetivo y condiciones, concreta pero sin abordar el trade‑off de eficiencia y recursos, cubriendo 4 de 5 puntos clave."
+ },
+ {
+  "id_ciego": "X056",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Teóricamente es sólida y bien argumentada con pros/cons del EDA, ofrece un plan viable y mitigaciones, pero omite algunos matices clave (no dimensiona el broker ni enfatiza que la asincronía no reduce trabajo) y cubre los puntos clave de forma casi completa pero parcialmente en fallos y sizing."
+ },
+ {
+  "id_ciego": "X057",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde ADD 3.0 con un modelo de visión por computadora y no describe el método de Attribute-Driven Design, sus drivers ni el ciclo iterativo, por lo que es incorrecta, inaplicable y no cubre los puntos clave."
+ },
+ {
+  "id_ciego": "X058",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Teóricamente correcta pero genérica; carece de detalles clave sobre disponibilidad (réplicas, base de datos redundante, stateless), no convierte 24/7 en escenarios medibles ni menciona plan de reversa, aunque propone migración por fases, formación y servicios gestionados."
+ },
+ {
+  "id_ciego": "X059",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Respuesta teóricamente sólida y precisa, con recomendaciones concretas y accionables, que cubre todos los puntos clave: cuestiona big bang en ventana crítica, exige rollback con sistema legado disponible, advierte sobre 2 TB y propone ensayos/ETL/reconciliación, desaconseja tecnología no probada sin expertise y demanda monitoreo y operación listos antes del go‑live."
+ },
+ {
+  "id_ciego": "X060",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición y partes correctas con uso apropiado y ejemplo medible, pero el ejemplo presentado se declara general y no concreta un caso de sistema específico, aun así es aplicable y claro."
+ },
+ {
+  "id_ciego": "X061",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto no provee definición, pero la respuesta es poco accionable y no cubre los puntos clave solicitados salvo no inventar citas."
+ },
+ {
+  "id_ciego": "X062",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre detección <5s, recuperación <30s y no pérdida con réplica síncrona y failover, pero hay imprecisiones (Active-Active en PostgreSQL y citar Terraform para orquestación rápida), aun así las tácticas son aplicables con costos/riesgos claros y cumplen todos los puntos clave."
+ },
+ {
+  "id_ciego": "X063",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Describe correctamente elementos y relaciones del estilo de despliegue según DSA, pero el análisis de rendimiento y confiabilidad es genérico y no cubre los mecanismos específicos de balanceo/colocación ni copias/migración ante fallas, cumpliendo solo 4 de 6 puntos clave."
+ },
+ {
+  "id_ciego": "X064",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Propone multimaster en PostgreSQL y sharding de forma imprecisa para HA (errores conceptuales), es poco accionable para cumplir 5s/30s sin detallar heartbeats ni failover síncrono, y no cubre replicación síncrona ni los límites; además los ranks no son coherentes con las probabilidades."
+ },
+ {
+  "id_ciego": "X065",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "No define ADD 3.0 ni sus pasos, drivers o autores y no aporta ejemplos, por lo que resulta incorrecta, inaccionable y no cubre ningún punto clave."
+ },
+ {
+  "id_ciego": "X066",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Enumera y define correctamente las seis partes y diferencia general vs. concreto citando SAIP; solo falta incluir un ejemplo explícito de medida de respuesta como latencia o throughput."
+ },
+ {
+  "id_ciego": "X067",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Contenido correcto pero genérico; viable a alto nivel con PoC y capacitación; alinea solo parcialmente los puntos clave al omitir advertencias sobre latencia/consistencia, dimensionamiento del broker y tácticas específicas (idempotencia, DLQ, outbox), y escenarios medibles."
+ },
+ {
+  "id_ciego": "X068",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Correcta en lo general pero confunde hexagonal con disponibilidad, no trata la redundancia del dato ni estateless, es genérica en viabilidad y cubre solo parcialmente los puntos clave (no define escenarios medibles ni la dependencia de la capa de datos)."
+ },
+ {
+  "id_ciego": "X069",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "La respuesta es mayormente correcta pero con juicios discutibles (p.ej., favorece una capa genérica y sugiere microservicios), es aplicable pero genérica, y cubre parcialmente los puntos clave (menciona metas medibles, límites del scale-up y réplicas de lectura, pero no prioriza facturación, no critica hacer todo asíncrono ni el overhead de la abstracción)."
+ },
+ {
+  "id_ciego": "X070",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "La respuesta es teóricamente genérica pero sin errores graves, es poco aplicable y no trata el contención/escritura en PostgreSQL; incumple la coherencia entre rank y probabilidad y solo una táctica coincide con las aceptables."
+ },
+ {
+  "id_ciego": "X071",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Propone DDD, EDA y feature toggles con ideas válidas pero una imprecisión relevante (despliegues independientes en un monolito), baja aplicabilidad al requerimiento de 2 días y un módulo, no aísla proveedores vía interfaz/adapter ni trata binding tardío, y los rangos no son coherentes con las probabilidades."
+ },
+ {
+  "id_ciego": "X072",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Definición correcta del Factory (especialmente Factory Method), cubre usos y ejemplos concretos y menciona el desacoplamiento, aunque no profundiza en costos o compromisos."
+ },
+ {
+  "id_ciego": "X073",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y caracterización de los tres viewtypes correctas, pero es genérica y omite la relación viewtype–estilo–vista y ejemplos concretos de estilos o vistas."
+ },
+ {
+  "id_ciego": "X074",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto de SSA: explica que reduce la latencia, detalla partición/ejecución paralela/consolidación, enumera las cuatro condiciones y el trade-off de eficiencia/recursos, sin atribuciones erróneas."
+ },
+ {
+  "id_ciego": "X075",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "La respuesta es fiel al contexto de SAIP y correcta en contenidos, responde directamente listando las seis partes y diferenciando escenarios generales vs. concretos, pero omite dar un ejemplo concreto de “response measure” exigido en los puntos clave."
+ },
+ {
+  "id_ciego": "X076",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Nombra y describe correctamente big bang, parallel run y staged migration según el contexto, explica el tradeoff riesgo vs costo con sus matices, y se alinea plenamente con los puntos clave sin atribuciones indebidas."
+ },
+ {
+  "id_ciego": "X077",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Enumera y describe fielmente big bang, parallel run y staged migration, y explica el trade-off riesgo vs costo tal como en el contexto de Rozanski y Woods, respondiendo de forma directa y sin atribuciones erróneas."
+ },
+ {
+  "id_ciego": "X078",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "La definición y caracterización de los tres viewtypes es correcta salvo una leve imprecisión (“tiempo de realidad”), pero faltan la relación viewtype–estilo–vista y ejemplos/estilos concretos, lo que la hace genérica y no cubre todos los puntos clave."
+ }
+]

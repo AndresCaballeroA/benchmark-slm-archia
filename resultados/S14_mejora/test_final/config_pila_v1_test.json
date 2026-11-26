@@ -1,0 +1,15 @@
+{
+ "nombre": "pila_v1",
+ "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+ "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/test_final/contextos_L1_test.json",
+ "rag_tareas": [
+  "T1"
+ ],
+ "prompt_t2": "l2",
+ "sistema_por_tarea": [
+  "T4"
+ ],
+ "lanzador": "correr_dev.sh",
+ "fecha_registro": "2026-10-30 (pila_v1.json)",
+ "nota": "pila_v1 sobre el test: mismos parametros que en el dev; solo cambia la ruta de los contextos, calculados con la misma recuperacion L1 sobre las preguntas del test"
+}

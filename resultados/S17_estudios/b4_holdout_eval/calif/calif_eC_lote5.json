@@ -1,0 +1,170 @@
+[
+ {
+  "id_ciego": "X113",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Confunde el contexto delimitado de DDD con el límite de una vista o diagrama de contexto, lo atribuye al texto y omite lenguaje ubicuo, mapa de contextos y relaciones."
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce con fidelidad que el contexto no trata sharding ni hashing consistente y no atribuye recomendaciones; correcta pero muy escueta."
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Crítica sólida de la falta de justificación y del diagrama sin leyenda con sugerencias concretas (ADR, contratos, piloto); trata solo de forma parcial las vistas C&C y de despliegue y se contradice sobre la revisión externa."
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Cola durable y escalado cubren la no pérdida, pero no prioriza las alarmas ni controla la ráfaga y propone microservicios, que es un estilo y no una táctica."
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "El orden fijo de locks y la prioridad para el paro de emergencia son adecuados, pero la tercera táctica (pruebas de estrés) no es arquitectónica y no reduce recursos compartidos."
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel a los fragmentos en definición, especialistas y estimación de capacidad, pero presenta los nodos de procesamiento como único elemento sin advertir que el fragmento está cortado."
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Se apoya en los fragmentos y cita la falta de soporte de herramientas, pero concluye que el memorando no es una vista de implementación, en contra de lo que sugiere el texto, y es muy repetitiva."
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien el dinamismo y las formas de cambio con un ejemplo concreto, pero no lo distingue de la variabilidad ni trata la vista C&C ni la interfaz del punto de extensión."
+ },
+ {
+  "id_ciego": "X121",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Define bien el conector con tipos, roles y protocolo, pero no responde si el framework EJB, CORBA o COM debe modelarse como conector o como componente."
+ },
+ {
+  "id_ciego": "X122",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Modo degradado, registro local y redundancia son tácticas válidas, pero no hay táctica de detección en 3 s, no trata duplicados y los rangos no coinciden con las probabilidades."
+ },
+ {
+  "id_ciego": "X123",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición correcta pero incompleta; sobre el framework da un criterio ambiguo sin concluir que en la vista de aplicación conviene el conector y cierra con una justificación confusa."
+ },
+ {
+  "id_ciego": "X124",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien configuración, servicios de respaldo y procesos con un ejemplo concreto, pero la lista de factores es imprecisa y no menciona limitaciones."
+ },
+ {
+  "id_ciego": "X125",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Señala la falta de ingenieros y la inversión, pero no advierte que data mesh es para organizaciones grandes, no lo juzga inviable y no propone un almacén central con BI."
+ },
+ {
+  "id_ciego": "X126",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en la definición y el alcance a nivel de sistema, pero solo nombra el estado como elemento y omite actividades, notación y la relación con la confiabilidad presentes en los fragmentos."
+ },
+ {
+  "id_ciego": "X127",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Caché e índices atacan la consulta y los microservicios pretenden aislar pagos, pero no separa la base ni prioriza pagos y propone un estilo como táctica."
+ },
+ {
+  "id_ciego": "X128",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Identifica bien la falta de experiencia, contratistas y herramientas, pero acepta la premisa de alta concurrencia sin notar que la carga es modesta y sus sugerencias son genéricas."
+ },
+ {
+  "id_ciego": "X129",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce honestamente que falta el capítulo de elección de vistas, pero ignora el fragmento que dice que las propiedades se eligen según el uso y no aporta nada aprovechable."
+ },
+ {
+  "id_ciego": "X130",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Critica la aprobación por silencio, la pasividad y el envío tardío, pero no propone una revisión activa por roles con preguntas y sugiere alargar la reunión a un día."
+ },
+ {
+  "id_ciego": "X131",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Diagnostica el interbloqueo por orden opuesto y propone orden fijo, ruta prioritaria para el paro y tabla versionada con compromisos explícitos; rangos incoherentes y una contradicción menor en el orden."
+ },
+ {
+  "id_ciego": "X132",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Usa la tabla 1 pero ignora la tabla 22 que nombra analistas, clientes y usuarios finales, asigna mal a los analistas y es repetitiva y truncada; sí marca a CTO y CIO como inferencia."
+ },
+ {
+  "id_ciego": "X133",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Caché distribuida, optimización de consultas y separación de pagos atacan el escenario, pero son genéricas, la categoría de seguridad es impropia y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X134",
+  "correccion": 1,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "El contexto no alcanza y la respuesta no lo reconoce; afirma sin sustento que el memorando no es una vista de implementación y solo acierta en ventajas y desventajas generales."
+ },
+ {
+  "id_ciego": "X135",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "mTLS con rechazo del 100 por ciento y modo local seguro en 10 s cubren lo esencial con compromisos de certificados, pero la repetición se trata de forma implícita, falta la notificación y los rangos son incoherentes."
+ },
+ {
+  "id_ciego": "X136",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Critica bien el consenso por silencio y pide comentarios escritos de cada subcontratista y trazabilidad, pero valora como positivo el envío previo, no propone revisión activa y añade pasos poco prácticos."
+ }
+]

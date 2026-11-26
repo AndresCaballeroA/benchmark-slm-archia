@@ -1,0 +1,184 @@
+[
+  {
+    "id_ciego": "X053",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Critica big bang, falta de reversa, tecnología no probada y monitoreo, pero no objeta la fecha previa a matrículas, trata poco el volumen de 2 TB y afirma que el big bang minimiza caídas en pico."
+  },
+  {
+    "id_ciego": "X054",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Lista fiel las seis partes y la diferencia general frente a concreto, pero no explica la medida de respuesta ni describe entorno y artefacto, y cita sin página."
+  },
+  {
+    "id_ciego": "X055",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto: objetivo, mecanismo implícito y las cuatro condiciones; omite el trade off de menor eficiencia y mayor consumo de recursos."
+  },
+  {
+    "id_ciego": "X056",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Muy concreta (perfilar cuellos, híbrido, piloto con carga, idempotencia, trazas), señala latencia añadida y consistencia eventual; leves imprecisiones (DLQ como riesgo) y no dimensiona el broker."
+  },
+  {
+    "id_ciego": "X057",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Confunde ADD 3.0 con una red neuronal convolucional con atención; respuesta totalmente fuera de tema."
+  },
+  {
+    "id_ciego": "X058",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Genérica: menciona costo, capacitación, Kubernetes gestionado y migración por fases, pero no separa hexagonal de disponibilidad, ni redundancia sin estado, ni plan de reversa, ni escenarios medibles."
+  },
+  {
+    "id_ciego": "X059",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre todos los puntos con detalle: riesgo del big bang, mover la ventana, reversa con sistema viejo en solo lectura, ensayos y conciliación de datos, especialistas y operación previa."
+  },
+  {
+    "id_ciego": "X060",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Define, enumera las seis partes, distingue general y concreto, da usos y un ejemplo cuantitativo; llama general a un escenario con valores concretos."
+  },
+  {
+    "id_ciego": "X061",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce correctamente que el contexto no define la táctica, sin inventar citas, pero no aporta ningún contenido sobre la redundancia activa."
+  },
+  {
+    "id_ciego": "X062",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Tres tácticas con replicación síncrona, failover, health checks bajo 5 s y trade offs (latencia, split brain, costo); imprecisiones menores como active active en PostgreSQL y Terraform para autorreparación."
+  },
+  {
+    "id_ciego": "X063",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Elementos y relaciones fieles al contexto con cita de página; el uso para desempeño y confiabilidad queda genérico y sin los mecanismos concretos (cuellos, copias, migración)."
+  },
+  {
+    "id_ciego": "X064",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Cubre el punto único de falla de la base de datos, pero propone multimaster y sharding como tácticas de disponibilidad, no garantiza cero pérdida con replicación síncrona y los rangos no siguen las probabilidades."
+  },
+  {
+    "id_ciego": "X065",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Se niega a responder alegando falta de contexto en una tarea conceptual; sin contenido evaluable."
+  },
+  {
+    "id_ciego": "X066",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Respuesta fiel y citada: seis partes con descripción de entorno y artefacto y la distinción general frente a concreto; la medida de respuesta queda sin ejemplo."
+  },
+  {
+    "id_ciego": "X067",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Correcta pero superficial: desacople, costo y pericia, análisis de cuellos y fases; no advierte que la asincronía no reduce carga ni añade latencia, ni pide escenarios medibles ni manejo de fallos."
+  },
+  {
+    "id_ciego": "X068",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Aborda presupuesto, habilidades, Kubernetes gestionado, piloto y reversa, pero atribuye disponibilidad a hexagonal y microservicios y omite redundancia sin estado, datos redundantes y escenarios medibles."
+  },
+  {
+    "id_ciego": "X069",
+    "correccion": 2,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Acierta en el requisito vago, el límite del escalamiento vertical y la réplica de lectura, pero avala la asincronía total y la capa de abstracción como sólidas sin advertir su sobrecosto."
+  },
+  {
+    "id_ciego": "X070",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Tácticas válidas pero genéricas (balanceo, optimización, caché), conserva PostgreSQL; no aborda la ruta de escritura ni el presupuesto y el rango no sigue las probabilidades."
+  },
+  {
+    "id_ciego": "X071",
+    "correccion": 2,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "DDD localiza el cambio y hay trade offs, pero la arquitectura de eventos se aplica mal a un cambio en tiempo de desarrollo, no aísla proveedores tras un intermediario y los rangos no siguen las probabilidades."
+  },
+  {
+    "id_ciego": "X072",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Correcta: patrón creacional, desacople, tipo elegido por configuración y ejemplos concretos; mezcla Factory Method y Abstract Factory sin distinguirlos y casi no menciona beneficios o costos."
+  },
+  {
+    "id_ciego": "X073",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Define viewtype y caracteriza los tres, pero no explica la relación con estilos y vistas, no da estilos de ejemplo y dice tiempo real en lugar de tiempo de ejecución."
+  },
+  {
+    "id_ciego": "X074",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Fiel y citada: objetivo, mecanismo completo, las cuatro condiciones y el trade off de eficiencia frente a recursos."
+  },
+  {
+    "id_ciego": "X075",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Lista bien las partes y la distinción, pero cita mal el texto (6. Response) e inventa una repetición en la fuente; respuesta duplicada con fuga de razonamiento."
+  },
+  {
+    "id_ciego": "X076",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre los tres enfoques y el trade off riesgo frente a costo con citas fieles; respuesta duplicada con fuga de razonamiento y un rótulo de sección mal asignado."
+  },
+  {
+    "id_ciego": "X077",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Respuesta clara y completa de los tres enfoques y el trade off riesgo frente a costo; atribuye todo a la página 3 y repite el bloque de cita."
+  },
+  {
+    "id_ciego": "X078",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Buena definición con restricción y caracterización de los tres viewtypes, pero no relaciona viewtype, estilo y vista ni da estilos de ejemplo; error menor tiempo de realidad."
+  }
+]

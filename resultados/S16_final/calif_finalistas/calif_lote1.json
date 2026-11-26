@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien la asignación de módulos a equipos, el reflejo de la estructura modular y los equipos de COTS y herramientas, pero no explica por qué es arquitectónico ni da usos de planificación o subcontratación."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Filtros, tuberías y cómputo asíncrono dirigido por datos correctos con el ejemplo de Unix; omite compromisos, variantes y análisis asociados."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Logs estructurados con payment_id, métricas con alertas por minuto y tablero cubren detección y localización con riesgos concretos; no propone trazas distribuidas y responde en inglés."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Detecta carreras, interbloqueos, contención y propone pool acotado con comparación contra la versión secuencial; afirma un costo O(N^2) dudoso, el tamaño del pool es incoherente entre partes y no pide meta de respuesta."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Bloqueo optimista y cola atacan sobreventa y saturación, pero el circuit breaker no es la táctica adecuada para el pico, las rationales son escuetas y los compromisos genéricos."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Acierta con el motor de texto completo en lugar de LIKE, pero la vista materializada no resuelve búsqueda por palabras clave, mezcla réplicas con sharding y la frescura queda mal asignada."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Señala conflictos de escritura y la carga para dos personas, pero tiene errores y contradicciones (respaldo diario para RPO de 15 min, reducir a 1 persona y luego subir a 4, Cassandra para saldos) y no concluye que el activo-activo sobra."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición completa con COTS, herramientas y equipos según experticia, con ejemplos concretos; el porqué arquitectónico queda solo insinuado en los límites de responsabilidad."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Logs centralizados y trazas con OpenTelemetry son pertinentes, pero dos rationales vienen vacías, no hay alertas explícitas para los 5 minutos y el circuit breaker no es táctica de detección."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al fragmento: definición, módulos reentrantes, software de terceros y ejemplo del servidor de correo con la biblioteca de nombres, con cita."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel y completa con citas a las páginas del contexto, los tres grupos con ejemplos y las dos razones; repetitiva y con metacomentarios innecesarios."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Detecta la sobreventa por caché vieja y propone decremento atómico, piloto y reversa, pero afirma que Redis no tiene decremento atómico y llama bloqueo optimista a los scripts Lua; riesgos operativos de Redis parciales."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Reconoce la agregación, el punto único de falla, N+1, complejidad de consultas, caché y autorización, la capacidad del equipo de tres y un piloto con bandera y vuelta a REST."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Excelente en conflictos, costo para dos personas, reformulación hacia RTO y RPO y alternativa activo-pasivo con simulacros; confunde el RPO de 15 min como agresivo y no conserva el centro de datos en la transición."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Reserva por asiento con SELECT FOR UPDATE, cola con límite y expiración atacan sobreventa y tiempo de respuesta, pero la tercera táctica duplica la primera y no declara compromisos."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre la sobreventa, bloqueo de fila o versión en base, tormentas de fallos de caché, capacitación, piloto y reversa; mezcla propuestas incoherentes entre partes como reserva en Redis y transacción conjunta base y Redis."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición correcta con interacciones directas, indirectas y suposiciones requeridas; el equilibrio entre revelar poco y mucho y los distintos interesados aparecen apenas, y falta el tiempo de respuesta."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define la relación es un, su uso para extensión y un ejemplo concreto, pero no explica la diferencia entre herencia de interfaz e implementación ni la sustituibilidad."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos pero mínimos; el ejemplo repite la definición y no menciona cómo se documenta."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reserva pendiente, cola con límite de tasa e índice único cubren sobreventa, respuesta y compromisos concretos; el índice que incluye el usuario no garantizaría unicidad por asiento y hay solapamiento entre tácticas."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto, con los tres grupos, ejemplos y razones adicionales sostenidas por los fragmentos; cita el libro y capítulo pero no los fragmentos concretos."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición completa con interacciones directas, indirectas, tiempo de respuesta y documentar solo lo estable; los distintos interesados quedan solo como vocabulario por vista y responde en inglés."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Detecta la carga repetida de 300 MB, límites serverless, conectividad a la base local, costo y propone lotes acotados con piloto y reversa; errores numéricos (27 pólizas/s, 240 GB) y la saturación de la base y la meta medible quedan parciales."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien estados y cuándo usarlo con ejemplo concreto y fallback, pero no menciona compromisos de ajuste de umbrales ni otros mecanismos complementarios."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre caché válida para lectura, sobreventa, reserva atómica en base, riesgos operativos, piloto y reversa, pero afirma que la propuesta respeta la restricción de no sobrevender y sugiere un Lua que lee la base."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición, propiedades, usos y riesgo de ciclos correctos con ejemplo concreto; no menciona cómo se documenta (matriz o UML)."
+ },
+ {
+  "id_ciego": "X027",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Persistencia local con versiones y subida con reintentos son pertinentes, pero el registro de auditoría como táctica principal es flojo, no define estrategia de resolución de conflictos y no declara compromisos."
+ }
+]

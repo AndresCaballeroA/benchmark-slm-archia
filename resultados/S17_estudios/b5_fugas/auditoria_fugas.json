@@ -1,0 +1,434 @@
+{
+ "generado_con": "arnes/b5_fugas_s17.py",
+ "umbral_13gramas": 13,
+ "umbral_coseno": 0.85,
+ "modelo_embeddings": "Qwen/Qwen3-Embedding-0.6B",
+ "prompts": [
+  {
+   "texto": "L2 (INSTR_CTX, T1 y T2)",
+   "palabras": 85,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.5533,
+   "par_coseno_max": {
+    "oracion_prompt": "Use only what the context supports for claims about the books, and cite each passage you use with the label in brackets at the start of its header.",
+    "test": "T2-02|punto_clave_4"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L2b (INSTR_REF, descartada)",
+   "palabras": 64,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.599,
+   "par_coseno_max": {
+    "oracion_prompt": "If a passage is not relevant, ignore it and rely on sound software architecture knowledge;",
+    "test": "T2-06|punto_clave_4"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L2c (INSTR_CTX_GENERAL, T1)",
+   "palabras": 86,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.5766,
+   "par_coseno_max": {
+    "oracion_prompt": "If no passage was retrieved, or the passages do not cover the question, state that in one short sentence and then answer the question fully from sound, widely accepted software architecture knowledge, without citing it or attributing it to the books.",
+    "test": "T2-04|pregunta"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L9 (REFUERZO de formato)",
+   "palabras": 47,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.5022,
+   "par_coseno_max": {
+    "oracion_prompt": "when a JSON array of exactly 3 objects is requested, return exactly 3, each with all of its required keys.",
+    "test": "T3-02|punto_clave_0"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L11 (GUIA_T1_RUBRICA, S17)",
+   "palabras": 90,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6902,
+   "par_coseno_max": {
+    "oracion_prompt": "at least one concrete example (a specific system, technology or scenario, with enough detail to see how the concept is applied).",
+    "test": "T1-02|punto_clave_5"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L15 (extensión de T1, S17)",
+   "palabras": 12,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.5084,
+   "par_coseno_max": {
+    "oracion_prompt": "Write between 250 and 400 words in total across the three fields.",
+    "test": "T3-02|punto_clave_0"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L12 (PROMPT_HYDE, S17)",
+   "palabras": 27,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.5538,
+   "par_coseno_max": {
+    "oracion_prompt": "Write a short, factual encyclopedic paragraph (about 100 words, in English) that directly answers the following software architecture question.",
+    "test": "T2-05|punto_clave_5"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "prompt de T2 de la línea base (optima)",
+   "palabras": 29,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6273,
+   "par_coseno_max": {
+    "oracion_prompt": "Cite the fragment numbers you used.",
+    "test": "T2-02|punto_clave_4"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "clasificador de ArchIA",
+   "palabras": 47,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6583,
+   "par_coseno_max": {
+    "oracion_prompt": "true if this is a software-architecture question (ADD, tactics, latency, scalability,",
+    "test": "T2-04|pregunta"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "traducción de L1",
+   "palabras": 19,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.4792,
+   "par_coseno_max": {
+    "oracion_prompt": "If it is already in English, repeat it unchanged.",
+    "test": "T4-04|punto_clave_2"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L3 sistema T1 (descartado)",
+   "palabras": 132,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.667,
+   "par_coseno_max": {
+    "oracion_prompt": "Tradeoffs, limitations or when NOT to use it, and how it differs from the closest related concept.",
+    "test": "T2-01|punto_clave_3"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L3 sistema T2 (descartado)",
+   "palabras": 92,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6577,
+   "par_coseno_max": {
+    "oracion_prompt": "do not invent content or citations.",
+    "test": "T2-02|punto_clave_4"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L3 sistema T3 (descartado)",
+   "palabras": 120,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.7242,
+   "par_coseno_max": {
+    "oracion_prompt": "In each rationale explain the mechanism (how it achieves the response measure), mention the numbers of the scenario, and state its main risk or tradeoff.",
+    "test": "T3-01|punto_clave_2"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "L3 sistema T4 (en uso)",
+   "palabras": 132,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.7483,
+   "par_coseno_max": {
+    "oracion_prompt": "restate them as measurable quality attribute scenarios and say which are met, which are not, and what is missing to decide.",
+    "test": "T4-02|punto_clave_4"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "prefijo de T4 de ArchIA (theory)",
+   "palabras": 19,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6963,
+   "par_coseno_max": {
+    "oracion_prompt": "You are assessing the theoretical correctness of a proposed software architecture (patterns, tactics, views, styles).",
+    "test": "T2-04|pregunta"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "prefijo de T4 de ArchIA (viability)",
+   "palabras": 15,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.5908,
+   "par_coseno_max": {
+    "oracion_prompt": "Be realistic and actionable.",
+    "test": "T1-05|punto_clave_3"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "prefijo de T4 de ArchIA (needs)",
+   "palabras": 21,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6137,
+   "par_coseno_max": {
+    "oracion_prompt": "You are checking alignment with user needs and architecture significant requirements (ASRs/QAS).",
+    "test": "T4-05|punto_clave_5"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "instrucción de formato descrito (investigatorSchema)",
+   "palabras": 32,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6042,
+   "par_coseno_max": {
+    "oracion_prompt": "Respond ONLY with a JSON object with these keys:",
+    "test": "T3-02|punto_clave_0"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "instrucción de formato descrito (evaluatorSchema)",
+   "palabras": 32,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6042,
+   "par_coseno_max": {
+    "oracion_prompt": "Respond ONLY with a JSON object with these keys:",
+    "test": "T3-02|punto_clave_0"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "instrucción de formato descrito (TACTICS_ARRAY_SCHEMA)",
+   "palabras": 63,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.666,
+   "par_coseno_max": {
+    "oracion_prompt": "Respond ONLY with a JSON array of exactly 3 objects.",
+    "test": "T3-02|punto_clave_0"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "instrucción de formato descrito (ClassifyOut)",
+   "palabras": 46,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.6049,
+   "par_coseno_max": {
+    "oracion_prompt": "Respond ONLY with a JSON object with these keys:",
+    "test": "T3-02|punto_clave_0"
+   },
+   "supera_0.85": false
+  },
+  {
+   "texto": "envoltura de T3 de ArchIA",
+   "palabras": 88,
+   "n_13gramas_compartidos": 0,
+   "casos_con_13grama": [],
+   "6gramas_compartidos": {},
+   "coseno_max": 0.7426,
+   "par_coseno_max": {
+    "oracion_prompt": "Return exactly THREE tactics that best satisfy this ASR.",
+    "test": "T3-03|punto_clave_0"
+   },
+   "supera_0.85": false
+  }
+ ],
+ "conceptos_T1_test_en_dev": {
+  "T1-01": {
+   "patrones": [
+    "(?-i:\\bADD\\b)",
+    "attribute[- ]driven design"
+   ],
+   "apariciones": []
+  },
+  "T1-02": {
+   "patrones": [
+    "\\bproxy\\b",
+    "\\bproxies\\b"
+   ],
+   "apariciones": [
+    {
+     "conjunto": "dev",
+     "id": "D-T1-07",
+     "tarea": "T1",
+     "campos": [
+      "respuesta_referencia"
+     ],
+     "coseno_pregunta_con_test": 0.3811,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T1-10",
+     "tarea": "T1",
+     "campos": [
+      "respuesta_referencia",
+      "puntos_clave"
+     ],
+     "coseno_pregunta_con_test": 0.3017,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T4-04",
+     "tarea": "T4",
+     "campos": [
+      "respuesta_referencia",
+      "puntos_clave"
+     ],
+     "coseno_pregunta_con_test": 0.3067,
+     "tipo": "tema"
+    }
+   ]
+  },
+  "T1-03": {
+   "patrones": [
+    "\\bfactory\\b",
+    "\\bf[aá]brica\\b"
+   ],
+   "apariciones": []
+  },
+  "T1-04": {
+   "patrones": [
+    "quality attribute scenario",
+    "escenario[s]? de atributo"
+   ],
+   "apariciones": []
+  },
+  "T1-05": {
+   "patrones": [
+    "utility tree",
+    "[aá]rbol de utilidad"
+   ],
+   "apariciones": []
+  },
+  "T1-06": {
+   "patrones": [
+    "viewtype"
+   ],
+   "apariciones": [
+    {
+     "conjunto": "dev",
+     "id": "D-T1-01",
+     "tarea": "T1",
+     "campos": [
+      "pregunta",
+      "respuesta_referencia"
+     ],
+     "coseno_pregunta_con_test": 0.6747,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T1-02",
+     "tarea": "T1",
+     "campos": [
+      "pregunta",
+      "respuesta_referencia"
+     ],
+     "coseno_pregunta_con_test": 0.7088,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T1-03",
+     "tarea": "T1",
+     "campos": [
+      "respuesta_referencia"
+     ],
+     "coseno_pregunta_con_test": 0.3813,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T1-04",
+     "tarea": "T1",
+     "campos": [
+      "pregunta"
+     ],
+     "coseno_pregunta_con_test": 0.6731,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T1-08",
+     "tarea": "T1",
+     "campos": [
+      "respuesta_referencia",
+      "puntos_clave"
+     ],
+     "coseno_pregunta_con_test": 0.5621,
+     "tipo": "tema"
+    },
+    {
+     "conjunto": "dev",
+     "id": "D-T1-09",
+     "tarea": "T1",
+     "campos": [
+      "pregunta"
+     ],
+     "coseno_pregunta_con_test": 0.6278,
+     "tipo": "tema"
+    }
+   ]
+  }
+ }
+}

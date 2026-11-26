@@ -1,0 +1,4 @@
+ollama reiniciado en frío 2026-11-23T02:52:23Z MAX_LOADED=2 CTX=8192
+capacidades de granite4.2:8b-q4_K_M: tools thinking completion
+memory.used [MiB]
+21287 MiB

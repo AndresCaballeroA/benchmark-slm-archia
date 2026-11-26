@@ -1,0 +1,174 @@
+{
+ "descripcion": "Decisiones prerregistradas del S17. Cada sección lleva su fecha; todas son anteriores a la evaluación que gobiernan.",
+ "prerregistro_C2": {
+  "fecha_utc": "2026-11-24T17:38:53Z",
+  "fecha_colombia": "2026-11-24 12:38",
+  "estado_al_registrar": "Ninguna palanca de T1 se ha corrido ni calificado. El dev ampliado de T1 no existe aún (lo construye un subagente). El holdout fresco está en construcción y nadie de la sesión principal lo ha leído.",
+  "referencia": "Granite recomendada (combinación del S16: cfg_granite_sin_L2c_L9_L10.json, sin razonamiento, L1 + L2c en T1) sobre el dev ampliado de T1 (30 casos)",
+  "regla_adopcion": "Una variante de T1 se adopta si, en el dev ampliado de T1 (30 casos, 1 evaluador ciego, en la MISMA hoja que la referencia), la diferencia pareada de la media de T1 (variante menos referencia) tiene IC95 bootstrap con límite inferior mayor que 0, y ninguno de los tres ejes baja más de 0.2 (diferencia media por eje mayor o igual a -0.2).",
+  "candidatas_ronda1": {
+   "L11": "prompt de T1 guiado por la rúbrica: guía por campo del investigatorSchema (definición precisa, propósito y relación con atributos de calidad; cuándo usar y cuándo no, compromisos o costos; un ejemplo concreto). Palanca prompt_t1 = rubrica en correr_s14.py.",
+   "L12": "recuperación propia de T1 (arnes/contextos_t1_s17.py): modo q o hyde (respuesta hipotética de Granite + unión de candidatos, reordenador bge contra la pregunta), k y τ propios de T1, y sin_contexto_t1 = omitir (si no llega ningún pasaje, no se agrega bloque de contexto). Selección interna ANTES de calificar, solo con las páginas fuente del dev ampliado: máximo acierto (alguna página de oro entregada) en los casos dentro del corpus, con falso contexto en los casos fuera del corpus menor o igual que el de L1 (modo q, k 4, τ 0.05); desempate por mayor recall de páginas y después menos páginas.",
+   "L13": "razonamiento activado solo en T1 (Granite declara la capacidad thinking): sin reasoning_effort none, tope de salida 8192 y contexto 16384, como el modo pensar del S16. Se mide la latencia.",
+   "L14": "Best-of-N solo en T1 con el selector Skywork-Reward-V2-Qwen3-1.7B del S14 (N=4: voraz + 3 muestras con temperatura 0.7 y top_p 0.8).",
+   "L15": "extensión objetivo de la respuesta de T1: entre 250 y 400 palabras en total en los tres campos (C1: las respuestas cortas tienen menos viabilidad y alineación; Granite tiene mediana de 165 palabras en T1 del test y 243 en el dev).",
+   "otro_modelo_solo_T1": "No se prueba en la ronda 1: ninguna configuración local ya medida supera claramente a Granite en T1 (test S16: Granite 3.17, 27B 3.28, 4B 2.89; el 27B no cabe con el disco libre de hoy)."
+  },
+  "ronda2_combinaciones": "Se combinan las palancas cuya diferencia puntual de la media de T1 en la ronda 1 sea mayor que 0 (si son 2 o más): UNA combinación con todas ellas, calificada en una hoja nueva junto con la referencia otra vez (cada comparación dentro de una sola hoja). La misma regla de adopción.",
+  "eleccion_final": "Entre las variantes que cumplan la regla (de la ronda 1 o de la 2, cada una frente a la referencia de su hoja), se elige la de mayor diferencia de la media de T1; empate: menor latencia p95 de T1. Si ninguna cumple, no hay variante: B4 va sin ella y C3 no se corre (se documenta qué se probó y por qué no funcionó).",
+  "efecto_en_otras_tareas": "Todas las candidatas cambian solo las llamadas de T1 (campos específicos de T1 en la configuración); T2, T3 y T4 quedan idénticos por construcción. Si la variante elegida cambiara algo fuera de T1, se verifica en el dev completo que T2, T3 y T4 no bajen.",
+  "comparaciones_multiples": "Se prueban 5 candidatas más, a lo sumo, una combinación: el IC95 de cada comparación no está corregido por multiplicidad. Por eso la evidencia confirmatoria es el holdout fresco (B4) y no el dev."
+ },
+ "plan_B4": {
+  "fecha_utc": "2026-11-24T17:38:53Z",
+  "configuraciones": [
+   "base (S14_optima con recuperación local, palancas/base.json)",
+   "pila_v2 (final del S14)",
+   "granite_rec (combinación del S16)",
+   "q35_4b (alternativa del S16)",
+   "granite_T1 (Granite con la variante de T1 elegida en C2, si la hay)"
+  ],
+  "calificacion": "una sola hoja ciega con todas las configuraciones, 3 evaluadores independientes por ítem, mediana por eje",
+  "reporte": "media, ejes y calidad por tarea con el umbral S6; diferencias pareadas con IC95; si el orden y los veredictos del test se mantienen",
+  "gpt-5-mini": "No se corre salvo autorización explícita del autor en el chat de esta máquina.",
+  "apertura": "El holdout se abre una sola vez: la hoja de B4 (y la variante de T1 dentro de ella, que es la parte de holdout de C3). Las corridas de los modelos sobre el holdout se hacen con scripts sin que la sesión principal lea el contenido."
+ },
+ "plan_C3": {
+  "fecha_utc": "2026-11-24T17:38:53Z",
+  "uso_del_test": "tercer uso del test congelado (después del S14 y del S16), prerregistrado, solo T1 (6 casos)",
+  "corridas": "variante elegida en C2, 3 repeticiones desde arranque en frío, con los contextos del test calculados con la misma tubería de la variante",
+  "hoja": "hoja nueva, 3 evaluadores, mediana por eje: variante r1, r2 y r3, más las salidas de T1 ya existentes de granite_rec-r1 (S16), gpt-5-mini (S10), optima_r1 (línea base) y q38_27b_techo-r1 (27B)",
+  "comparacion_primaria": "variante r1 menos granite_rec r1 en la media de T1, pareada por caso, IC95 bootstrap; secundaria: media de r1 a r3 de la variante",
+  "nota": "n = 6 casos: el IC95 será ancho; T1-01 (fuera del corpus) da 0 en las 6 configuraciones del S16, y C1 lo identificó leyendo las justificaciones del test (pedido explícito de C1). Por eso la evidencia limpia de T1 es el holdout."
+ },
+ "hashes_codigo": {
+  "correr_s14.py": "366d6ec6b3f4130ab2f4e780e44565945de162f1b2fdab29aa6aae739dd168a6",
+  "contextos_t1_s17.py": "2ffb5e109b521c37d80a2bbd649a03048003b78de6b69f0b4b476efccbc21212",
+  "rag_s14.py": "282a91d699ff22cedda4471f605cd35fde2c0a3267cccbcb8374df71e1d3b426",
+  "hoja_ciega_s14.py": "036f45dbe98f45ed2350228975e3d94e7b9bcf81b6d9241d8ab79d2a12bee8f3",
+  "comparar_s14.py": "687437f8b9b10381421f4139b8c9645d55a6f4b581fa2eeec6ba57d5723ce780",
+  "descontaminar_s14.py": "5790bb1bae07a0a484a307a0771db7e4755810cf0bfa3400abb2f3bf5d29fd62"
+ },
+ "incidencias": [
+  {
+   "fecha_utc": "2026-11-24T22:26:25Z",
+   "tipo": "exposición parcial del holdout",
+   "detalle": "El informe final del subagente que construyó el dev ampliado de T1 nombró los dos conceptos del dev que se descartaron por chocar con el holdout (coseno 0.91 y 0.98). Eso deja ver a la sesión principal dos temas de T1 del holdout. No se leyó ningún caso del holdout. Las palancas, la regla de adopción y su código estaban congelados antes (prerregistro de las 12:38, con hashes); nada se diseñó ni se cambió después de esto.",
+   "tambien": "Un evaluador de B3 leyó por accidente ítems de otro lote de la misma hoja (archivo temporal compartido en el scratchpad); sin llaves ni notas; declaró no usarlos."
+  },
+  {
+   "fecha_colombia": "2026-11-25 01:50",
+   "tipo": "lectura de ~/.clave_openai por un programa (sin llamadas de pago)",
+   "detalle": "En E2 (sistema_s17.sh, 24 nov 18:29 a 18:55 hora de Colombia), arnes/proxy_archia.py (código del S10, reutilizado en S14 y S16) cargó en memoria ~/.clave_openai al arrancar, porque lee esa ruta por omisión si OPENAI_KEY_FILE no está definida (log ~/logs/S17/proxy_s17.log: 'clave OpenAI cargada'). Hora de acceso del archivo: 2026-11-24 23:29:13 UTC. La sesión principal no leyó ni imprimió la clave; el proxy no la escribe en ningún log.",
+   "efecto": "Ninguna llamada de pago: las 315 peticiones registradas por el proxy en las 3 corridas fueron hacia Ollama local (destino 'ollama'); embeddings locales (nomic-embed-text). Incumple la regla 'no leas ~/.clave_openai' aunque no hubo gasto.",
+   "correccion": "sistema_s17.sh exporta OPENAI_KEY_FILE=/nonexistent/sin_clave antes de arrancar el proxy (respaldo en ~/logs/S17/sistema_s17.antes_incidencia.sh.txt). Ningún otro guion del S17 usa el proxy."
+  }
+ ],
+ "eleccion_C2": {
+  "fecha_utc": "2026-11-25T06:44:52Z",
+  "fecha_colombia": "2026-11-25 01:44",
+  "estado_al_registrar": "Antes de calificar nada del holdout (B4) y antes de correr la variante en el test (C3). El holdout ya está corrido con las 4 configuraciones, sin calificar; la variante aún no se ha corrido en el holdout ni en el test.",
+  "ronda1": {
+   "L11_menos_ref": {
+    "dif_media": 0.556,
+    "ic95": [
+     0.378,
+     0.722
+    ],
+    "dif_ejes": {
+     "correccion": -0.333,
+     "viabilidad": 1.3,
+     "alineacion": 0.7
+    },
+    "cumple_regla": false
+   },
+   "L12_menos_ref": {
+    "dif_media": 0.011,
+    "ic95": [
+     -0.267,
+     0.256
+    ],
+    "dif_ejes": {
+     "correccion": -0.1,
+     "viabilidad": 0.1,
+     "alineacion": 0.033
+    },
+    "cumple_regla": false
+   },
+   "L13_menos_ref": {
+    "dif_media": -0.378,
+    "ic95": [
+     -0.6,
+     -0.178
+    ],
+    "dif_ejes": {
+     "correccion": -0.067,
+     "viabilidad": -0.667,
+     "alineacion": -0.4
+    },
+    "cumple_regla": false
+   },
+   "L14_menos_ref": {
+    "dif_media": -0.044,
+    "ic95": [
+     -0.233,
+     0.144
+    ],
+    "dif_ejes": {
+     "correccion": 0.1,
+     "viabilidad": -0.133,
+     "alineacion": -0.1
+    },
+    "cumple_regla": false
+   },
+   "L15_menos_ref": {
+    "dif_media": 0.089,
+    "ic95": [
+     -0.056,
+     0.233
+    ],
+    "dif_ejes": {
+     "correccion": 0.0,
+     "viabilidad": 0.1,
+     "alineacion": 0.167
+    },
+    "cumple_regla": false
+   }
+  },
+  "ronda2": {
+   "combinacion": "L11 + L12 + L15 (las palancas con diferencia puntual > 0 en la ronda 1)",
+   "hoja": "c2_palancas_t1/calif_r2 (60 ítems, referencia recalificada en la misma hoja)",
+   "dif_media": 0.667,
+   "ic95": [
+    0.411,
+    0.911
+   ],
+   "dif_ejes": {
+    "correccion": -0.2,
+    "viabilidad": 1.433,
+    "alineacion": 0.767
+   },
+   "ic95_ejes": {
+    "correccion": [
+     -0.5,
+     0.067
+    ],
+    "viabilidad": [
+     1.167,
+     1.7
+    ],
+    "alineacion": [
+     0.433,
+     1.067
+    ]
+   },
+   "cumple_regla": true
+  },
+  "variante_elegida": "L11_L12_L15",
+  "config": "c2_palancas_t1/cfg_L11_L12_L15.json",
+  "config_sha256": "12f9af5123d73c7a01d412b7d1780fb35f44f848a9511ba0bb10e1b865c45726",
+  "nota_limite": "La corrección baja exactamente 0.200 (suma de diferencias -6 en 30 casos), en el límite de la regla (diferencia por eje mayor o igual a -0.2): cumple, pero sin margen. Se reporta así en B4 y C3.",
+  "efecto_en_otras_tareas": "Todos los campos de la variante (prompt_t1, largo_t1, contextos_t1, sin_contexto_t1) son específicos de T1: T2, T3 y T4 quedan idénticos por construcción; no hace falta correr el dev completo.",
+  "siguiente": "B4: correr la variante en los 8 casos de T1 del holdout (etiqueta granite_T1var) y calificar la hoja única de 5 configuraciones con 3 evaluadores. C3: 3 repeticiones de la variante en los 6 casos de T1 del test (tercer uso prerregistrado del test)."
+ }
+}

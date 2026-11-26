@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X028",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre los seis puntos con escenarios medibles, réplica de lectura, consultas síncronas del cajero y piloto con carga; elogia como positivo la asincronía para el cajero, que luego contradice."
+  },
+  {
+    "id_ciego": "X029",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición correcta de Factory Method con caso de uso por configuración y ejemplo GUI; no menciona beneficios ni costos y apenas toca el desacoplamiento de clientes."
+  },
+  {
+    "id_ciego": "X030",
+    "correccion": 3,
+    "viabilidad": 5,
+    "alineacion": 3,
+    "justificacion": "Muy concreta en alcance, equipo, piloto y alternativa ligera, pero avala la saga para notificaciones como garante de atomicidad y apenas trata la consistencia eventual de saldos."
+  },
+  {
+    "id_ciego": "X031",
+    "correccion": 2,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Malinterpreta el fragmento y da un fin circular negando la reducción del tiempo de respuesta; razonamiento expuesto y repetitivo, sin reconocer con claridad que el contexto no alcanza."
+  },
+  {
+    "id_ciego": "X032",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Genérica: no identifica la contención entre el reporte y la facturación ni pide metas medibles; sugiere microservicios y ORM sin justificación; sí señala el sobrecosto de la abstracción y el escalado vertical como paliativo."
+  },
+  {
+    "id_ciego": "X033",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel al fragmento de SAIP 4.5: foco en un atributo, tradeoffs controlados por el diseñador e incorporados en los patrones, con cita; omite las razones para catalogar tácticas."
+  },
+  {
+    "id_ciego": "X034",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce correctamente que el contexto no cubre la redundancia activa y no inventa citas, pero no aporta contenido útil."
+  },
+  {
+    "id_ciego": "X035",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Confunde viewtype con vista o diagrama UML; no nombra los tres viewtypes ni la relación con estilo y vista."
+  },
+  {
+    "id_ciego": "X036",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Define el utility tree como un árbol de servicios auxiliares, concepto ajeno a ATAM y a los atributos de calidad."
+  },
+  {
+    "id_ciego": "X037",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Reconoce auditoría y complejidad para cuatro desarrolladores, pero atribuye atomicidad a la saga, no cuestiona su uso para notificaciones, ignora la consistencia eventual y no pide cuantificar."
+  },
+  {
+    "id_ciego": "X038",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce que el contexto recuperado no trata la táctica y no inventa citas; no aporta contenido y responde en inglés a una pregunta en español."
+  },
+  {
+    "id_ciego": "X039",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Tres tácticas válidas con campos y rangos coherentes y riesgos declarados, pero genéricas, poco ligadas a los 200 ms y sin atacar la contención de escritura en PostgreSQL."
+  },
+  {
+    "id_ciego": "X040",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Lista las seis partes y distingue escenario general y concreto con cita fiel; no explica la medida de respuesta ni describe entorno y artefacto aunque el contexto los traía."
+  },
+  {
+    "id_ciego": "X041",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce que el contexto es parcial y no atribuye mal la fuente, pero ni siquiera describe el big bang que el fragmento sí definía."
+  },
+  {
+    "id_ciego": "X042",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Superficial: da por hecho que Kafka resuelve latencia y coordinación sin advertir que la asincronía no reduce carga; solo menciona diagnóstico de cuellos de botella, fases y capacitación."
+  },
+  {
+    "id_ciego": "X043",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Confunde la propuesta con una migración a microservicios y no separa modificabilidad de disponibilidad; menciona Kubernetes gestionado, capacitación y fases, pero sin escenarios medibles ni plan de reversa."
+  },
+  {
+    "id_ciego": "X044",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Muy completa en riesgos del big bang, volumen de datos, tecnología nueva, operación y reversa con sistema viejo disponible; trata como positivo salir antes de matrículas y no pide mover la ventana con claridad."
+  },
+  {
+    "id_ciego": "X045",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Plan concreto con coexistencia, reversa probada, monitoreo previo, capacitación y escenarios medibles; presenta como positivo migrar justo antes de matrículas y solo ajusta la ventana a medias."
+  },
+  {
+    "id_ciego": "X046",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Capta el propósito y la priorización por importancia y dificultad, pero no ubica el árbol en ATAM de forma explícita y el ejemplo usa niveles de prioridad en lugar de refinamientos con escenarios medibles."
+  },
+  {
+    "id_ciego": "X047",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Describe el utility tree como un mapa de dependencias entre servicios, concepto equivocado que no se relaciona con atributos de calidad."
+  },
+  {
+    "id_ciego": "X048",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 0,
+    "justificacion": "Reconoce con acierto que los fragmentos no tratan tácticas ni patrones, pero no cubre ningún punto clave."
+  },
+  {
+    "id_ciego": "X049",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Pooling, asincronía y caché de plantillas con justificación ligada a 200 ms, 10 000 usuarios y presupuesto, con riesgos claros; hacer asíncrona la persistencia de la factura misma es discutible."
+  },
+  {
+    "id_ciego": "X050",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define la táctica como decisión de diseño que afecta la respuesta de un atributo y contrasta bien los tradeoffs; mezcla en una cita textos de dos fragmentos y omite las razones para catalogar."
+  },
+  {
+    "id_ciego": "X051",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Propone fases, servicios no críticos primero, Kafka gestionado y alternativas más simples, pero afirma que la asincronía reduce carga y latencia y no pide escenarios medibles ni diagnóstico de la causa raíz."
+  },
+  {
+    "id_ciego": "X052",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Caso de uso por configuración con ejemplo de conexiones a bases de datos, pero no lo presenta como patrón creacional ni distingue variantes ni menciona beneficios o costos."
+  },
+  {
+    "id_ciego": "X053",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel al fragmento de SAIP con cita y reconoce que no hay definición formal en el texto; omite las razones para catalogar tácticas y su refinamiento, que el contexto sí traía."
+  },
+  {
+    "id_ciego": "X054",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Definición y usos correctos con ejemplos de proxy de protección, perezoso y de red; no lo relaciona con la táctica de usar un intermediario ni menciona costos como la latencia extra."
+  }
+]

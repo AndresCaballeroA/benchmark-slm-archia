@@ -1,0 +1,487 @@
+{
+ "items": [
+  {
+   "id": "D-T1-01",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [
+    "terminologia_de_un_libro"
+   ],
+   "razon": "Es la definición de Parnas, núcleo del concepto; la frase 'especialización de depends-on' es de DSA pero accesoria."
+  },
+  {
+   "id": "D-T1-01",
+   "indice_punto": 1,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "lista_completa",
+    "terminologia_de_un_libro"
+   ],
+   "razon": "La pregunta pide el uso, pero el punto fija la lista de cuatro propósitos de DSA; un experto daría subconjuntos e impacto sin los cuatro."
+  },
+  {
+   "id": "D-T1-01",
+   "indice_punto": 2,
+   "clase": "idiosincratico",
+   "exige": [
+    "terminologia_de_un_libro"
+   ],
+   "razon": "La notación (matriz o UML <<use>>) es guía de documentación de DSA que la pregunta no pide."
+  },
+  {
+   "id": "D-T1-01",
+   "indice_punto": 3,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "El ejemplo es correcto y fácil de dar, pero la pregunta no lo pide."
+  },
+  {
+   "id": "D-T1-01",
+   "indice_punto": 4,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Distinguir uses de invocación en tiempo de ejecución y del estilo en capas es parte clásica del concepto."
+  },
+  {
+   "id": "D-T1-02",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La relación 'es un' con padre común e hijos que varían es la definición habitual de generalización."
+  },
+  {
+   "id": "D-T1-02",
+   "indice_punto": 1,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "terminologia_de_un_libro"
+   ],
+   "razon": "El propósito está pedido, pero el punto lo fija como 'extensión y evolución' (encabezado de DSA); otro experto daría reutilización o polimorfismo."
+  },
+  {
+   "id": "D-T1-02",
+   "indice_punto": 2,
+   "clase": "estandar",
+   "exige": [
+    "compromisos_o_costos"
+   ],
+   "razon": "La distinción entre herencia de interfaz e implementación está pedida y es clásica (sustituibilidad, GoF, Liskov)."
+  },
+  {
+   "id": "D-T1-02",
+   "indice_punto": 3,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "El ejemplo de padre con variantes no está pedido por la pregunta."
+  },
+  {
+   "id": "D-T1-02",
+   "indice_punto": 4,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "No confundir 'es un' con 'parte de' es básico en cualquier explicación correcta."
+  },
+  {
+   "id": "D-T1-03",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Filtros y tuberías con sus propiedades son los elementos del estilo según Shaw y Garlan, y la pregunta los pide."
+  },
+  {
+   "id": "D-T1-03",
+   "indice_punto": 1,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Cómputo incremental e independiente, sin conocer a los vecinos, es la descripción clásica y está pedida."
+  },
+  {
+   "id": "D-T1-03",
+   "indice_punto": 2,
+   "clase": "parcialmente_estandar",
+   "exige": [],
+   "razon": "Restricciones, variantes o análisis (latencia, buffers, planificabilidad) son conocidos pero no pedidos; la parte de análisis viene de DSA."
+  },
+  {
+   "id": "D-T1-03",
+   "indice_punto": 3,
+   "clase": "estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "La pregunta pide explícitamente un ejemplo y los citados son los canónicos."
+  },
+  {
+   "id": "D-T1-03",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "compromisos_o_costos",
+    "cuando_usar_o_no"
+   ],
+   "razon": "Las desventajas (aplicaciones interactivas, sobrecosto de transformación) son habituales, pero la pregunta no las pide."
+  },
+  {
+   "id": "D-T1-04",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Clientes, servidores y conector solicitud respuesta son la definición estándar del estilo."
+  },
+  {
+   "id": "D-T1-04",
+   "indice_punto": 1,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La asimetría (el cliente conoce al servidor e inicia) es el rasgo definitorio del estilo."
+  },
+  {
+   "id": "D-T1-04",
+   "indice_punto": 2,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La pregunta pide los análisis y la lista admite cualquier par habitual (desempeño, confiabilidad, seguridad)."
+  },
+  {
+   "id": "D-T1-04",
+   "indice_punto": 3,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "El contraste con peer-to-peer está pedido y es la diferencia clásica entre ambos estilos."
+  },
+  {
+   "id": "D-T1-04",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "El ejemplo es trivial de dar, pero la pregunta no lo pide."
+  },
+  {
+   "id": "D-T1-05",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Definir el diagrama de contexto como el sistema y su entorno que fija el alcance es estándar."
+  },
+  {
+   "id": "D-T1-05",
+   "indice_punto": 1,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "lista_completa",
+    "terminologia_de_un_libro"
+   ],
+   "razon": "Entidad y externos son estándar, pero exigir además la clave (leyenda) como lista completa sigue a DSA."
+  },
+  {
+   "id": "D-T1-05",
+   "indice_punto": 2,
+   "clase": "idiosincratico",
+   "exige": [
+    "lista_completa",
+    "terminologia_de_un_libro",
+    "fuente_o_autor_especifico"
+   ],
+   "razon": "La lista del TLCD con funciones del sistema y declaración de misión depende de DSA; otros marcos (C4, análisis estructurado) no la incluyen."
+  },
+  {
+   "id": "D-T1-05",
+   "indice_punto": 3,
+   "clase": "parcialmente_estandar",
+   "exige": [],
+   "razon": "Omitir el detalle interno es estándar, pero la ausencia de información temporal es un matiz de DSA que un experto podría no mencionar."
+  },
+  {
+   "id": "D-T1-05",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "El ejemplo no está pedido por la pregunta."
+  },
+  {
+   "id": "D-T1-06",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La interfaz como frontera de interacción del elemento con su entorno es la definición habitual (Parnas, DSA)."
+  },
+  {
+   "id": "D-T1-06",
+   "indice_punto": 1,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "terminologia_de_un_libro"
+   ],
+   "razon": "Recursos, interacciones indirectas y propiedades de calidad son correctos, pero la división directa e indirecta es formulación de DSA."
+  },
+  {
+   "id": "D-T1-06",
+   "indice_punto": 2,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "compromisos_o_costos"
+   ],
+   "razon": "Revelar solo lo confiable remite al ocultamiento de información de Parnas, pero la formulación como equilibrio es de DSA."
+  },
+  {
+   "id": "D-T1-06",
+   "indice_punto": 3,
+   "clase": "idiosincratico",
+   "exige": [
+    "terminologia_de_un_libro"
+   ],
+   "razon": "Que distintos interesados necesiten documentos de interfaz distintos es guía de DSA; una respuesta experta puede omitirlo sin estar mal."
+  },
+  {
+   "id": "D-T1-06",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "El ejemplo de interfaz documentada no está pedido por la pregunta."
+  },
+  {
+   "id": "D-T1-07",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Patrón de resiliencia que corta llamadas a una dependencia que falla y falla rápido: definición estándar (Nygard, Fowler)."
+  },
+  {
+   "id": "D-T1-07",
+   "indice_punto": 1,
+   "clase": "estandar",
+   "exige": [
+    "lista_completa"
+   ],
+   "razon": "Los tres estados y sus transiciones por umbral y temporizador son el núcleo de cualquier descripción del patrón."
+  },
+  {
+   "id": "D-T1-07",
+   "indice_punto": 2,
+   "clase": "estandar",
+   "exige": [
+    "cuando_usar_o_no"
+   ],
+   "razon": "La pregunta pide cuándo usarlo y fallas en cascada con agotamiento de recursos es la respuesta canónica."
+  },
+  {
+   "id": "D-T1-07",
+   "indice_punto": 3,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "Mecanismos complementarios son habituales, pero el ejemplo no está pedido y el punto los exige juntos."
+  },
+  {
+   "id": "D-T1-07",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "compromisos_o_costos"
+   ],
+   "razon": "Los costos son conocidos pero no pedidos; la cláusula de no atribuir a los libros del corpus no es visible para quien responde."
+  },
+  {
+   "id": "D-T1-08",
+   "indice_punto": 0,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "fuente_o_autor_especifico"
+   ],
+   "razon": "Kruchten viene en la pregunta; relacionarlo con RUP es correcto y conocido pero no indispensable."
+  },
+  {
+   "id": "D-T1-08",
+   "indice_punto": 1,
+   "clase": "estandar",
+   "exige": [
+    "lista_completa"
+   ],
+   "razon": "Enumerar las cinco vistas es exactamente lo que pide la pregunta; el punto acepta ambas nomenclaturas."
+  },
+  {
+   "id": "D-T1-08",
+   "indice_punto": 2,
+   "clase": "estandar",
+   "exige": [
+    "lista_completa"
+   ],
+   "razon": "La preocupación de cada vista es parte esencial de explicar el modelo."
+  },
+  {
+   "id": "D-T1-08",
+   "indice_punto": 3,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Los escenarios como el '+1' que integra y valida es central en el artículo de Kruchten."
+  },
+  {
+   "id": "D-T1-08",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto",
+    "terminologia_de_un_libro"
+   ],
+   "razon": "No pedido; la alternativa de relacionarlo con los viewtypes de módulos, C&C y asignación sigue a DSA."
+  },
+  {
+   "id": "D-T1-09",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La pregunta nombra el estilo y la asignación de módulos a equipos es su definición directa."
+  },
+  {
+   "id": "D-T1-09",
+   "indice_punto": 1,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Que la estructura de equipos refleje la de módulos (ley de Conway) responde de forma estándar a la pregunta."
+  },
+  {
+   "id": "D-T1-09",
+   "indice_punto": 2,
+   "clase": "idiosincratico",
+   "exige": [
+    "terminologia_de_un_libro"
+   ],
+   "razon": "Incluir adquisición de COTS y herramientas o entornos de soporte es un detalle propio de DSA no visible en la pregunta."
+  },
+  {
+   "id": "D-T1-09",
+   "indice_punto": 3,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La pregunta pide por qué es arquitectónico; coordinación en las fronteras de módulos es la razón habitual."
+  },
+  {
+   "id": "D-T1-09",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "Un uso o ejemplo es fácil de dar, pero la pregunta no lo pide."
+  },
+  {
+   "id": "D-T1-10",
+   "indice_punto": 0,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "Reemplazo incremental hasta retirar el sistema heredado es la definición de Fowler."
+  },
+  {
+   "id": "D-T1-10",
+   "indice_punto": 1,
+   "clase": "estandar",
+   "exige": [],
+   "razon": "La fachada o proxy de enrutamiento es el mecanismo estándar y la pregunta pide cómo se aplica."
+  },
+  {
+   "id": "D-T1-10",
+   "indice_punto": 2,
+   "clase": "estandar",
+   "exige": [
+    "cuando_usar_o_no"
+   ],
+   "razon": "El contraste con la reescritura de golpe es parte habitual de la explicación del patrón."
+  },
+  {
+   "id": "D-T1-10",
+   "indice_punto": 3,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "compromisos_o_costos"
+   ],
+   "razon": "Los compromisos son conocidos, pero la pregunta no los pide."
+  },
+  {
+   "id": "D-T1-10",
+   "indice_punto": 4,
+   "clase": "parcialmente_estandar",
+   "exige": [
+    "ejemplo_concreto"
+   ],
+   "razon": "El ejemplo no está pedido; la cláusula de no atribuir a los libros del corpus no es visible para quien responde."
+  }
+ ],
+ "resumen": {
+  "n_puntos": 50,
+  "estandar": 26,
+  "parcialmente_estandar": 20,
+  "idiosincratico": 4,
+  "por_exigencia": {
+   "ejemplo_concreto": 10,
+   "compromisos_o_costos": 5,
+   "cuando_usar_o_no": 3,
+   "fuente_o_autor_especifico": 2,
+   "terminologia_de_un_libro": 10,
+   "lista_completa": 6,
+   "ninguna": 20
+  },
+  "por_caso": {
+   "D-T1-01": {
+    "estandar": 2,
+    "parcialmente_estandar": 2,
+    "idiosincratico": 1
+   },
+   "D-T1-02": {
+    "estandar": 3,
+    "parcialmente_estandar": 2,
+    "idiosincratico": 0
+   },
+   "D-T1-03": {
+    "estandar": 3,
+    "parcialmente_estandar": 2,
+    "idiosincratico": 0
+   },
+   "D-T1-04": {
+    "estandar": 4,
+    "parcialmente_estandar": 1,
+    "idiosincratico": 0
+   },
+   "D-T1-05": {
+    "estandar": 1,
+    "parcialmente_estandar": 3,
+    "idiosincratico": 1
+   },
+   "D-T1-06": {
+    "estandar": 1,
+    "parcialmente_estandar": 3,
+    "idiosincratico": 1
+   },
+   "D-T1-07": {
+    "estandar": 3,
+    "parcialmente_estandar": 2,
+    "idiosincratico": 0
+   },
+   "D-T1-08": {
+    "estandar": 3,
+    "parcialmente_estandar": 2,
+    "idiosincratico": 0
+   },
+   "D-T1-09": {
+    "estandar": 3,
+    "parcialmente_estandar": 1,
+    "idiosincratico": 1
+   },
+   "D-T1-10": {
+    "estandar": 3,
+    "parcialmente_estandar": 2,
+    "idiosincratico": 0
+   }
+  }
+ }
+}

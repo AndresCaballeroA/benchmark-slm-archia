@@ -1,0 +1,14 @@
+{
+  "descripcion": "Corrida 2: mejoras sobre la corrida 1. Modo descrito (campos en prosa, como el prompt del clasificador) con reintento que devuelve el error, y modo guiado con limite de salida de 2048 tokens.",
+  "casos": "../conjunto_evaluacion/casos.jsonl",
+  "resultados": "../resultados",
+  "corpus": "../corpus",
+  "backend": "openai",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "modelos": ["qwen2.5:3b", "phi3.5", "llama3.2:3b"],
+  "modos_formato": ["descrito", "json_schema"],
+  "retro_en_modos": ["descrito"],
+  "num_ctx": 8192,
+  "reintentos": 1,
+  "max_tokens": 2048
+}

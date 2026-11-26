@@ -1,0 +1,136 @@
+{
+ "base": "q25_7b",
+ "candidata": "q38_27b",
+ "excluidos": [],
+ "tareas": [],
+ "calidad": {
+  "q25_7b": {
+   "correccion": 3.925,
+   "viabilidad": 3.075,
+   "alineacion": 3.225,
+   "media": 3.408,
+   "por_tarea": {
+    "T1": 3.4,
+    "T2": 4.133,
+    "T3": 3.1,
+    "T4": 3.0
+   },
+   "n": 40
+  },
+  "q38_27b": {
+   "correccion": 4.25,
+   "viabilidad": 3.875,
+   "alineacion": 4.1,
+   "media": 4.075,
+   "por_tarea": {
+    "T1": 3.033,
+    "T2": 4.8,
+    "T3": 4.367,
+    "T4": 4.1
+   },
+   "n": 40
+  }
+ },
+ "pareada_cand_menos_base": {
+  "correccion": {
+   "diferencia": 0.325,
+   "ic95": [
+    -0.075,
+    0.675
+   ],
+   "n": 40
+  },
+  "viabilidad": {
+   "diferencia": 0.8,
+   "ic95": [
+    0.425,
+    1.175
+   ],
+   "n": 40
+  },
+  "alineacion": {
+   "diferencia": 0.875,
+   "ic95": [
+    0.5,
+    1.225
+   ],
+   "n": 40
+  },
+  "media": {
+   "diferencia": 0.667,
+   "ic95": [
+    0.308,
+    0.983
+   ],
+   "n": 40
+  }
+ },
+ "pareada_por_tarea": {
+  "T1": {
+   "diferencia": -0.367,
+   "ic95": [
+    -1.3,
+    0.4
+   ],
+   "n": 10
+  },
+  "T2": {
+   "diferencia": 0.667,
+   "ic95": [
+    0.433,
+    0.933
+   ],
+   "n": 10
+  },
+  "T3": {
+   "diferencia": 1.267,
+   "ic95": [
+    0.767,
+    1.667
+   ],
+   "n": 10
+  },
+  "T4": {
+   "diferencia": 1.1,
+   "ic95": [
+    0.7,
+    1.467
+   ],
+   "n": 10
+  }
+ },
+ "runner": {
+  "q25_7b": {
+   "validez_primer_intento": 0.9889,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 1,
+   "llamada_p50_s": 1.49,
+   "llamada_p95_s": 4.83,
+   "consulta_p50_s": 4.0,
+   "consulta_p95_s": 6.9,
+   "ttft_p50_ms": 71.85
+  },
+  "q38_27b": {
+   "validez_primer_intento": 1.0,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 0,
+   "llamada_p50_s": 10.91,
+   "llamada_p95_s": 30.54,
+   "consulta_p50_s": 26.16,
+   "consulta_p95_s": 53.46,
+   "ttft_p50_ms": 858.05
+  }
+ },
+ "criterio": {
+  "sube_media": true,
+  "ningun_eje_baja_mas_de_0.2": true,
+  "validez_ok": true,
+  "latencia_ok": true,
+  "se_queda": true
+ },
+ "nota": "IC95 bootstrap percentil, 10000 remuestreos por caso; latencia de consulta = suma de llamadas del caso (sin recuperación)"
+}

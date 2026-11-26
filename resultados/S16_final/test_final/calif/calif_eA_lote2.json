@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X027",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Definición correcta como patrón creacional, casos de uso, Abstract Factory, testabilidad y ejemplos concretos; no explicita costos ni trade-offs."
+ },
+ {
+  "id_ciego": "X028",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto: objetivo, condiciones y trade-off de recursos; la consolidación en un único resultado queda implícita y no da ejemplo."
+ },
+ {
+  "id_ciego": "X029",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Nombra y describe las tres estrategias y el trade-off riesgo contra costo con citas correctas a los fragmentos de Rozanski y Woods."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Cubre auditoría, sobreingeniería, consistencia, equipo, GDPR, ledger y outbox; es inconsistente sobre la saga entre partes y no pide cuantificar requisitos."
+ },
+ {
+  "id_ciego": "X031",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Señala requisito no medible, consulta síncrona, réplica, sobrecosto de la abstracción y prueba de carga; no dice que la asincronía solo mueve carga ni trata fallos en segundo plano."
+ },
+ {
+  "id_ciego": "X032",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "No responde: afirma que el material no cubre ADD 3.0 sin dar definición, casos de uso ni ejemplos."
+ },
+ {
+  "id_ciego": "X033",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Microservicios, CI/CD y feature toggles no son tácticas de modificabilidad adecuadas; no aísla proveedores de firma tras una interfaz y el rank contradice las probabilidades."
+ },
+ {
+  "id_ciego": "X034",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: interpreta ADD 3.0 como D&D o trastorno de atención y no identifica el método de diseño de Cervantes y Kazman."
+ },
+ {
+  "id_ciego": "X035",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre todos los puntos: requisito no medible, críticas a la asincronía total, contención con el reporte, abstracción costosa, escalado vertical como paliativo y pruebas de carga."
+ },
+ {
+  "id_ciego": "X036",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Reconoce que el contexto no alcanza, pero su explicación general confunde redundancia activa con balanceo de carga y omite el estado sincronizado y el costo."
+ },
+ {
+  "id_ciego": "X037",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Anuncia seis partes y solo lista dos, omite el artefacto presente en el contexto, define mal el escenario general e inventa referencias a fragmentos."
+ },
+ {
+  "id_ciego": "X038",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Correcta pero escueta: cubre el tipo decidido en tiempo de ejecución y un ejemplo; no lo identifica como creacional ni distingue variantes, beneficios o costos."
+ },
+ {
+  "id_ciego": "X039",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y tres viewtypes correctos y bien caracterizados; no explica la relación viewtype, estilo y vista ni da estilos o un sistema de ejemplo."
+ },
+ {
+  "id_ciego": "X040",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Elementos, desempeño y confiabilidad fieles al contexto, pero presenta el volumen de comunicación como relaciones, no nombra allocated to ni admite que el contexto no las incluye."
+ },
+ {
+  "id_ciego": "X041",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Auditoría, monitoreo y rate limiting con trade-offs y rank coherente; falta autenticación o autorización fuerte y la lista negra de tokens no garantiza el 100% de rechazo."
+ },
+ {
+  "id_ciego": "X042",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto no cubre la pregunta y no inventa citas, pero no aporta contenido útil sobre la táctica."
+ },
+ {
+  "id_ciego": "X043",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, seis partes, medida de respuesta, escenarios generales y concretos y usos correctos; el ejemplo es un escenario general sin medida cuantitativa concreta."
+ },
+ {
+  "id_ciego": "X044",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Plan por fases, piloto, reversa, habilidades y escenarios medibles; confunde la propuesta con microservicios y escalabilidad con disponibilidad, sin tratar redundancia de datos."
+ },
+ {
+  "id_ciego": "X045",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Correcta y rica en ejemplos para el proxy de red, pero ignora el sentido de patrón sustituto, la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X046",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Plan por fases muy concreto con costos, habilidades, reversa y escenarios medibles; no aclara que hexagonal no aporta disponibilidad ni la necesidad de instancias sin estado y datos redundantes."
+ },
+ {
+  "id_ciego": "X047",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Ubica el árbol en el paso 5 de ATAM con priorización por importancia y dificultad; el ejemplo confunde el utility tree con estructuras de árbol y carece de escenario medible."
+ },
+ {
+  "id_ciego": "X048",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Genérica y breve; considera positivo migrar justo antes de matrículas, no explica por qué big bang es barato ni detalla reversa, volumen de datos o pruebas de migración."
+ },
+ {
+  "id_ciego": "X049",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta como intermediario con usos y ejemplo de Nginx; el ejemplo de proxies DNS es impreciso y faltan la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X050",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Reconoce la falta de contexto sin inventar citas; describe la conmutación inmediata, pero confunde con balanceo de carga y describe la redundancia pasiva como spare en frío."
+ },
+ {
+  "id_ciego": "X051",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Tácticas sólidas de autenticación ligada, gateway con ABAC y auditoría, y SIEM con respuesta en 1 minuto, con riesgos y trade-offs; el rank 2 tiene mayor probabilidad que el rank 1."
+ },
+ {
+  "id_ciego": "X052",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Describe las tres estrategias y el trade-off riesgo contra costo fielmente al contexto de Rozanski y Woods."
+ }
+]

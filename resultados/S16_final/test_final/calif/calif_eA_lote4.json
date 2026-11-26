@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X079",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta como escenario para volver testables los atributos, pero no enumera las seis partes (omite la fuente), apenas insinúa general frente a concreto y el ejemplo no tiene medida cuantitativa."
+ },
+ {
+  "id_ciego": "X080",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en tradeoffs y patrones con citas correctas, pero traduce mal design techniques, no define la táctica como decisión que controla la respuesta y omite las razones para catalogarlas."
+ },
+ {
+  "id_ciego": "X081",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto: elementos, allocated to y las tres relaciones dinámicas; reconoce que los fragmentos no explican el uso para desempeño y confiabilidad, por lo que esos dos puntos quedan sin cubrir."
+ },
+ {
+  "id_ciego": "X082",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas válidas (cola asíncrona, pooling con particionamiento, servicio sin estado con caché), rangos coherentes, PostgreSQL fijo y riesgos claros; confirmar facturas antes de persistir es discutible aunque lo advierte."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Cubre métricas, réplica de lectura, consulta síncrona del cajero, límites del servidor grande y pruebas de carga, pero elogia la asincronía y la capa genérica y afirma deadlocks por lecturas en PostgreSQL."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Buena crítica de habilidades, costo, big bang y Kubernetes gestionado, pero confunde hexagonal con microservicios, no exige servicios sin estado ni datos redundantes y no pide escenarios medibles."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Pooling y asincronía son válidas, pero la réplica de lectura se llama sharding y se centra en lecturas en un flujo de escritura, los rangos no siguen las probabilidades y el presupuesto queda superficial."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala riesgos del big bang, falta de reversa, tecnología nueva y operación pospuesta con sugerencias por fases e hitos, aunque un aspecto positivo elogia salir antes de matrículas y no reconoce el menor costo del big bang."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define el árbol y su propósito y menciona importancia y dificultad, pero no lo ubica explícitamente en ATAM, omite la raíz y las hojas como escenarios, y el ejemplo no tiene escenario medible."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto sobre un solo atributo y tradeoffs en tácticas frente a patrones, con cita de 4.5, pero no define la táctica como decisión de diseño ni da razones para catalogarlas."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Cita textual correcta sobre tradeoffs y patrones, pero presenta el foco en un solo atributo como si fuera la definición y omite la decisión de diseño y las razones para catalogar tácticas."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre todos los puntos: métricas medibles, cajero síncrono, contención con el reporte, sobrecarga de la abstracción, límites del servidor y pilotos con carga simulada; algunos aspectos positivos sobre asincronía son contradictorios."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Strategy para reglas, adaptador para firmas y contextos acotados, todas de modificabilidad con rangos coherentes y trade-offs; presentadas como patrones y sin justificar cuándo compensa el binding tardío."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Crítica sólida de big bang, reversa, observabilidad, tecnología sin experiencia y ventana insuficiente con reconciliación, pero no pide mover la fecha fuera de matrículas y aplica mal you build it you run it."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que los fragmentos no definen la táctica, pero atribuye la entrada al fragmento equivocado y no explica nada de su uso, sincronización, conmutación ni costo."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Define viewtype como un tipo de vista de interfaz de usuario, totalmente ajeno al concepto de Documenting Software Architectures; no menciona módulos, C&C ni asignación."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Reconoce auditoría y escalado de lecturas y el riesgo para un equipo pequeño, pero elogia la saga para notificaciones, no advierte la consistencia eventual de saldos, ni la sobreingeniería en perfil y configuración ni pide cuantificar."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde ADD 3.0 con un marco de documentación de decisiones; no lo identifica como Attribute Driven Design de Cervantes y Kazman ni describe drivers ni iteraciones."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Muy concreta en piloto, capacitación, Kubernetes gestionado, observabilidad y reversa con escenarios medibles, pero liga hexagonal a contextos acotados y no exige servicios sin estado ni base de datos redundante."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos (protección, carga diferida, remoto, caché), pero no relaciona el proxy con la táctica usar un intermediario, no menciona costos y el ejemplo de red es genérico."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Microservicios, CI/CD y feature toggles no son tácticas de modificabilidad adecuadas, no aísla al proveedor de firma tras una interfaz, los rangos no siguen las probabilidades y no cita un solo módulo."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Invierte la condición central al decir que se usa cuando el proceso no puede dividirse, no indica que reduce el tiempo de respuesta ni describe el mecanismo; sí menciona consolidación y recursos libres."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Correcto como patrón creacional que desacopla al cliente, con subclases y familias de productos y buenos ejemplos, pero mezcla Factory Method y Abstract Factory sin distinguirlos y no menciona trade-offs."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Incluye auditoría y limitación de tasa con rangos coherentes y trade-offs, pero no propone autenticación ni autorización fuertes, la lista negra supone detectar el robo y la alerta en 1 minuto queda vaga."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto con cita de 4.5: un solo atributo, tradeoffs en el diseñador frente a patrones y la razón de aumentar patrones, aunque no define la táctica como decisión de diseño."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre clúster de aplicación y réplica de base de datos con trade-offs, pero no exige replicación síncrona para no perder transacciones, la detección se diluye en mantenimiento proactivo y los rangos son incoherentes."
+ }
+]

@@ -1,0 +1,550 @@
+{
+ "semilla": 20261030,
+ "entradas": [
+  "base=../resultados/S14_mejora/palancas/base/dev-r1",
+  "L1@T2=../resultados/S14_mejora/palancas/L1/dev-r1",
+  "L1L2=../resultados/S14_mejora/palancas/L1L2/dev-r1"
+ ],
+ "items": [
+  {
+   "id_ciego": "X001",
+   "config": "L1L2",
+   "id_caso": "D-T4-02",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X002",
+   "config": "L1L2",
+   "id_caso": "D-T2-09",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X003",
+   "config": "L1L2",
+   "id_caso": "D-T3-03",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X004",
+   "config": "L1L2",
+   "id_caso": "D-T4-04",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X005",
+   "config": "base",
+   "id_caso": "D-T2-08",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X006",
+   "config": "base",
+   "id_caso": "D-T3-03",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X007",
+   "config": "base",
+   "id_caso": "D-T2-05",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X008",
+   "config": "L1L2",
+   "id_caso": "D-T1-09",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X009",
+   "config": "base",
+   "id_caso": "D-T3-08",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X010",
+   "config": "L1L2",
+   "id_caso": "D-T1-02",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X011",
+   "config": "L1L2",
+   "id_caso": "D-T1-01",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X012",
+   "config": "L1",
+   "id_caso": "D-T2-07",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X013",
+   "config": "base",
+   "id_caso": "D-T3-04",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X014",
+   "config": "L1",
+   "id_caso": "D-T2-08",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X015",
+   "config": "base",
+   "id_caso": "D-T3-07",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X016",
+   "config": "L1L2",
+   "id_caso": "D-T4-01",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X017",
+   "config": "L1L2",
+   "id_caso": "D-T4-08",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X018",
+   "config": "L1L2",
+   "id_caso": "D-T3-04",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X019",
+   "config": "L1",
+   "id_caso": "D-T2-09",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X020",
+   "config": "base",
+   "id_caso": "D-T2-04",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X021",
+   "config": "L1L2",
+   "id_caso": "D-T2-02",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X022",
+   "config": "base",
+   "id_caso": "D-T1-03",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X023",
+   "config": "L1L2",
+   "id_caso": "D-T2-04",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X024",
+   "config": "L1L2",
+   "id_caso": "D-T1-08",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X025",
+   "config": "base",
+   "id_caso": "D-T1-02",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X026",
+   "config": "L1L2",
+   "id_caso": "D-T4-10",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X027",
+   "config": "L1L2",
+   "id_caso": "D-T4-09",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X028",
+   "config": "base",
+   "id_caso": "D-T4-08",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X029",
+   "config": "base",
+   "id_caso": "D-T4-03",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X030",
+   "config": "L1L2",
+   "id_caso": "D-T3-07",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X031",
+   "config": "L1L2",
+   "id_caso": "D-T2-01",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X032",
+   "config": "L1L2",
+   "id_caso": "D-T4-07",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X033",
+   "config": "L1L2",
+   "id_caso": "D-T1-05",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X034",
+   "config": "L1L2",
+   "id_caso": "D-T1-06",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X035",
+   "config": "base",
+   "id_caso": "D-T1-07",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X036",
+   "config": "base",
+   "id_caso": "D-T1-06",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X037",
+   "config": "base",
+   "id_caso": "D-T1-09",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X038",
+   "config": "base",
+   "id_caso": "D-T2-03",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X039",
+   "config": "L1L2",
+   "id_caso": "D-T3-01",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X040",
+   "config": "L1L2",
+   "id_caso": "D-T2-03",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X041",
+   "config": "base",
+   "id_caso": "D-T2-07",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X042",
+   "config": "L1",
+   "id_caso": "D-T2-06",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X043",
+   "config": "L1L2",
+   "id_caso": "D-T4-05",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X044",
+   "config": "base",
+   "id_caso": "D-T3-10",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X045",
+   "config": "base",
+   "id_caso": "D-T1-01",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X046",
+   "config": "L1L2",
+   "id_caso": "D-T1-10",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X047",
+   "config": "L1",
+   "id_caso": "D-T2-01",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X048",
+   "config": "base",
+   "id_caso": "D-T1-10",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X049",
+   "config": "L1L2",
+   "id_caso": "D-T2-06",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X050",
+   "config": "base",
+   "id_caso": "D-T4-09",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X051",
+   "config": "base",
+   "id_caso": "D-T4-06",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X052",
+   "config": "base",
+   "id_caso": "D-T3-05",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X053",
+   "config": "L1L2",
+   "id_caso": "D-T3-09",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X054",
+   "config": "base",
+   "id_caso": "D-T2-10",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X055",
+   "config": "L1L2",
+   "id_caso": "D-T3-10",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X056",
+   "config": "base",
+   "id_caso": "D-T4-10",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X057",
+   "config": "L1L2",
+   "id_caso": "D-T2-05",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X058",
+   "config": "base",
+   "id_caso": "D-T4-02",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X059",
+   "config": "L1",
+   "id_caso": "D-T2-10",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X060",
+   "config": "L1L2",
+   "id_caso": "D-T2-08",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X061",
+   "config": "base",
+   "id_caso": "D-T3-06",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X062",
+   "config": "base",
+   "id_caso": "D-T3-02",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X063",
+   "config": "base",
+   "id_caso": "D-T4-01",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X064",
+   "config": "base",
+   "id_caso": "D-T1-08",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X065",
+   "config": "base",
+   "id_caso": "D-T2-02",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X066",
+   "config": "L1",
+   "id_caso": "D-T2-02",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X067",
+   "config": "L1L2",
+   "id_caso": "D-T1-04",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X068",
+   "config": "L1L2",
+   "id_caso": "D-T1-07",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X069",
+   "config": "L1",
+   "id_caso": "D-T2-05",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X070",
+   "config": "L1L2",
+   "id_caso": "D-T3-05",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X071",
+   "config": "L1L2",
+   "id_caso": "D-T3-08",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X072",
+   "config": "base",
+   "id_caso": "D-T1-04",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X073",
+   "config": "base",
+   "id_caso": "D-T2-01",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X074",
+   "config": "base",
+   "id_caso": "D-T3-01",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X075",
+   "config": "L1L2",
+   "id_caso": "D-T4-03",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X076",
+   "config": "base",
+   "id_caso": "D-T2-09",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X077",
+   "config": "L1L2",
+   "id_caso": "D-T4-06",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X078",
+   "config": "base",
+   "id_caso": "D-T4-07",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X079",
+   "config": "L1",
+   "id_caso": "D-T2-04",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X080",
+   "config": "base",
+   "id_caso": "D-T2-06",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X081",
+   "config": "base",
+   "id_caso": "D-T4-05",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X082",
+   "config": "base",
+   "id_caso": "D-T4-04",
+   "tarea": "T4"
+  },
+  {
+   "id_ciego": "X083",
+   "config": "L1L2",
+   "id_caso": "D-T3-06",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X084",
+   "config": "L1L2",
+   "id_caso": "D-T2-07",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X085",
+   "config": "base",
+   "id_caso": "D-T1-05",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X086",
+   "config": "L1L2",
+   "id_caso": "D-T1-03",
+   "tarea": "T1"
+  },
+  {
+   "id_ciego": "X087",
+   "config": "L1",
+   "id_caso": "D-T2-03",
+   "tarea": "T2"
+  },
+  {
+   "id_ciego": "X088",
+   "config": "L1L2",
+   "id_caso": "D-T3-02",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X089",
+   "config": "base",
+   "id_caso": "D-T3-09",
+   "tarea": "T3"
+  },
+  {
+   "id_ciego": "X090",
+   "config": "L1L2",
+   "id_caso": "D-T2-10",
+   "tarea": "T2"
+  }
+ ]
+}

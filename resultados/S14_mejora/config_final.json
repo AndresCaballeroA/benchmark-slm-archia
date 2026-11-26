@@ -1,0 +1,70 @@
+{
+ "nombre": "config_final",
+ "congelada": "2026-11-06 04:34 UTC (23:34 del 5 de noviembre, hora de Colombia), antes de correr la pila_v2 en el test",
+ "modelo": "qwen2.5:7b-instruct-q4_K_M (Ollama 0.40.2, contexto 8192 fijado en el servidor, verificado con ollama ps)",
+ "parametros": {
+  "modo_formato": "descrito",
+  "retro": true,
+  "reintentos": 1,
+  "max_tokens": 2048,
+  "temperatura": 0,
+  "semilla": 42,
+  "bon": {
+   "tareas": [
+    "T1",
+    "T3",
+    "T4"
+   ],
+   "n": 4,
+   "temperatura_muestras": 0.7,
+   "top_p_muestras": 0.8,
+   "semillas": [
+    42,
+    43,
+    44,
+    45
+   ],
+   "selector": "Skywork/Skywork-Reward-V2-Qwen3-1.7B"
+  }
+ },
+ "palancas": [
+  "L1 (recuperación híbrida 4B + bge, τ 0.05, 4 páginas)",
+  "L2 en T1 y T2",
+  "L3 en T4",
+  "L7 (Best-of-N, N=4, en T1, T3 y T4)"
+ ],
+ "recuperacion": "recuperacion/config_l1.json",
+ "config_corrida_test": {
+  "nombre": "pila_v2",
+  "descripcion": "vigente_v2 + Best-of-N (voraz + 3 muestras con temperatura 0.7 y top_p 0.8) en T1, T3 y T4, selector Skywork-Reward-V2-Qwen3-1.7B",
+  "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/test_final/contextos_L1_test.json",
+  "rag_tareas": [
+   "T1"
+  ],
+  "prompt_t2": "l2",
+  "sistema_por_tarea": [
+   "T4"
+  ],
+  "bon": [
+   "T1",
+   "T3",
+   "T4"
+  ],
+  "bon_n": 4,
+  "lanzador": "correr_dev_rag.sh"
+ },
+ "pila": "pila_v2.json",
+ "decisiones": "palancas/decisiones.json",
+ "sha256_codigo": {
+  "arnes/correr_s14.py": "3d4933d3945ee0ac",
+  "arnes/prompts_s14.py": "31d1f7cd53a06dbe",
+  "arnes/prompts.py": "5faa5d1b24c98943",
+  "arnes/rag_s14.py": "9237db79e192d572",
+  "arnes/selector_s14.py": "15f3690f8ad2cd07",
+  "arnes/runner.py": "2a107d8df53fd783",
+  "arnes/esquemas.py": "a4b6e092e3583afa",
+  "arnes/experimento_recorte.py": "71b21dd06ebd1a2b"
+ },
+ "test_sha256": "3aa6c39be3a4aa8476c5bf8ba2ac0a000879e2a88810efa1d55a36f71d85a073",
+ "dev_sha256": "11361a235e576e5dd1b6d10c45b2a0f922c694818760cc0bd603b6d1ddbeddda"
+}

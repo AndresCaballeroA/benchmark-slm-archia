@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X082",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en la técnica y en la reducción del riesgo, pero no define la contención ni el nivel aceptable, mezcla la simplicidad de otra sección y cita de forma vaga."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Índice invertido, caché y actualización incremental bien vinculados al p95 y a la frescura con compromisos; el rank no es coherente con las probabilidades y las categorías no nombran el atributo."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición correcta pero genérica; no dice qué añade el diagrama de contexto de nivel superior, ni la clave, ni que omite detalle interno y temporal; ejemplo breve."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Detecta la carga repetida de 300 MB y propone lotes, piloto y reversa, pero afirma costo exponencial, que serverless elimina el arranque de la JVM y sugiere GraalJS; no pide la necesidad medible ni trata la saturación de la base."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Solo lista nodos de procesamiento y de cliente; la definición queda mal dicha y omite interconexión y alojamiento de software que el contexto sí trae."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada: inconsistencia entre bases, estrategias de recuperación y el ejemplo completo; omite la pérdida de datos al restaurar y atribuye texto general al ejemplo."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Define el reemplazo gradual, pero no menciona la fachada de enrutamiento ni compromisos, y el ejemplo con el frontend accediendo a la base es confuso."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Lista fielmente lo que el modelo debe aclarar y la notación de texto, tablas y diagramas de dependencias; no dice que no es un plan completo, ni cita fragmentos."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Señala bloqueos mutuos, condiciones de carrera y sobrecosto de 200 hilos con pool acotado, piloto y reversa; no pide meta medible de respuesta ni compara contra el resultado secuencial."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Tres tácticas válidas con rank coherente (guardado de sesión, validación, cálculo en segundo plano), pero omite deshacer e indicador de progreso y las rationales son genéricas."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Respuesta fiel y completa: definición y todos los elementos del modelo, incluida la asignación de elementos a nodos; no cita los fragmentos de forma explícita."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición vaga de evolución gradual, sin mecanismo de enrutamiento, sin contraste con big bang ni compromisos; el ejemplo de API REST no ilustra el patrón."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Análisis concreto de carga de 300 MB, límites, conectividad con la base local, costo, habilidades, lotes, piloto y reversa; error numérico en el tráfico y la saturación de la base queda débil."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Traducción fiel y citada de la definición, de qué módulos deben ser reentrantes y del efecto sobre software de terceros; omite el ejemplo del servidor de correo."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Nombra los tres grupos con sus ejemplos y explica el efecto en atributos de calidad y la compatibilidad con la vista funcional, todo sostenido en el contexto."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Gateway y cola de mensajes son razonables, pero el marco de pruebas no es táctica, no hay adaptadores ni modelo canónico ni reintentos, y el rank no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Asincronía, caché y limitación de tasa son genéricas y no garantizan cero sobreventa; la caché de asientos es riesgosa y no aísla el resto del sitio."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Lista fielmente los cuatro aspectos y la notación con tablas cruzadas y diagramas de dependencias citando un fragmento; omite que no es un plan completo."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Consolidación en lotes, paralelismo y caché atacan la causa con rank coherente, pero no protege la banca móvil y las rationales no se ligan a la meta de 2 horas."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Blue green y canary cubren reversa rápida y exposición gradual; poner microservicios como primera táctica es costoso y no reconoce el esquema de base de datos como límite."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos y sin confusiones, pero no menciona cómo se documenta y el ejemplo solo repite la definición."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Reducir la frecuencia de GPS y de sondeo va en la dirección correcta, pero no propone push, no muestra que se cumplen 1 y 2 minutos y la tercera táctica es vaga."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define el modelo y el problema con consecuencia en ejecución, pero escribe dependencias claras en vez de poco claras, no menciona la notación tabular y no cita fragmentos."
+ },
+ {
+  "id_ciego": "X105",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien clientes, servidores, conector síncrono, asimetría y análisis con ejemplos, pero no contrasta con peer to peer como pide la pregunta."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada en la definición y el problema de dependencias poco claras con su efecto en ejecución; omite la notación tabular y hay un desliz de traducción."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Termina valorando la propuesta, pero afirma que el monolito modular cuesta más que microservicios, prevé revertir a microservicios y no pide atributos de calidad medibles."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Muy fiel y con citas: definición, captura tabular por nodo y problema de dependencias vagas con su efecto; repetitiva y sin el ejemplo de la tabla, que no está en el contexto."
+ }
+]

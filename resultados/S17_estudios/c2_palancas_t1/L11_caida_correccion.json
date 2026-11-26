@@ -1,0 +1,88 @@
+{
+ "generado_con": "consulta en línea sobre calif_r1 (sesión principal, 25 nov), solo dev ampliado de T1",
+ "descripcion": "casos del dev ampliado donde L11 tiene menor corrección que la referencia, con la justificación del evaluador para L11",
+ "n_casos": 30,
+ "n_baja": 13,
+ "n_igual": 13,
+ "n_sube": 4,
+ "casos": [
+  {
+   "id_caso": "D-T1-01",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Definición y usos correctos con ejemplo de subconjuntos incrementales y riesgo de ciclos; no menciona la documentación en matriz o UML y la afirmación sobre acoplamiento es imprecisa."
+  },
+  {
+   "id_caso": "D-T1-04",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Define bien el estilo y la asimetría con un ejemplo N capas detallado y compromisos explícitos, pero no enumera los análisis que permite y solo insinúa el contraste con peer-to-peer sin nombrarlo."
+  },
+  {
+   "id_caso": "D-T1-07",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Completo, con estados, umbrales numéricos, respaldo y compromisos explícitos; leve imprecisión al atribuir más latencia al estado abierto y limitarlo a dependencias no críticas."
+  },
+  {
+   "id_caso": "D-T1-09",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Muy completa con COTS, herramientas, estructura de equipos espejo de módulos y ejemplo con compromisos; la razón de por qué es arquitectónico queda implícita y el ejemplo tiene una inconsistencia de tamaño."
+  },
+  {
+   "id_caso": "D-T1-11",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Define bien la relación is-part-of, sus reglas, la visibilidad y los criterios con el ejemplo A-7E; cubre pocos usos y no explicita el límite para el análisis de impacto."
+  },
+  {
+   "id_caso": "D-T1-12",
+   "ref": 4,
+   "L11": 3,
+   "justificacion_L11": "Explica las tres vistas con un ejemplo concreto, pero agrega Sistemas a la sigla, llama esenciales a productos que son de apoyo y mezcla una referencia a Siemens."
+  },
+  {
+   "id_caso": "D-T1-13",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Cubre separación de modelos, proyecciones desnormalizadas por eventos, cuándo conviene y cuándo no, compromisos de consistencia eventual y un ejemplo detallado; afirma de forma imprecisa que resuelve la consistencia."
+  },
+  {
+   "id_caso": "D-T1-15",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Cubre definición, necesidad, jerarquía, recorridos, elementos puente y ejemplo bancario detallado con compromisos; confunde al inicio el sentido de la completitud descriptiva."
+  },
+  {
+   "id_caso": "D-T1-17",
+   "ref": 5,
+   "L11": 4,
+   "justificacion_L11": "Distingue híbrido y overlay por duración y documentación, da criterios, compromisos y ejemplo detallado; usa un híbrido para un solo análisis, lo que contradice su propia regla."
+  },
+  {
+   "id_caso": "D-T1-22",
+   "ref": 5,
+   "L11": 3,
+   "justificacion_L11": "Ejemplo detallado de ambas variantes con costos explícitos, pero se equivoca al decir que si falla B solo se compensa B y no da ventajas o desventajas propias de cada variante."
+  },
+  {
+   "id_caso": "D-T1-24",
+   "ref": 4,
+   "L11": 3,
+   "justificacion_L11": "Explica rutas, contención y utilidad para concurrencia con ejemplo y límites, pero no describe la notación (inicio, fin, responsabilidades, stubs), traduce mal la idea central y llama deadlock a lo que es una condición de carrera."
+  },
+  {
+   "id_caso": "D-T1-28",
+   "ref": 3,
+   "L11": 2,
+   "justificacion_L11": "Ejemplo concreto y compromisos explícitos, pero nombra mal las vistas (despliegue e implementación), omite la vista de código y confunde la correspondencia con estilos."
+  },
+  {
+   "id_caso": "D-T1-29",
+   "ref": 4,
+   "L11": 3,
+   "justificacion_L11": "Ejemplo y compromisos concretos, pero lo plantea como puntuación de cambios, no lo relaciona con Ford, Parsons y Kua, omite las dimensiones y el ejemplo de índices es confuso."
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"nombre": "L5", "descripcion": "vigente_v2 + dos pasos (texto y luego JSON) en T3 y T4", "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json", "rag_tareas": ["T1"], "prompt_t2": "l2", "sistema_por_tarea": ["T4"], "dos_pasos": ["T3","T4"]}

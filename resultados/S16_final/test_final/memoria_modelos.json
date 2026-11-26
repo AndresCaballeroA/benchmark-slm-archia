@@ -1,0 +1,16 @@
+{
+  "granite4.2:8b-q4_K_M": {
+    "vram_gb": 6.68,
+    "total_gb": 6.68,
+    "pct_gpu": 100,
+    "contexto": 8192,
+    "carga_en_frio_ms": 2927
+  },
+  "qwen3.5:4b-q4_K_M": {
+    "vram_gb": 3.34,
+    "total_gb": 3.34,
+    "pct_gpu": 100,
+    "contexto": 8192,
+    "carga_en_frio_ms": 3940
+  }
+}

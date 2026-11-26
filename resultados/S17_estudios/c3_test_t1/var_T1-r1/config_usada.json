@@ -1,0 +1,62 @@
+{
+  "id_corrida": "var_T1-r1",
+  "config": {
+    "modelo": "granite4.2:8b-q4_K_M",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/test_final/contextos_L1_test.json",
+    "rag_tareas": [
+      "T1"
+    ],
+    "posproceso_archia_t3": true,
+    "refuerzo_formato": true,
+    "registrar_validacion": true,
+    "instr_ctx_tareas": {
+      "T1": "general"
+    },
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+      "T4"
+    ],
+    "dos_pasos": [],
+    "fewshot": "",
+    "contextos_ref": "",
+    "rag_ref_tareas": [],
+    "post_rangos": false,
+    "cove": [],
+    "cove_config_l1": "",
+    "prompt_t1": "rubrica",
+    "largo_t1": [
+      250,
+      400
+    ],
+    "contextos_t1": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/c3_test_t1/contextos_L12_T1.json",
+    "sin_contexto_t1": "omitir",
+    "bon": [],
+    "bon_n": 4,
+    "bon_temperatura": 0.7,
+    "bon_top_p": 0.8,
+    "bon_selector": "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "max_tokens": 2048,
+    "modo_formato": "descrito",
+    "extra_cuerpo": {
+      "reasoning_effort": "none"
+    },
+    "extra_cuerpo_clasificador": {
+      "reasoning_effort": "none"
+    },
+    "nombre": "variante_T1_test",
+    "descripcion": "L1 + L2 en T1 y T2 + L3 en T4"
+  },
+  "casos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/c3_test_t1/casos_T1.jsonl",
+  "casos_sha256": "d07e5710847e7bea04cfe800cd98c015d24855e961b20f1186005f456d4e95f3",
+  "modo_formato": "descrito",
+  "retro": true,
+  "num_ctx": 8192,
+  "temperatura": 0,
+  "semilla": 42,
+  "reintentos": 1,
+  "hash_codigo": {
+    "prompts.py": "5faa5d1b24c98943",
+    "correr_s14.py": "366d6ec6b3f4130a",
+    "prompts_s14.py": "31d1f7cd53a06dbe"
+  }
+}

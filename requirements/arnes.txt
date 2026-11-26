@@ -1,0 +1,5 @@
+# Entorno del arnés, las hojas ciegas y los análisis (Python 3.10.12; ~/venv_slm en la máquina del proyecto)
+requests==2.34.2
+pandas==2.3.3
+# numpy llega con pandas; openpyxl solo para exportar a Excel (versión no registrada)
+openpyxl

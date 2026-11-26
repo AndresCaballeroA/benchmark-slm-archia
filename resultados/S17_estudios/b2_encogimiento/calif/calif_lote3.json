@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X055",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel al fragmento y cubre los cuatro elementos, la estrategia general, texto y tablas y las citas; añade una inferencia no sostenida sobre dónde irían los procedimientos detallados y es repetitiva."
+ },
+ {
+  "id_ciego": "X056",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Lo afirmado es correcto (asimetría, análisis, ejemplos N-tier y EJB), pero no nombra el conector solicitud-respuesta y omite por completo el contraste con peer-to-peer que pedía la pregunta."
+ },
+ {
+  "id_ciego": "X057",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Identifica carreras, interbloqueos, el enfoque reactivo de locks y propone pool acotado y comparación con la versión secuencial; tiene imprecisiones (sobrecosto O(N^2), pool de 50 a 100 contradictorio) y no pide una meta medible de respuesta de la interfaz."
+ },
+ {
+  "id_ciego": "X058",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto: los tres grupos con ejemplos, el efecto en desempeño y confiabilidad y la compatibilidad con las interfaces de la vista funcional, con citas; sobra la metadiscusión repetida sobre los autores."
+ },
+ {
+  "id_ciego": "X059",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Confunde el estilo de asignación de trabajo con una herramienta de gestión de proyectos; no habla de asignar módulos a equipos ni de la correspondencia entre descomposición y equipos, y la razón arquitectónica es vaga."
+ },
+ {
+  "id_ciego": "X060",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Reproduce con fidelidad lo que el modelo de instalación debe explicar y la notación recomendada, con citas; omite que no es un plan detallado sino requisitos y restricciones que se refinan con el tiempo."
+ },
+ {
+  "id_ciego": "X061",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "El muestreo adaptativo es adecuado y cumple el retraso de 2 minutos, pero la táctica de pedidos sigue siendo un sondeo por disparadores en vez de push y arriesga el minuto, la tercera es difusa y los rangos no son coherentes con las probabilidades."
+ },
+ {
+  "id_ciego": "X062",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Detecta el punto único de falla, propone dos VM con conmutación, base gestionada, restauraciones probadas y piloto por clínica; confunde respaldos con disponibilidad, tiene frases contradictorias y no convierte el deseo de disponibilidad en una meta medible explícita."
+ },
+ {
+  "id_ciego": "X063",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Respuesta genérica y en idioma mezclado; menciona beneficios y el límite de escalar por módulo, pero no concluye con claridad que la propuesta es sólida, no valora las pruebas de reglas de dependencias ni pide atributos de calidad medibles."
+ },
+ {
+  "id_ciego": "X064",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "La caché es pertinente, pero propone índices convencionales para consultas LIKE en vez de un índice de texto completo, la replicación hacia un índice de búsqueda inexistente es incoherente y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X065",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y ejemplo concreto con init(); no menciona interacciones indirectas ni propiedades como el tiempo de respuesta, trata a medias el equilibrio de qué revelar y omite los distintos interesados."
+ },
+ {
+  "id_ciego": "X066",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Atribuye el modelo a Kruchten y RUP, enumera las cinco vistas y sus preocupaciones; dice cuatro vistas y lista cinco, el papel validador de los escenarios queda parcial y no da ejemplo ni relación con los viewtypes."
+ },
+ {
+  "id_ciego": "X067",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Concluye bien que el esquema compartido con joins impide la independencia y propone esquemas separados, eventos y migración por fases; incluye errores como que un join en la misma base requiera transacciones entre servicios o latencia de red, y pesa poco el tamaño de los equipos."
+ },
+ {
+  "id_ciego": "X068",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Acierta en pedir medir antes de cambiar, pero es genérica: no explica que el navegador necesita gRPC-Web y un proxy, no propone gRPC solo interno con REST hacia el navegador y la migración con convivencia de protocolos es vaga."
+ },
+ {
+  "id_ciego": "X069",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Reconoce ahorro, punto único de falla y respaldo en otro proveedor, con VM secundaria y piloto por clínica; no pide una meta medible de disponibilidad ni restauraciones probadas y sugiere microservicios, algo desproporcionado para el caso."
+ },
+ {
+  "id_ciego": "X070",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y completa: definición, nodos de procesamiento y cliente con su nivel de detalle, almacenamiento, enlaces de red y mapeo de elementos a nodos, todo citado del contexto."
+ },
+ {
+  "id_ciego": "X071",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien el diagrama, su alcance, lo que muestra y la ausencia de detalle interno y temporal, y lista lo que agrega el TLCD incluida la declaración de misión; el ejemplo es genérico y no menciona las funciones del sistema."
+ },
+ {
+  "id_ciego": "X072",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Resume bien el ejemplo de la universidad y la consistencia transaccional con cita, pero omite la pérdida de datos al restaurar y las estrategias de recuperar, recrear o revertir el resto del sistema."
+ },
+ {
+  "id_ciego": "X073",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce que el material no cubre el patrón Saga y no inventa citas ni atribuciones; no añade explicación general, que era opcional."
+ },
+ {
+  "id_ciego": "X074",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Persistencia local, sincronización con reintentos y vectores de versión con resolución explícita son adecuados; menciona último en escribir gana como estrategia, no habla de idempotencia ni confirmaciones y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X075",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y uso correctos con un ejemplo concreto de pasarela de pagos, pero no explica los estados cerrado y semiabierto ni sus transiciones, ni mecanismos complementarios ni compromisos."
+ },
+ {
+  "id_ciego": "X076",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Señala arranque en frío y latencia a la base local y propone piloto, caché y servicios batch gestionados, pero asume ahorro de costos sin crítica, no advierte la saturación de la base por concurrencia ni pide una meta medible."
+ },
+ {
+  "id_ciego": "X077",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Tres tácticas de monitoreo coherentes con rangos consistentes y compromisos; cubre la detección automática, pero la localización depende de logs centralizados y monitores de salud sin identificador de correlación ni trazas distribuidas."
+ },
+ {
+  "id_ciego": "X078",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien el patrón, cuándo usarlo y un ejemplo concreto con apertura, tiempo de espera, semiabierto y respuesta alternativa; no menciona compromisos como el ajuste de umbrales."
+ },
+ {
+  "id_ciego": "X079",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Canario con reversión automática, artefactos inmutables y feature flags son tácticas de despliegue correctas y cubren el 5% y la reversión rápida; no reconoce el esquema de base de datos como restricción de la reversión."
+ },
+ {
+  "id_ciego": "X080",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "El contexto recuperado no trata la contención y la respuesta lo reconoce sin inventar, lo cual es correcto, pero no entrega ninguno de los puntos clave."
+ },
+ {
+  "id_ciego": "X081",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición fiel y buena lista de lo que agrega el TLCD (funciones, usuarios, misión), pero no menciona la clave ni la ausencia de información temporal y no da un ejemplo concreto."
+ }
+]

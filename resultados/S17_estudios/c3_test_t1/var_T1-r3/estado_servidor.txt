@@ -1,0 +1,6 @@
+ollama reiniciado en frío 2026-11-25T06:51:06Z MAX_LOADED=1 CTX=8192
+--- ollama ps al terminar
+NAME                    ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+granite4.2:8b-q4_K_M    f586c02fdecd    6.7 GB    100% GPU     8192       llamacpp    4 minutes from now    
+memory.used [MiB]
+6901 MiB

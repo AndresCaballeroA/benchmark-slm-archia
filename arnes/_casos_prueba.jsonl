@@ -1,0 +1,5 @@
+{"id": "T1-01", "tarea": "T1", "idioma": "en", "pregunta": "What is a quality attribute scenario?", "cobertura": "indexado", "fuentes": [{"libro": "SAIP", "paginas": [26]}]}
+{"id": "T2-01", "tarea": "T2", "idioma": "es", "pregunta": "¿Para qué sirve el utility tree?", "cobertura": "indexado", "fuentes": [{"libro": "SAIP", "paginas": [39]}, {"libro": "EVAL", "paginas": [247]}]}
+{"id": "T3-01", "tarea": "T3", "idioma": "en", "pregunta": "10,000 concurrent users, invoices under 200 ms, limited budget, PostgreSQL.", "cobertura": "indexado", "fuentes": []}
+{"id": "T4-01", "tarea": "T4", "idioma": "en", "pregunta": "We move from microservices to event-driven with Kafka. Is it sound?", "cobertura": "no_indexado", "fuentes": []}
+{"id": "T5-01", "tarea": "T5", "idioma": "en", "pregunta": "Give me a class diagram that represents the Factory pattern.", "cobertura": "fuera_de_corpus", "fuentes": []}

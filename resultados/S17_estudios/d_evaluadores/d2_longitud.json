@@ -1,0 +1,268 @@
+{
+ "generado_con": "arnes/d2_longitud_s17.py",
+ "n": 126,
+ "por_tarea": {
+  "T1": {
+   "n": 36,
+   "palabras_mediana": 149.0,
+   "correccion": {
+    "rho": 0.293,
+    "ic95": [
+     -0.042,
+     0.571
+    ]
+   },
+   "viabilidad": {
+    "rho": 0.343,
+    "ic95": [
+     0.07,
+     0.669
+    ]
+   },
+   "alineacion": {
+    "rho": 0.467,
+    "ic95": [
+     0.145,
+     0.712
+    ]
+   },
+   "media": {
+    "rho": 0.456,
+    "ic95": [
+     0.136,
+     0.713
+    ]
+   },
+   "tramos": {
+    "cortes": [
+     110.8,
+     171.8
+    ],
+    "corta": {
+     "n": 12,
+     "media": 2.0
+    },
+    "media": {
+     "n": 12,
+     "media": 2.833
+    },
+    "larga": {
+     "n": 12,
+     "media": 3.556
+    }
+   }
+  },
+  "T2": {
+   "n": 36,
+   "palabras_mediana": 193.5,
+   "correccion": {
+    "rho": 0.008,
+    "ic95": [
+     -0.432,
+     0.191
+    ]
+   },
+   "viabilidad": {
+    "rho": 0.49,
+    "ic95": [
+     0.141,
+     0.691
+    ]
+   },
+   "alineacion": {
+    "rho": 0.526,
+    "ic95": [
+     0.155,
+     0.739
+    ]
+   },
+   "media": {
+    "rho": 0.418,
+    "ic95": [
+     0.078,
+     0.635
+    ]
+   },
+   "tramos": {
+    "cortes": [
+     144.6,
+     211.5
+    ],
+    "corta": {
+     "n": 12,
+     "media": 3.278
+    },
+    "media": {
+     "n": 12,
+     "media": 3.861
+    },
+    "larga": {
+     "n": 12,
+     "media": 4.167
+    }
+   }
+  },
+  "T3": {
+   "n": 24,
+   "palabras_mediana": 447.0,
+   "correccion": {
+    "rho": 0.664,
+    "ic95": [
+     0.27,
+     0.784
+    ]
+   },
+   "viabilidad": {
+    "rho": 0.704,
+    "ic95": [
+     0.418,
+     0.856
+    ]
+   },
+   "alineacion": {
+    "rho": 0.602,
+    "ic95": [
+     0.279,
+     0.722
+    ]
+   },
+   "media": {
+    "rho": 0.681,
+    "ic95": [
+     0.378,
+     0.809
+    ]
+   },
+   "tramos": {
+    "cortes": [
+     370.8,
+     519.8
+    ],
+    "corta": {
+     "n": 8,
+     "media": 2.792
+    },
+    "media": {
+     "n": 8,
+     "media": 3.333
+    },
+    "larga": {
+     "n": 8,
+     "media": 4.542
+    }
+   }
+  },
+  "T4": {
+   "n": 30,
+   "palabras_mediana": 923.0,
+   "correccion": {
+    "rho": 0.686,
+    "ic95": [
+     0.4,
+     0.874
+    ]
+   },
+   "viabilidad": {
+    "rho": 0.822,
+    "ic95": [
+     0.629,
+     0.923
+    ]
+   },
+   "alineacion": {
+    "rho": 0.748,
+    "ic95": [
+     0.519,
+     0.911
+    ]
+   },
+   "media": {
+    "rho": 0.836,
+    "ic95": [
+     0.64,
+     0.956
+    ]
+   },
+   "tramos": {
+    "cortes": [
+     746.8,
+     1123.8
+    ],
+    "corta": {
+     "n": 10,
+     "media": 2.667
+    },
+    "media": {
+     "n": 10,
+     "media": 3.833
+    },
+    "larga": {
+     "n": 10,
+     "media": 4.467
+    }
+   }
+  }
+ },
+ "por_config": {
+  "final_s14": {
+   "n": 21,
+   "palabras_mediana": 196.0,
+   "nota_media": 3.175,
+   "rho_correccion": -0.469,
+   "rho_viabilidad": 0.017,
+   "rho_alineacion": 0.144,
+   "rho_media": -0.274
+  },
+  "gpt-5-mini": {
+   "n": 21,
+   "palabras_mediana": 321.0,
+   "nota_media": 4.048,
+   "rho_correccion": -0.109,
+   "rho_viabilidad": 0.583,
+   "rho_alineacion": 0.458,
+   "rho_media": 0.513
+  },
+  "granite_rec": {
+   "n": 21,
+   "palabras_mediana": 466.0,
+   "nota_media": 3.714,
+   "rho_correccion": -0.362,
+   "rho_viabilidad": 0.699,
+   "rho_alineacion": 0.435,
+   "rho_media": 0.448
+  },
+  "optima_r1": {
+   "n": 21,
+   "palabras_mediana": 197.0,
+   "nota_media": 2.143,
+   "rho_correccion": -0.025,
+   "rho_viabilidad": 0.069,
+   "rho_alineacion": 0.552,
+   "rho_media": 0.226
+  },
+  "q35_4b_alt": {
+   "n": 21,
+   "palabras_mediana": 317.0,
+   "nota_media": 3.444,
+   "rho_correccion": -0.196,
+   "rho_viabilidad": 0.417,
+   "rho_alineacion": 0.31,
+   "rho_media": 0.306
+  },
+  "q38_27b_techo": {
+   "n": 21,
+   "palabras_mediana": 316.0,
+   "nota_media": 4.016,
+   "rho_correccion": -0.361,
+   "rho_viabilidad": 0.361,
+   "rho_alineacion": 0.014,
+   "rho_media": 0.161
+  }
+ },
+ "dentro_de_caso": {
+  "rho_medio_entre_configs_mismo_caso": 0.623,
+  "n_casos": 20,
+  "pearson_doble_centrado_loglongitud_vs_media": 0.216,
+  "nota": "doble centrado: quita el nivel de cada configuración y la dificultad de cada caso"
+ }
+}

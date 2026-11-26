@@ -1,0 +1,198 @@
+[
+  {
+    "id_ciego": "X057",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Fiel en lo esencial al contexto, pero extrapola sobre el flujo de control y omite qué no se puede saber (momento, frecuencia, orden) y la diferencia entre interacciones permitidas y efectivas."
+  },
+  {
+    "id_ciego": "X058",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Definición y problema correctos pero genéricos; no describe formas de composición ni compromisos, y el ejemplo por idiomas es poco apropiado."
+  },
+  {
+    "id_ciego": "X059",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Detecta red supuesta, restricciones físicas, drivers tardíos y falta de piloto con un plan por fases concreto, pero se contradice al valorar el enlace de 100 Mbps y el cuarto climatizado como positivos."
+  },
+  {
+    "id_ciego": "X060",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Señala privacidad, inmutabilidad frente a correcciones e inexperiencia y propone firma digital y hashes, pero afirma que tres nodos propios eliminan la confianza central y su migración vuelve a la cadena."
+  },
+  {
+    "id_ciego": "X061",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Identifica la falta de ingenieros de datos y propone un piloto acotado con herramientas gestionadas, pero no explica que data mesh apunta a organizaciones grandes ni propone con claridad un almacén central con BI."
+  },
+  {
+    "id_ciego": "X062",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Concluye bien que el memorando es una vista de implementación y cita la convención de nombres, pero mezcla el viewtype de módulos con el estilo de implementación y no da ventajas."
+  },
+  {
+    "id_ciego": "X063",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre la latencia de 18 llamadas, Tarifas como cuello de botella, pool de conexiones, agrupación gruesa y tamaño del equipo, aunque con imprecisiones (micro-frontends, 500 por segundo, 25 equipos)."
+  },
+  {
+    "id_ciego": "X064",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Define correctamente el estilo de datos compartidos con ejemplos del libro, pero no responde la segunda pregunta sobre tres niveles, cliente servidor o todos."
+  },
+  {
+    "id_ciego": "X065",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "La táctica principal (bitácora inmutable con hashing) va contra el borrado; enmascarar la analítica y cifrar respaldos son pertinentes, pero hay probabilidad 0.0 y compromisos ilegibles."
+  },
+  {
+    "id_ciego": "X066",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Reconoce con honestidad que el contexto solo menciona al gerente de proyecto, pero cubre poco de la lista de interesados y no ubica a CTO ni CIO por inferencia."
+  },
+  {
+    "id_ciego": "X067",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Respuesta genérica que valora como positivos el envío la noche anterior y la aprobación rápida; no propone revisión activa ni objetivos de revisión."
+  },
+  {
+    "id_ciego": "X068",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Definición vaga; explica bien la configuración, pero describe mal los servicios de respaldo y los procesos (gestor de procesos en vez de procesos sin estado)."
+  },
+  {
+    "id_ciego": "X069",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Precálculo, réplica de lectura y pagos asíncronos con riesgos y compromisos explícitos, pero el rank 3 tiene mayor probabilidad que el rank 2 y diferir pagos es discutible."
+  },
+  {
+    "id_ciego": "X070",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Responde con fidelidad al contexto cuándo se necesita el modelo, qué debe explicar, su notación y sus actividades, con ejemplo de dependencia."
+  },
+  {
+    "id_ciego": "X071",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Define el componente C&C como unidad reutilizable y pone clases UML como ejemplo; no explica la relación con componentes UML ni con los de CBSE."
+  },
+  {
+    "id_ciego": "X072",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Define bien el componente C&C con presencia en ejecución, pero describe el componente UML como abstracción estática, omite puertos y limitaciones y no lo distingue de los módulos."
+  },
+  {
+    "id_ciego": "X073",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Buena definición, usos y compromisos, pero rechaza que el sistema sea de todos los estilos sin explicar que N niveles es cliente servidor y confunde niveles con capas."
+  },
+  {
+    "id_ciego": "X074",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 1,
+    "justificacion": "Reconoce con fidelidad que el contexto recuperado no trata propiedades de seguridad ni vistas, pero no cubre ninguno de los contenidos esperados."
+  },
+  {
+    "id_ciego": "X075",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Tres tácticas válidas pero genéricas (núcleo compartido, CI/CD, refactorización); sin puntos de variación ni control de dependencias y con compromisos superficiales."
+  },
+  {
+    "id_ciego": "X076",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Explica bien las responsabilidades con reglas de documentación y el ejemplo A-7E, pero trata poco la trazabilidad de requisitos entre módulos y responde en inglés a una pregunta en español."
+  },
+  {
+    "id_ciego": "X077",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Fiel al contexto y remite al capítulo 9, pero desaprovecha el fragmento que indica elegir propiedades según el uso y no cubre propiedades ni vistas."
+  },
+  {
+    "id_ciego": "X078",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Caché y réplicas separan la carga, pero llama sharding a las réplicas, los pagos asíncronos chocan con el requisito y el rank no es coherente con las probabilidades."
+  },
+  {
+    "id_ciego": "X079",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Firma de comandos, protección contra repetición con secuencia y ventana, y modo local seguro con alertas y compromisos claros; leve inconsistencia al atribuir a la firma la protección contra repetición."
+  },
+  {
+    "id_ciego": "X080",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Contrapresión con control de tasa, canal priorizado de alarmas y cola durable idempotente con compromisos explícitos; algunos detalles confusos como la prioridad en Kafka y el reproceso."
+  },
+  {
+    "id_ciego": "X081",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Critica la carga irreal, la base vacía y la extrapolación lineal, pero no pide metas cuantitativas ni caracterización de la carga y añade un plan de migración ajeno al caso."
+  },
+  {
+    "id_ciego": "X082",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Núcleo compartido con plugins, pipeline con pruebas de contrato y migración gradual con banderas, con riesgos y compromisos claros; no explicita tiempos de enlace ni dirección de dependencias."
+  },
+  {
+    "id_ciego": "X083",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Reconoce que la bibliografía no cubre sharding ni hashing consistente sin inventar recomendaciones."
+  },
+  {
+    "id_ciego": "X084",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Critica de forma genérica la base vacía y la extrapolación, sin explicar la no linealidad ni pedir metas, y presenta el uso del portátil como positivo."
+  }
+]

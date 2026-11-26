@@ -1,0 +1,83 @@
+{
+ "base": "q38_sin",
+ "candidata": "q38_l2c",
+ "excluidos": [],
+ "tareas": [
+  "T1"
+ ],
+ "calidad": {
+  "q38_sin": {
+   "correccion": 3.7,
+   "viabilidad": 2.3,
+   "alineacion": 3.0,
+   "media": 3.0,
+   "por_tarea": {
+    "T1": 3.0
+   },
+   "n": 10
+  },
+  "q38_l2c": {
+   "correccion": 4.7,
+   "viabilidad": 3.2,
+   "alineacion": 3.8,
+   "media": 3.9,
+   "por_tarea": {
+    "T1": 3.9
+   },
+   "n": 10
+  }
+ },
+ "pareada_cand_menos_base": {
+  "correccion": {
+   "diferencia": 1.0,
+   "ic95": [
+    -0.1,
+    2.4
+   ],
+   "n": 10
+  },
+  "viabilidad": {
+   "diferencia": 0.9,
+   "ic95": [
+    -0.1,
+    2.0
+   ],
+   "n": 10
+  },
+  "alineacion": {
+   "diferencia": 0.8,
+   "ic95": [
+    -0.1,
+    1.9
+   ],
+   "n": 10
+  },
+  "media": {
+   "diferencia": 0.9,
+   "ic95": [
+    -0.067,
+    2.133
+   ],
+   "n": 10
+  }
+ },
+ "pareada_por_tarea": {
+  "T1": {
+   "diferencia": 0.9,
+   "ic95": [
+    -0.067,
+    2.133
+   ],
+   "n": 10
+  }
+ },
+ "runner": {},
+ "criterio": {
+  "sube_media": true,
+  "ningun_eje_baja_mas_de_0.2": true,
+  "validez_ok": null,
+  "latencia_ok": null,
+  "se_queda": true
+ },
+ "nota": "IC95 bootstrap percentil, 10000 remuestreos por caso; latencia de consulta = suma de llamadas del caso (sin recuperación)"
+}

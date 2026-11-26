@@ -1,0 +1,36 @@
+--- /home/jovyan/logs/S17/graph.antes_s17.py.txt	2026-11-24 17:43:27.675757337 +0000
++++ graph.py	2026-11-24 17:43:27.695757048 +0000
+@@ -2181,6 +2181,21 @@
+ - Analyze Tool (compare two diagrams){i1}{i2}
+ Keep answers short and decisive."""
+ 
++def _s17_fusionar_asistentes(msgs):
++    """S17 E1: fusiona AIMessage consecutivos sin tool_calls (texto unido con una línea en blanco)."""
++    out = []
++    for m in msgs:
++        if (out and isinstance(m, AIMessage) and isinstance(out[-1], AIMessage)
++                and not getattr(m, "tool_calls", None) and not getattr(out[-1], "tool_calls", None)):
++            prev = out[-1]
++            a = prev.content if isinstance(prev.content, str) else str(prev.content)
++            b = m.content if isinstance(m.content, str) else str(m.content)
++            out[-1] = AIMessage(content=(a + "\n\n" + b).strip(), name=getattr(prev, "name", None))
++        else:
++            out.append(m)
++    return out
++
++
+ def evaluator_node(state: GraphState) -> GraphState:
+     lang = state.get("language", "es")
+     uq = (state.get("userQuestion") or "")
+@@ -2260,6 +2275,11 @@
+     _push_turn(state, role="system", name="evaluator_system", content=eval_prompt)
+ 
+     messages_with_system = [SystemMessage(content=eval_prompt)] + state["messages"]
++    if os.getenv("S17_FUSIONAR_ASISTENTE") == "1":
++        # S17 E1: algunas plantillas de chat (Granite 4.2 en Ollama) rechazan dos o más mensajes del asistente seguidos
++        # al final de la lista ("Cannot have 2 or more assistant messages at the end of the list"). Se fusionan los
++        # AIMessage consecutivos sin llamadas a herramientas en uno solo, con su contenido unido por una línea en blanco.
++        messages_with_system = _s17_fusionar_asistentes(messages_with_system)
+     result = evaluator_agent.invoke({
+         "messages": messages_with_system,
+         "userQuestion": state.get("userQuestion",""),

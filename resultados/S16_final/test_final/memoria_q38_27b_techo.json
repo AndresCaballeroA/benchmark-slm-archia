@@ -1,0 +1,9 @@
+{
+  "qwen3.8:27b-q4_K_M": {
+    "vram_gb": 17.05,
+    "total_gb": 17.05,
+    "pct_gpu": 100,
+    "contexto": 8192,
+    "nota": "precargado para medir (75.8 s); carga en frío en estado_servidor.txt de cada repetición (precarga con curl)"
+  }
+}

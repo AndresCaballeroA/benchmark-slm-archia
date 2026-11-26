@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X028",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al fragmento: define reentrancia, qué módulos deben serlo, software de terceros y el ejemplo del servidor de correo, con cita."
+ },
+ {
+  "id_ciego": "X029",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Detecta riesgos de seguridad y estabilidad y pide revisión y pruebas, pero es genérica, minimiza la gravedad y omite aislamiento por proceso, mínimo privilegio, acoplamiento al esquema y activación gradual."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, cómputo dirigido por datos y ejemplo de Unix correctos; no menciona compromisos ni casos donde el estilo no conviene."
+ },
+ {
+  "id_ciego": "X031",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Concluye bien que el monolito modular es adecuado y da plan por fases y métricas, pero confunde conceptos (transacciones distribuidas, contenedores en un solo despliegue, Pact entre módulos internos)."
+ },
+ {
+  "id_ciego": "X032",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Ve el riesgo de datos viejos pero afirma visibilidad en tiempo real y propone bajar el refresco a 30 s; no saca el checkout del caché ni plantea decremento atómico, riesgos de Redis ni despliegue gradual."
+ },
+ {
+  "id_ciego": "X033",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien la asignación de módulos a equipos, el reflejo de la estructura de módulos, adquisición y herramientas, con ejemplos; explica poco por qué la estructura de equipos es arquitectónica."
+ },
+ {
+  "id_ciego": "X034",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos, pero no indica cómo se documenta (matriz o UML) y el ejemplo solo repite la definición de A usa B."
+ },
+ {
+  "id_ciego": "X035",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Enumera las cinco vistas y su preocupación, pero no menciona RUP, apenas explica el papel validador de los escenarios y no da ejemplo ni relación con viewtypes."
+ },
+ {
+  "id_ciego": "X036",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Canary, blue-green y feature flags atacan bien el 5 % y el rollback con compromisos, pero el rank no sigue las probabilidades y omite la migración de esquema como restricción."
+ },
+ {
+  "id_ciego": "X037",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y completa sobre responsividad, tiempo de respuesta total y throughput con el ejemplo citado; error menor al decir que duplicar usuarios duplica el tiempo (fueron diez veces más)."
+ },
+ {
+  "id_ciego": "X038",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala seguridad por acceso total, falta de pruebas, acceso acotado, sandbox, piloto y desactivar plugins; trata poco el aislamiento del mismo proceso y omite el acoplamiento al esquema."
+ },
+ {
+  "id_ciego": "X039",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto: define el modelo y lista nodos de proceso y cliente, almacenamiento, enlaces y el mapeo de elementos a nodos, citando cada fragmento."
+ },
+ {
+  "id_ciego": "X040",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Ve acoplamiento y consistencia, pero elogia el despliegue independiente que el esquema compartido impide y sugiere una base distribuida; sin base por servicio, tamaño de equipo ni migración."
+ },
+ {
+  "id_ciego": "X041",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Considera costo, equipo de dos personas, warm standby y simulacros, pero afirma que el activo activo evita pérdida de datos, se contradice sobre las 4 horas y no reformula la necesidad como RTO y RPO."
+ },
+ {
+  "id_ciego": "X042",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Propone índice de texto completo e indexación asíncrona para la frescura, pero pone primero una base en memoria que no resuelve el LIKE, el rank no sigue las probabilidades y no liga los 300 usuarios."
+ },
+ {
+  "id_ciego": "X043",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Reconoce la agregación, el punto único de falla y el límite del equipo con piloto y alternativa REST, pero los riesgos propios de GraphQL son vagos, falta meta de latencia y respaldo REST, y dice que sigue principios REST."
+ },
+ {
+  "id_ciego": "X044",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Sustitución del SMS, reloj controlable y stubs de base son tácticas de testabilidad adecuadas con compromisos; las rationales no se ligan al presupuesto de 10 minutos."
+ },
+ {
+  "id_ciego": "X045",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Análisis sólido de carreras, interbloqueos, sobrecarga de 200 hilos, pool acotado, contador atómico y piloto contra la línea secuencial; no pide una meta medible de respuesta de la UI y llama pragmático al bloqueo reactivo."
+ },
+ {
+  "id_ciego": "X046",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Cubre detección de conflictos y sincronización, pero usa marcas de tiempo para quedarse con lo más reciente (casi la última escritura gana), una caché no garantiza durabilidad y el rank no sigue las probabilidades."
+ },
+ {
+  "id_ciego": "X047",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "La llama patrón de diseño, no describe los pipes ni sus propiedades, explica el cómputo de forma superficial y no da compromisos, aunque el ejemplo de texto es concreto."
+ },
+ {
+  "id_ciego": "X048",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Define la interfaz con interacciones directas e indirectas y tiempo de respuesta, qué documentar y qué no, documentos por interesado y ejemplos concretos."
+ },
+ {
+  "id_ciego": "X049",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Llama vista de integración al +1 en lugar de escenarios o casos de uso, no atribuye a Kruchten ni a RUP y no da ejemplo."
+ },
+ {
+  "id_ciego": "X050",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Correcta pero muy genérica: menciona complejidad, mantenimiento y una prueba de concepto, sin punto único de falla, riesgos concretos de GraphQL, alternativa ligera ni meta de latencia."
+ },
+ {
+  "id_ciego": "X051",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "Fiel al fragmento sobre consistencia entre bases y el ejemplo de las semanas de reparación, pero omite pérdida de datos al restaurar, estrategias de recuperación y el respaldo de tres meses."
+ },
+ {
+  "id_ciego": "X052",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Explica la migración incremental, cuándo usarla y un ejemplo concreto, pero no describe la fachada de enrutamiento con claridad ni menciona compromisos."
+ },
+ {
+  "id_ciego": "X053",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define el estilo, el reflejo entre equipos y módulos, adquisición y herramientas, con ejemplo; justifica poco por qué la estructura de equipos es arquitectónica."
+ },
+ {
+  "id_ciego": "X054",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Describe la solicitud síncrona, los cuatro análisis y un ejemplo de N capas, pero no explica la asimetría cliente servidor ni la diferencia con peer to peer."
+ }
+]

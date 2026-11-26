@@ -1,0 +1,13 @@
+{
+  "descripcion": "Matriz de la primera medicion real, hardware local controlado (RTX 4060, 8 GB VRAM)",
+  "casos": "../conjunto_evaluacion/casos.jsonl",
+  "resultados": "../resultados",
+  "corpus": "../corpus",
+  "backend": "openai",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "modelos": ["qwen2.5:3b", "phi3.5", "llama3.2:3b"],
+  "modos_formato": ["libre", "json_schema"],
+  "num_ctx": 8192,
+  "reintentos": 1,
+  "max_tokens": 1024
+}

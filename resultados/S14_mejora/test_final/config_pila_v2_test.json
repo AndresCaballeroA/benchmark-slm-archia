@@ -1,0 +1,19 @@
+{
+ "nombre": "pila_v2",
+ "descripcion": "vigente_v2 + Best-of-N (voraz + 3 muestras con temperatura 0.7 y top_p 0.8) en T1, T3 y T4, selector Skywork-Reward-V2-Qwen3-1.7B",
+ "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/test_final/contextos_L1_test.json",
+ "rag_tareas": [
+  "T1"
+ ],
+ "prompt_t2": "l2",
+ "sistema_por_tarea": [
+  "T4"
+ ],
+ "bon": [
+  "T1",
+  "T3",
+  "T4"
+ ],
+ "bon_n": 4,
+ "lanzador": "correr_dev_rag.sh"
+}

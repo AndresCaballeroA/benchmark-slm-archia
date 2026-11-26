@@ -1,0 +1,153 @@
+{
+ "generado_con": "arnes/b3_parafrasis_s17.py",
+ "faltan": [],
+ "n_casos": 21,
+ "por_config": {
+  "base": {
+   "n": 21,
+   "media_original": 2.143,
+   "media_parafrasis": 2.294,
+   "caida_correccion": {
+    "media": 0.071,
+    "ic95": [
+     -0.19,
+     0.333
+    ]
+   },
+   "caida_viabilidad": {
+    "media": 0.0,
+    "ic95": [
+     -0.262,
+     0.262
+    ]
+   },
+   "caida_alineacion": {
+    "media": 0.381,
+    "ic95": [
+     0.119,
+     0.667
+    ]
+   },
+   "caida_media": {
+    "media": 0.151,
+    "ic95": [
+     -0.048,
+     0.357
+    ]
+   },
+   "por_tarea_caida_media": {
+    "T1": 0.306,
+    "T2": 0.167,
+    "T3": -0.083,
+    "T4": 0.133
+   },
+   "acuerdo_p1_p2_media_abs": 0.397
+  },
+  "granite": {
+   "n": 21,
+   "media_original": 3.825,
+   "media_parafrasis": 3.722,
+   "caida_correccion": {
+    "media": -0.048,
+    "ic95": [
+     -0.357,
+     0.238
+    ]
+   },
+   "caida_viabilidad": {
+    "media": -0.119,
+    "ic95": [
+     -0.357,
+     0.095
+    ]
+   },
+   "caida_alineacion": {
+    "media": -0.143,
+    "ic95": [
+     -0.405,
+     0.095
+    ]
+   },
+   "caida_media": {
+    "media": -0.103,
+    "ic95": [
+     -0.341,
+     0.103
+    ]
+   },
+   "por_tarea_caida_media": {
+    "T1": -0.139,
+    "T2": -0.333,
+    "T3": 0.042,
+    "T4": 0.1
+   },
+   "acuerdo_p1_p2_media_abs": 0.492
+  },
+  "pila_v2": {
+   "n": 21,
+   "media_original": 3.238,
+   "media_parafrasis": 2.968,
+   "caida_correccion": {
+    "media": -0.31,
+    "ic95": [
+     -0.571,
+     -0.048
+    ]
+   },
+   "caida_viabilidad": {
+    "media": -0.357,
+    "ic95": [
+     -0.571,
+     -0.143
+    ]
+   },
+   "caida_alineacion": {
+    "media": -0.143,
+    "ic95": [
+     -0.476,
+     0.119
+    ]
+   },
+   "caida_media": {
+    "media": -0.27,
+    "ic95": [
+     -0.46,
+     -0.095
+    ]
+   },
+   "por_tarea_caida_media": {
+    "T1": -0.194,
+    "T2": -0.556,
+    "T3": -0.083,
+    "T4": -0.167
+   },
+   "acuerdo_p1_p2_media_abs": 0.476
+  }
+ },
+ "diferencias_de_caida": {
+  "granite_menos_base": {
+   "n": 21,
+   "media": -0.254,
+   "ic95": [
+    -0.524,
+    0.008
+   ]
+  },
+  "granite_menos_pila_v2": {
+   "n": 21,
+   "media": 0.167,
+   "ic95": [
+    -0.048,
+    0.397
+   ]
+  },
+  "pila_v2_menos_base": {
+   "n": 21,
+   "media": -0.421,
+   "ic95": [
+    -0.683,
+    -0.159
+   ]
+  }
+ }
+}

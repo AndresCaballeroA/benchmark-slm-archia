@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X053",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Critica big bang, falta de reversa, tecnología no probada y operación pospuesta, pero no menciona la ventana antes de matrículas, afirma que el big bang minimiza caídas en picos y es genérica."
+ },
+ {
+  "id_ciego": "X054",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en las seis partes y en general frente a concreto, pero no explica la medida de respuesta ni describe entorno y artefacto."
+ },
+ {
+  "id_ciego": "X055",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto: objetivo y las cuatro condiciones de efectividad; el mecanismo queda implícito y omite el tradeoff de menor eficiencia y más recursos."
+ },
+ {
+  "id_ciego": "X056",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Análisis concreto con desacoplamiento, consistencia eventual, perfilado del cuello de botella, enfoque híbrido, idempotencia y piloto; sobrevalora que EDA reduce latencia y no dice que la asincronía solo mueve carga."
+ },
+ {
+  "id_ciego": "X057",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde ADD 3.0 con una red convolucional con atención; respuesta totalmente fuera de tema."
+ },
+ {
+  "id_ciego": "X058",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Genérica: menciona capacitación, Kubernetes gestionado y migración por fases, pero no explica que hexagonal no da disponibilidad, ni redundancia sin estado y de datos, ni escenarios medibles."
+ },
+ {
+  "id_ciego": "X059",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre todos los puntos con precisión: riesgo del big bang y fases, mover la ventana, reversa con sistema viejo en solo lectura, ensayos y conciliación de datos, expertos, monitoreo y respaldos."
+ },
+ {
+  "id_ciego": "X060",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Define bien el escenario, sus seis partes, general frente a concreto y usos, con ejemplo cuantitativo; llama general a un ejemplo que es más bien concreto."
+ },
+ {
+  "id_ciego": "X061",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto solo trae una entrada de índice y no inventa citas, pero no explica la táctica ni su mecanismo, conmutación o costo."
+ },
+ {
+  "id_ciego": "X062",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas completas y coherentes: replicación síncrona con failover, clúster balanceado con health checks y monitoreo automatizado, con tradeoffs de latencia, split brain y costo; imprecisión menor al llamar activo activo a PostgreSQL."
+ },
+ {
+  "id_ciego": "X063",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Elementos y relaciones fieles al contexto con cita de página, pero el uso para desempeño y confiabilidad es genérico y no reconoce que el fragmento no lo detalla."
+ },
+ {
+  "id_ciego": "X064",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Multimaestro sin replicación síncrona, sharding como táctica de disponibilidad y circuit breaker como detección son errores conceptuales; rangos incoherentes con las probabilidades."
+ },
+ {
+  "id_ciego": "X065",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "No da ninguna definición de ADD 3.0; responde que no está en el contexto, sin contenido evaluable."
+ },
+ {
+  "id_ciego": "X066",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Seis partes descritas fielmente con citas de página, entorno y artefacto bien explicados y distinción general y concreto; la medida de respuesta no trae un ejemplo."
+ },
+ {
+  "id_ciego": "X067",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Superficial: menciona costo, experiencia, cuellos de botella y fases, pero no explica el desacoplamiento publicador consumidor, ni que la asincronía no reduce carga, ni manejo de fallas o escenarios medibles."
+ },
+ {
+  "id_ciego": "X068",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre costo, habilidades, Kubernetes gestionado, fases y plan de reversa, pero no separa hexagonal de disponibilidad, ni exige servicios sin estado y datos redundantes, ni escenarios medibles."
+ },
+ {
+  "id_ciego": "X069",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Detecta el requisito vago, el escalamiento vertical como paliativo y la contención con el reporte, pero avala la asincronía total y la capa de abstracción como decisiones sólidas."
+ },
+ {
+  "id_ciego": "X070",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Tácticas de desempeño genéricas (balanceo, optimización, caché) que no atacan la escritura en PostgreSQL ni el presupuesto; rangos incoherentes con las probabilidades."
+ },
+ {
+  "id_ciego": "X071",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Contextos acotados localizan el cambio, pero EDA y feature toggles no son tácticas de modificabilidad adecuadas, no aísla al proveedor de firma tras una interfaz y los rangos son incoherentes."
+ },
+ {
+  "id_ciego": "X072",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define Factory como patrón creacional, cubre elección por configuración, desacoplamiento, Factory Method y familias, con ejemplos concretos; el beneficio solo aparece implícito."
+ },
+ {
+  "id_ciego": "X073",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Define viewtype y nombra y caracteriza los tres, pero no relaciona viewtype, estilo y vista ni da estilos de ejemplo; dice tiempo real en vez de tiempo de ejecución."
+ },
+ {
+  "id_ciego": "X074",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto con cita correcta: objetivo, mecanismo completo, cuatro condiciones y tradeoff de eficiencia y recursos; falta un ejemplo aplicado."
+ },
+ {
+  "id_ciego": "X075",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 4,
+  "justificacion": "Lista bien las partes y la distinción general y concreto, pero altera la cita del punto 6 e inventa una repetición en el texto, se duplica y filtra una etiqueta de razonamiento."
+ },
+ {
+  "id_ciego": "X076",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 5,
+  "justificacion": "Cubre los tres enfoques y el tradeoff riesgo y costo con citas fieles, pero ubica mal una sección, es redundante, se duplica y filtra una etiqueta de razonamiento."
+ },
+ {
+  "id_ciego": "X077",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Tres enfoques y tradeoff riesgo y costo descritos fielmente con cita de SSA; bloque de cita duplicado y página aproximada."
+ },
+ {
+  "id_ciego": "X078",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición precisa con restricción de vistas y caracterización de los tres viewtypes, pero no explica la relación con estilos y vistas ni da estilos de ejemplo."
+ }
+]

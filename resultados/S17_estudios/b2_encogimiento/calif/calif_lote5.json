@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X109",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Identifica el acoplamiento por el esquema compartido, la propiedad de datos y la contención, propone esquemas propios con eventos y un piloto reversible, pero apenas pondera el tamaño del equipo y el costo del broker."
+  },
+  {
+    "id_ciego": "X110",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Tres tácticas con los campos pedidos y guardado de sesión para la pérdida de conexión, pero Progressive Rendering está mal planteada (acelerar en vez de mostrar avance), no hay deshacer y las rationales no citan la meta de 20 minutos."
+  },
+  {
+    "id_ciego": "X111",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Fiel al contexto: nombra los tres grupos y cita la razón de desempeño y confiabilidad, pero omite los ejemplos de cada grupo y la compatibilidad con las interfaces de la vista Funcional."
+  },
+  {
+    "id_ciego": "X112",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Abstracción del SMS, reloj inyectable y aislamiento de la base, con rango coherente, vínculo con los 10 minutos y compromisos; atribuye al mock del SMS la reproducción de fallas de fecha, lo cual es impreciso."
+  },
+  {
+    "id_ciego": "X113",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Reconoce que el material no cubre Saga sin inventar citas ni atribuciones; correcto pero escueto, no ofrece explicación general marcada como externa."
+  },
+  {
+    "id_ciego": "X114",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Reconoce que el material no cubre Saga sin inventar citas ni atribuciones; correcto pero escueto, no ofrece explicación general marcada como externa."
+  },
+  {
+    "id_ciego": "X115",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien la migración incremental y da un ejemplo concreto, pero no explica la fachada o proxy de enrutamiento, no contrasta con el big bang ni menciona compromisos."
+  },
+  {
+    "id_ciego": "X116",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "El motor de texto completo ataca bien el LIKE y hay compromisos, pero la vista materializada para búsqueda por palabras clave y el sharding para 2 millones de registros son tácticas dudosas, y un campo de compromisos llega desarmado."
+  },
+  {
+    "id_ciego": "X117",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición correcta como especialización de depends-on y usos completos, pero no menciona cómo se documenta (matriz o UML) y el ejemplo solo repite la definición."
+  },
+  {
+    "id_ciego": "X118",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Fiel y citado: las cuatro cosas que debe mostrar el modelo y la notación recomendada; omite que no es un plan detallado sino requisitos y restricciones que se refinan."
+  },
+  {
+    "id_ciego": "X119",
+    "correccion": 2,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Confunde la interfaz arquitectónica con la de una clase (métodos y visibilidad privada o protegida), omite interacciones indirectas, propiedades de calidad y el equilibrio de qué revelar; solo el ejemplo es concreto."
+  },
+  {
+    "id_ciego": "X120",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Señala el punto único de falla y pide respaldo en otro proveedor con pruebas de restauración, pero es muy genérica, no convierte la disponibilidad en una meta medible ni propone migración gradual."
+  },
+  {
+    "id_ciego": "X121",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Definición básica correcta con ejemplos concretos, pero no menciona el conector solicitud respuesta, la asimetría, los análisis que permite ni la diferencia con peer-to-peer."
+  },
+  {
+    "id_ciego": "X122",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Describe filtros, puertos, pipes y la composición funcional con el ejemplo de Unix, pero no menciona restricciones, variantes ni análisis y no da compromisos."
+  },
+  {
+    "id_ciego": "X123",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto y citado: distingue responsiveness y turnaround y explica el compromiso con el ejemplo de 10 a 100 usuarios; no define explícitamente el throughput."
+  },
+  {
+    "id_ciego": "X124",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien responsiveness y turnaround desde el fragmento y admite que falta el vínculo con throughput, pero infiere sin respaldo y en sentido erróneo que a mayor throughput el tiempo de respuesta puede bajar."
+  },
+  {
+    "id_ciego": "X125",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Pide medir antes, propone gRPC solo entre servicios, piloto, capacitación y reversa, pero no advierte que el navegador necesita gRPC-Web y un proxy."
+  },
+  {
+    "id_ciego": "X126",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Procesamiento por conjuntos, paralelismo sobre snapshot y caché con riesgos y compromisos concretos y vínculo con las 2 horas; el snapshot sobre la misma base no garantiza aislar la banca móvil y la caché aporta poco."
+  },
+  {
+    "id_ciego": "X127",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Correcto en lo esencial (evita fallas en cascada, fallback, ejemplo), pero no explica los estados Closed, Open y Half-Open ni menciona compromisos de ajuste de umbrales."
+  },
+  {
+    "id_ciego": "X128",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Cubre persistencia local y reintentos, pero el rango no es coherente con las probabilidades, una caché no es almacenamiento durable y la resolución de conflictos no define versiones ni estrategia."
+  },
+  {
+    "id_ciego": "X129",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Logs centralizados, detección de anomalías y salud de servicios cubren detectar y ubicar, con compromisos; falta identificador de correlación o trazas y el rango contradice las probabilidades."
+  },
+  {
+    "id_ciego": "X130",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Reduce la frecuencia de GPS y de sondeo pero no propone push ni muestra que se cumplan los 2 minutos; la tercera táctica es vaga y el efecto esperado del sondeo es contradictorio."
+  },
+  {
+    "id_ciego": "X131",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto: grupos, clases de incidentes, proveedores y escalamiento, y nota que es estrategia general; no menciona texto y tablas ni cita los fragmentos."
+  },
+  {
+    "id_ciego": "X132",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición precisa de filtros y pipes, cómputo dirigido por datos, restricciones y ejemplos concretos; no señala ningún compromiso ni caso donde no conviene."
+  },
+  {
+    "id_ciego": "X133",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Capa de traducción, broker con DLQ y reintentos y compromisos claros cubren los puntos, pero llama API Gateway a una capa de integración saliente y aplica mal Strangler Fig al alta de transportadoras."
+  },
+  {
+    "id_ciego": "X134",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Evalúa bien la capacidad del equipo de tres y propone alternativas más ligeras y pruebas de carga, pero afirma que GraphQL elimina el problema N+1 y no pide meta medible ni respaldo en REST."
+  },
+  {
+    "id_ciego": "X135",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Tácticas genéricas (balanceo, caché, asincronía) sin mecanismo contra la sobreventa; la caché de asientos podría agravarla y el rango no es coherente con las probabilidades."
+  }
+]

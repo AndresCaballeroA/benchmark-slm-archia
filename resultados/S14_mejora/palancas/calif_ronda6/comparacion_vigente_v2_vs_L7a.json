@@ -1,0 +1,130 @@
+{
+ "base": "vigente_v2",
+ "candidata": "L7a",
+ "excluidos": [],
+ "tareas": [
+  "T1",
+  "T3",
+  "T4"
+ ],
+ "calidad": {
+  "vigente_v2": {
+   "correccion": 3.6,
+   "viabilidad": 2.833,
+   "alineacion": 3.1,
+   "media": 3.178,
+   "por_tarea": {
+    "T1": 3.333,
+    "T3": 3.2,
+    "T4": 3.0
+   },
+   "n": 30
+  },
+  "L7a": {
+   "correccion": 3.567,
+   "viabilidad": 2.9,
+   "alineacion": 3.233,
+   "media": 3.233,
+   "por_tarea": {
+    "T1": 3.333,
+    "T3": 3.167,
+    "T4": 3.2
+   },
+   "n": 30
+  }
+ },
+ "pareada_cand_menos_base": {
+  "correccion": {
+   "diferencia": -0.033,
+   "ic95": [
+    -0.233,
+    0.2
+   ],
+   "n": 30
+  },
+  "viabilidad": {
+   "diferencia": 0.067,
+   "ic95": [
+    -0.1,
+    0.267
+   ],
+   "n": 30
+  },
+  "alineacion": {
+   "diferencia": 0.133,
+   "ic95": [
+    -0.133,
+    0.4
+   ],
+   "n": 30
+  },
+  "media": {
+   "diferencia": 0.056,
+   "ic95": [
+    -0.1,
+    0.2
+   ],
+   "n": 30
+  }
+ },
+ "pareada_por_tarea": {
+  "T1": {
+   "diferencia": 0.0,
+   "ic95": [
+    -0.233,
+    0.2
+   ],
+   "n": 10
+  },
+  "T3": {
+   "diferencia": -0.033,
+   "ic95": [
+    -0.367,
+    0.3
+   ],
+   "n": 10
+  },
+  "T4": {
+   "diferencia": 0.2,
+   "ic95": [
+    0.0,
+    0.367
+   ],
+   "n": 10
+  }
+ },
+ "runner": {
+  "vigente_v2": {
+   "validez_primer_intento": 0.9889,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 1,
+   "llamada_p50_s": 1.49,
+   "llamada_p95_s": 4.83,
+   "consulta_p50_s": 4.0,
+   "consulta_p95_s": 6.9,
+   "ttft_p50_ms": 71.85
+  },
+  "L7a": {
+   "validez_primer_intento": 1.0,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 0,
+   "llamada_p50_s": 1.72,
+   "llamada_p95_s": 5.14,
+   "consulta_p50_s": 5.1,
+   "consulta_p95_s": 8.62,
+   "ttft_p50_ms": 96.65
+  }
+ },
+ "criterio": {
+  "sube_media": true,
+  "ningun_eje_baja_mas_de_0.2": true,
+  "validez_ok": true,
+  "latencia_ok": true,
+  "se_queda": true
+ },
+ "nota": "IC95 bootstrap percentil, 10000 remuestreos por caso; latencia de consulta = suma de llamadas del caso (sin recuperación)"
+}

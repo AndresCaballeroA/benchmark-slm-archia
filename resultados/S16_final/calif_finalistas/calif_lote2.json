@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X028",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Reconoce beneficios de gRPC, la necesidad de gRPC-Web y proxy, pide medir y limitar gRPC a lo interno con piloto; la convivencia de protocolos y la reversa quedan implícitas y hay alguna sugerencia contradictoria sobre el navegador."
+ },
+ {
+  "id_ciego": "X029",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Define bien la relación es un y su propósito de extensión, pero no distingue herencia de interfaz y de implementación, el ejemplo MVC es débil y no contrasta con la descomposición."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre índice invertido, actualización asíncrona y caché con compromisos y rangos coherentes, pero añade búsqueda vectorial innecesaria, un esquema de doble índice sobrediseñado, cifras inventadas y categorías que no son tácticas."
+ },
+ {
+  "id_ciego": "X031",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y propósitos correctos y fieles, pero no menciona la documentación en matriz o UML y el ejemplo solo repite la definición sin un caso concreto."
+ },
+ {
+  "id_ciego": "X032",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Responde fiel al contexto con citas: tablas por nodo, capa sobre la plataforma y el problema de dependencias inexactas; no usa el ejemplo de la tabla del servidor y dice cualquier tamaño donde el texto excluye los sistemas pequeños."
+ },
+ {
+  "id_ciego": "X033",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Definición y todos los elementos fieles al contexto con citas, incluido el nivel de detalle de nodos cliente, almacenamiento, enlaces y el mapeo de elementos a nodos."
+ },
+ {
+  "id_ciego": "X034",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Muestreo adaptativo, push en lugar de sondeo y envío por lotes que respetan 1 y 2 minutos, con compromisos y rangos coherentes; usar WebSocket persistente en móvil no considera su costo de batería frente al push del sistema."
+ },
+ {
+  "id_ciego": "X035",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Blue-green, canary al 5 por ciento y rollback con artefactos inmutables, rangos coherentes y riesgo de esquema de datos señalado; atribuye a blue-green un cambio gradual que es propio del canary y no plantea migraciones compatibles."
+ },
+ {
+  "id_ciego": "X036",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Define bien el diagrama de contexto y lo que agrega el TLCD, pero omite la clave de notación, no aclara que no muestra detalle interno ni orden temporal y no da un ejemplo concreto."
+ },
+ {
+  "id_ciego": "X037",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Nombra los tres grupos con ejemplos y explica el efecto en desempeño y confiabilidad y la compatibilidad con la vista funcional, todo citado y fiel al contexto."
+ },
+ {
+  "id_ciego": "X038",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Define la reentrancia, la decisión arquitectónica de qué módulos deben serlo, el efecto sobre software de terceros y resume el ejemplo del servidor de correo, fiel y citado."
+ },
+ {
+  "id_ciego": "X039",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Describe bien clientes, servidores, request-reply síncrono, asimetría y cuatro análisis con ejemplos, pero no contrasta con peer-to-peer y afirma a la vez que los servidores llaman a otros y que se evita esa interacción."
+ },
+ {
+  "id_ciego": "X040",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Explica fielmente la inconsistencia entre bases y resume el ejemplo de la universidad con citas, pero omite la pérdida de transacciones activas y las estrategias de recuperar, recrear o revertir."
+ },
+ {
+  "id_ciego": "X041",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Concluye que la propuesta es viable, valora pruebas y análisis estático de reglas, señala riesgos y da métricas y ruta de extracción con piloto y rollback; tiene frases confusas y riesgos de rendimiento sobredimensionados."
+ },
+ {
+  "id_ciego": "X042",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Ataca la consulta por movimiento con procesamiento por lotes y protege la banca móvil con réplica y paralelismo, pero la réplica actualizada cada noche es contradictoria, la vista materializada es circular y el vínculo con las 2 horas es débil."
+ },
+ {
+  "id_ciego": "X043",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Juicio sólido: monolito modular adecuado, transacciones ACID locales, fitness functions con ArchUnit, riesgos de erosión y punto único, métricas para el inversionista y ruta de extracción; sugerir Kubernetes y empezar por facturación es discutible."
+ },
+ {
+  "id_ciego": "X044",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Canary con rollback automático, imágenes inmutables y feature flags con rangos coherentes y compromisos claros, pero no reconoce el esquema de base de datos como restricción del rollback y un riesgo del canary está invertido."
+ },
+ {
+  "id_ciego": "X045",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Adaptadores y pasarela idempotente con reintentos y acuses cubren interoperabilidad y entrega, pero los rangos no son coherentes con las probabilidades, no declara compromisos, la tercera táctica es de proceso y promete entrega exactamente una vez."
+ },
+ {
+  "id_ciego": "X046",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Abstracción de dependencias, reloj inyectable e inyección de dependencias atacan el CI de 10 minutos y los errores dependientes de fecha, con compromisos; llamar capa anticorrupción a los puertos es impreciso y la tercera táctica se solapa con las otras."
+ },
+ {
+  "id_ciego": "X047",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Reconoce la agregación, el riesgo de punto único y la carga para tres personas con alternativas más ligeras, pero afirma que GraphQL elimina el problema N+1, propone agrupar llamadas con descubrimiento de servicios y no pide meta de latencia ni respaldo REST."
+ },
+ {
+  "id_ciego": "X048",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Índice invertido, caché con Redis y actualización incremental cada 5 minutos cubren desempeño y frescura con compromisos, pero el rango 3 tiene la mayor probabilidad y la caché se describe como alternativa a ejecutar LIKE."
+ },
+ {
+  "id_ciego": "X049",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Concluye que la propuesta es sólida con riesgos, piloto de carga con umbrales y ruta de extracción, pero confunde términos como verificación formal ligera, pruebas combinatorias, Pact y canary por módulo, y no menciona transacciones locales."
+ },
+ {
+  "id_ciego": "X050",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define la migración gradual con desplazamiento del tráfico y da un ejemplo concreto, pero no explica la fachada o proxy de enrutamiento, no contrasta con el big bang y omite los compromisos."
+ },
+ {
+  "id_ciego": "X051",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cita textualmente la definición y describe todos los elementos con su nivel de detalle, incluida la notación resumida y el mapeo a nodos, fiel al contexto."
+ },
+ {
+  "id_ciego": "X052",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Identifica el punto único de falla, pide respaldos fuera del proveedor con restauraciones probadas y propone dos VM con conmutación, piloto y regreso a los servidores actuales; fija tiempos de recuperación sin pedir una meta de disponibilidad ni RPO."
+ },
+ {
+  "id_ciego": "X053",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Canary con rollback automático, artefactos inmutables y feature flags con rangos coherentes y compromisos breves, pero no reconoce el esquema de base de datos como límite para revertir en menos de 5 minutos."
+ },
+ {
+  "id_ciego": "X054",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala conflictos de escritura, la sobrecarga para dos personas y propone activo-pasivo con pilotos medidos, pero afirma que el RPO de 15 minutos exige replicación síncrona, acepta respaldo diario como opción y no concluye con claridad que el activo-activo sobra."
+ }
+]

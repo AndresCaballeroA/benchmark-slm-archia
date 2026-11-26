@@ -1,0 +1,198 @@
+[
+ {
+  "id_ciego": "X113",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Pooling con PgBouncer correcto, pero el escritor único puede ser cuello de botella y el esquema mínimo es táctica débil; trae relleno genérico ajeno al caso"
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y uso en el paso 5 de ATAM correctos con priorización por importancia y dificultad, pero la respuesta se corta y no llega al ejemplo"
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: define viewtypes en lugar de proponer tácticas de modificabilidad para el caso tributario"
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre autenticación, auditoría inmutable y detección con alerta en menos de 1 minuto con trade-offs; sobreestima que tokens cortos frenan credential stuffing y mete relleno genérico"
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Invierte la estructura del árbol (escenarios en la raíz y atributos en las hojas) y el ejemplo del módulo Tree es confuso, aunque ubica bien el paso 5 de ATAM y la priorización"
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Se niega a responder diciendo que el material no cubre la pregunta, sin evaluar la propuesta"
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: describe el patrón Factory en lugar de tácticas de desempeño con PostgreSQL"
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: responde sobre las seis partes de un escenario de calidad y no evalúa la propuesta de facturación"
+ },
+ {
+  "id_ciego": "X121",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, paso 5 de ATAM, priorización y propósito correctos; el ejemplo tiene rama completa pero escenario no medible y confuso (módulo Tree)"
+ },
+ {
+  "id_ciego": "X122",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Detección en 5 s, failover en 30 s y replicación síncrona de PostgreSQL con trade-off de latencia; la tercera táctica con replay de WAL es confusa y hay relleno genérico"
+ },
+ {
+  "id_ciego": "X123",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto: tres enfoques y trade-off riesgo contra costo con citas de SSA; repite la respuesta con razonamiento filtrado y rotula mal una sección"
+ },
+ {
+  "id_ciego": "X124",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Seis partes y diferencia general contra concreto fieles al contexto, pero cita mal el punto 6 como Response y no ejemplifica la medida de respuesta"
+ },
+ {
+  "id_ciego": "X125",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Cubre riesgos del big bang, reversa con sistema viejo en solo lectura, piloto, monitoreo y capacitación; no menciona que big bang es la opción más barata y un aspecto positivo es dudoso"
+ },
+ {
+  "id_ciego": "X126",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas concretas de autenticación, auditoría y detección en menos de 1 minuto con riesgos y trade-offs; sobreestima el efecto de los tokens cortos sobre credential stuffing"
+ },
+ {
+  "id_ciego": "X127",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Objetivo y mecanismo correctos citando SSA, pero omite condiciones de efectividad y el trade-off de recursos, y agrega una frase no sostenida por el contexto"
+ },
+ {
+  "id_ciego": "X128",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Explica bien que la táctica no incorpora tradeoffs y el patrón sí, con cita de SAIP, pero la definición de táctica es débil y no menciona razones para catalogarlas"
+ },
+ {
+  "id_ciego": "X129",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Afirma que PgBouncer da una conexión dedicada a cada uno de los 10000 usuarios, lo contrario del pooling; el escritor único es dudoso aunque cita riesgos y trade-offs"
+ },
+ {
+  "id_ciego": "X130",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Responde las seis partes y la diferencia general contra concreto, pero cita mal el punto 6 e inserta relleno genérico no sostenido por el contexto"
+ },
+ {
+  "id_ciego": "X131",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Elementos y relaciones citados fielmente del contexto, pero es un volcado de fragmentos que se corta sin abordar el análisis de desempeño y confiabilidad"
+ },
+ {
+  "id_ciego": "X132",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: habla de tácticas contra patrones en lugar de evaluar la migración del sistema de matrícula"
+ },
+ {
+  "id_ciego": "X133",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, paso 5 de ATAM, priorización y propósito correctos; el ejemplo tiene rama completa pero escenario no medible y confuso (módulo Tree)"
+ },
+ {
+  "id_ciego": "X134",
+  "correccion": 3,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Plan muy concreto con diagnóstico, piloto, capacitación y rollback, pero afirma que la asincronía reduce el trabajo total y la latencia, lo cual es incorrecto"
+ },
+ {
+  "id_ciego": "X135",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Dice que Factory se usa cuando el tipo es fijo y conocido en compilación, lo contrario de su caso de uso; no distingue Factory Method ni Abstract Factory"
+ },
+ {
+  "id_ciego": "X136",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto no cubre la pregunta, pero agrega una frase irrelevante y no aporta contenido"
+ },
+ {
+  "id_ciego": "X137",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto no cubre la pregunta, sin inventar citas, pero no aporta contenido"
+ },
+ {
+  "id_ciego": "X138",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: describe la táctica dividir y paralelizar en lugar de evaluar la migración a Kafka"
+ },
+ {
+  "id_ciego": "X139",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Nombra y caracteriza bien los tres viewtypes, pero invierte la relación al decir que el viewtype especializa un estilo y no da estilos de ejemplo"
+ },
+ {
+  "id_ciego": "X140",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Fuera de tema: evalúa una propuesta de CQRS y event sourcing en lugar del estilo de despliegue de DSA"
+ }
+]

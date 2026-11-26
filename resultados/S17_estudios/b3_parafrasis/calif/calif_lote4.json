@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X082",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre autenticación, monitoreo con alerta y un trade-off, pero el rango contradice las probabilidades, no hay audit trail explícito y sobrestima que rate limiting y tokens garanticen el 100% ante tokens robados."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Elementos y relaciones fieles al contexto con cita; el uso para desempeño y confiabilidad queda genérico, sin cuellos de botella ni réplicas, y no reconoce que el fragmento no lo detalla."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición y usos correctos (caché, control de acceso, remoto) pero sin misma interfaz, sin proxies de red concretos, sin táctica de intermediario ni costos."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Evaluación sólida: desacople, latencia y consistencia eventual, habilidades del equipo, diagnóstico previo, piloto incremental con consumidores idempotentes y rollback; valida con 5k usuarios cuando la carga ya se duplicó."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto vacío no cubre la pregunta y no inventa citas, pero no aporta contenido sobre la táctica."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Replicación de BD, balanceo y detección con heartbeat citando 5 s y 30 s, con trade-offs; no exige replicación síncrona para cero pérdidas, la redundancia de aplicación no cita 30 s y responde en inglés."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 3,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Rechaza responder alegando que el contexto no describe enfoques, aunque sí define la migración funcional y el big bang; solo cumple no atribuir a SAIP o DSA."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y los tres viewtypes caracterizados, pero sin relación viewtype, estilo y vista ni estilos o sistema de ejemplo."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Alucina ADD 3.0 como tecnología de IA de Alibaba; nada corresponde a Attribute-Driven Design."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas concretas (tokens cortos con revocación, audit trail inmutable con stream processing, motor de reglas con alerta bajo 1 min) con riesgos y trade-offs; sobrestima que tokens cortos frenen credential stuffing sin MFA."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Explica estructura, paso 5 de ATAM, priorización por importancia y dificultad y propósito; expande mal ATAM y el ejemplo no muestra una rama completa atributo, refinamiento y escenario."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Menciona costos, habilidades, Kubernetes gestionado y fases, pero no separa que hexagonal no da disponibilidad, omite estado y BD redundante, plan de reversa y escenarios medibles."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Enumera las seis partes y un uso, pero no define verificabilidad, no distingue general de concreto y la medida del ejemplo no es cuantitativa."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Nombra los tres enfoques y el trade-off riesgo y costo citando el contexto de Rozanski y Woods; cita p.2 para texto de p.3 y se limita a transcribir."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Pooling, asincronía con caché e índices ligados a 200 ms, 10.000 usuarios, PostgreSQL y presupuesto, rangos coherentes; poco trato de contención de escritura y asincronía discutible del cálculo de impuestos."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Fiel en la asignación y los elementos ambientales, pero omite relaciones y el uso para desempeño y confiabilidad sin reconocer que el contexto no alcanza."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Trata ADD 3.0 como una actualización hipotética de software; respuesta inventada y fuera de tema."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Identifica riesgo y costo con el contraste big bang frente a los otros y describe los tres enfoques fielmente; afirma sin razón que el contexto no trata el reemplazo de un sistema existente."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 0,
+  "justificacion": "Reconoce con acierto que los fragmentos no tratan escenarios ni sus seis partes, pero no cubre ningún punto clave."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Creacional, uso para extender sin modificar código, subclases que deciden el tipo y ejemplos de BD y GUI; mezcla intenciones de Factory Method y Abstract Factory sin distinguirlas."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Replicación y balanceo con trade-offs, pero sin táctica de detección propia, rango incoherente con probabilidades y afirma que el replay de logs garantiza cero pérdidas sin replicación síncrona."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 1,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde la táctica de redundancia activa con la redundancia en revisiones activas de diseño y le atribuye la definición a DSA p.310."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Explica aislar al cliente de clases concretas, tipo elegido en tiempo de ejecución y subclases, con ejemplo de vehículos; no menciona beneficios ni costos y conflaciona factory simple y Factory Method."
+ },
+ {
+  "id_ciego": "X105",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 5,
+  "justificacion": "Cubre los tres enfoques y riesgo frente a costo con citas fieles de SSA, pero es redundante, filtra razonamiento interno y confunde migración con upgrade."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Autenticación por token, rate limiting y audit logging con trade-offs; la expiración no frena credential stuffing, no trata tokens robados ni MFA o mTLS y la alerta al administrador es vaga."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Lista los elementos ambientales del contexto, pero presenta las restricciones como relaciones, no nombra allocated to y explica desempeño y confiabilidad de forma genérica."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel a SAIP 4.5: un solo atributo, tradeoffs controlados por el diseñador e incorporados en patrones, con citas; definición débil y omite las razones para catalogar tácticas presentes en el contexto."
+ }
+]

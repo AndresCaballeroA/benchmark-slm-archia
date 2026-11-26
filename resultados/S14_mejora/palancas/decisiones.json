@@ -1,0 +1,68 @@
+{
+ "actualizado": "2026-11-06",
+ "regla": "Se queda si sube la calidad media en dev sin bajar más de 0.2 en ningún eje, validez >= 98.5% y latencia dentro de 1.5x. Diferencias pareadas con IC95 bootstrap (comparar_s14.py).",
+ "palancas": [
+  {
+   "palanca": "L1",
+   "decision": "se queda",
+   "evidencia": "palancas/calif_ronda1/comparacion_base_vs_L1.json",
+   "resumen": "Solo T2 (n=10): media +1.20 (IC95 0.63 a 1.83); corrección +0.8, viabilidad +1.4, alineación +1.4. Validez 98.9%."
+  },
+  {
+   "palanca": "L2",
+   "decision": "se queda solo en T1 (y la instrucción de T2); se descarta en T3 y T4",
+   "evidencia": "palancas/calif_ronda1/comparacion_base_vs_L1L2.json",
+   "resumen": "Global (n=40): media +0.52 (IC95 0.16 a 0.87). Por tarea frente a la base: T1 +1.43 (0.90 a 1.97), T2 +1.27 (0.70 a 1.90), T3 -0.40 (-0.97 a -0.03), T4 -0.23 (-0.47 a 0.00). En T3 y T4 el umbral τ dejó sin contexto la mayoría de los casos y la instrucción de contexto no aportó; se aplica la palanca por tarea."
+  },
+  {
+   "palanca": "L3",
+   "decision": "se queda solo en T4; se descarta en T1, T2 y T3",
+   "evidencia": "palancas/calif_ronda2/comparacion_vigente_v1_vs_L3.json",
+   "resumen": "Global (n=40): media +0.05 (IC95 -0.17 a 0.27); corrección -0.20 (límite), viabilidad +0.35 (0.08 a 0.60), alineación 0.00. Por tarea: T1 -0.03, T2 0.00, T3 -0.37 (-0.77 a 0.07), T4 +0.60 (0.40 a 0.80). Validez 100%, consulta p95 6.34 s."
+  },
+  {
+   "palanca": "L5",
+   "decision": "se descarta",
+   "evidencia": "palancas/calif_ronda3/comparacion_vigente_v2_vs_L5.json",
+   "resumen": "T3 y T4 (n=20): media -0.47 (IC95 -0.72 a -0.17); viabilidad -0.65, alineación -0.65. T3 -0.77 (-0.90 a -0.63), T4 -0.17. Consulta p95 23.86 s frente a 6.90 s. El paso de conversión resume y pierde contenido (borradores en L5/dev-r1/borradores_dos_pasos.jsonl)."
+  },
+  {
+   "palanca": "L4",
+   "decision": "se descarta",
+   "evidencia": "palancas/calif_ronda4/comparacion_vigente_v2_vs_L4.json",
+   "resumen": "Un ejemplo por llamada del dev (D-T1-10, D-T3-09, D-T4-01, excluidos de la comparación). T1, T3 y T4 (n=27): media -0.06 (IC95 -0.35 a 0.21); corrección -0.19. Por tarea: T1 -0.22, T3 +0.26 (IC95 -0.11 a 0.70), T4 -0.22. Validez 100%, consulta p95 7.63 s."
+  },
+  {
+   "palanca": "L2b",
+   "decision": "se descarta",
+   "evidencia": "palancas/calif_ronda4/comparacion_vigente_v2_vs_L2b.json",
+   "resumen": "Contexto de referencia en T3 y T4 con consulta reescrita por el 7B y sin umbral (3 páginas; dev/contextos_ref_L2b.json). Prueba lo que la ronda 1 no probó: allí el umbral dejó sin contexto 9 de 10 T3 y 10 de 10 T4. n=20: media -0.20 (IC95 -0.45 a 0.07); viabilidad -0.25 (baja más de 0.2). T3 -0.37, T4 -0.03. El corpus casi no cubre estos casos (puntaje bge de la mejor página bajo 0.05 en 11 de 20)."
+  },
+  {
+   "palanca": "L8",
+   "decision": "se descarta",
+   "evidencia": "palancas/calif_ronda4/comparacion_vigente_v2_vs_L8.json",
+   "resumen": "Posproceso determinista de rangos en T3 (rank 1 = mayor probabilidad): cambió 3 de 10 salidas. n=10: media -0.03 (IC95 -0.20 a 0.13). El evaluador no premia la coherencia rango y probabilidad lo suficiente para mover la nota."
+  },
+  {
+   "palanca": "L6",
+   "decision": "se descarta",
+   "evidencia": "palancas/calif_ronda5/comparacion_vigente_v2_vs_L6.json",
+   "resumen": "Chain-of-Verification con RAG en T1 y T4 (borrador, hasta 3 preguntas de verificación respondidas con L1 sin ver el borrador, corrección solo donde la evidencia contradiga). n=20: media -0.25 (IC95 -0.43 a -0.07); corrección -0.45 (IC95 -0.75 a -0.15). T1 -0.17, T4 -0.33. Las 40 llamadas tuvieron evidencia y en las 40 el modelo reescribió la respuesta (verificacion_cove.jsonl): el 7B no corrige solo lo contradicho. Consulta p95 23.80 s frente a 6.90 s."
+  },
+  {
+   "palanca": "L7",
+   "decision": "se queda (Best-of-N en T1, T3 y T4)",
+   "evidencia": "palancas/calif_ronda6/comparacion_vigente_v2_vs_L7.json",
+   "resumen": "Candidato voraz + 3 muestras (temperatura 0.7, top_p 0.8; top_k y repeat_penalty no se pueden fijar por /v1), elige Skywork-Reward-V2-Qwen3-1.7B (Apache-2.0). T1, T3 y T4 (n=30): media +0.09 (IC95 -0.06 a 0.26); viabilidad +0.20 (IC95 0.03 a 0.37); corrección 0.00; alineación +0.07. T1 +0.07, T3 -0.03, T4 +0.23. Validez 98.9%, consulta p95 28.94 s frente a 6.90 s (tope 113 s). Cumple la regla 5 (sube la media, ningún eje baja más de 0.2); el IC95 de la media incluye 0. El selector eligió el voraz en 8 de 50 llamadas."
+  },
+  {
+   "palanca": "L7a",
+   "decision": "no se agrega (alternativa a L7, menor)",
+   "evidencia": "palancas/calif_ronda6/comparacion_vigente_v2_vs_L7a.json",
+   "resumen": "Una sola muestra con los parámetros de Qwen (candidato 1 de L7) frente a temperatura 0: media +0.06 (IC95 -0.10 a 0.20), n=30; T4 +0.20. No se suma a L7 porque L7 ya la incluye entre sus candidatos."
+  }
+ ],
+ "configuracion_vigente": "pila_v2.json (L1 + L2 en T1 y T2 + L3 en T4 + L7 en T1, T3 y T4)",
+ "ruido_evaluador": "palancas/ruido_evaluador_dev.json: la misma salida calificada dos veces coincide en 73% a 76% de los ejes; diferencia absoluta media de la nota media 0.23; corrimiento entre rondas +0.03."
+}

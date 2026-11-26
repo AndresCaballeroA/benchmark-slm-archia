@@ -1,0 +1,2 @@
+max_completion_tokens=8 -> completion_tokens 1091 finish stop
+max_tokens=8 -> completion_tokens 8 finish length

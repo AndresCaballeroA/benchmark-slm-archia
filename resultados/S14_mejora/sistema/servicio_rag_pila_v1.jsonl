@@ -1,0 +1,34 @@
+{"t": 1793942522.1727824, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 1.312}
+{"t": 1793942523.4875917, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.147}
+{"t": 1793942536.1017451, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.147}
+{"t": 1793942536.2512157, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.141}
+{"t": 1793942549.8513608, "q": "In what case is the Factory pattern used?", "k": 4, "tau": 0.05, "n": 0, "s": 0.154}
+{"t": 1793942554.4169939, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.151}
+{"t": 1793942554.5699525, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.141}
+{"t": 1793942567.9138691, "q": "utility tree en arquitectura de software, para qué se usa y cómo se vería un ejemplo", "k": 4, "tau": 0.05, "n": 3, "s": 0.152}
+{"t": 1793942596.3083923, "q": "viewtype en la documentación de arquitecturas de software y ejemplos", "k": 4, "tau": 0.05, "n": 4, "s": 0.157}
+{"t": 1793942604.1653109, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.148}
+{"t": 1793942604.3158464, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.141}
+{"t": 1793942617.220203, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.148}
+{"t": 1793942617.3708477, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.141}
+{"t": 1793942632.6484408, "q": "According to Software Architecture in Practice, what are the six parts of a quality attribute scenario, and how does a general scenario differ from a concrete scenario?", "k": 4, "tau": 0.05, "n": 4, "s": 0.145}
+{"t": 1793942636.6803346, "q": "performance quality attribute scenario latency measure stimulus environment artifact response response measure", "k": 4, "tau": 0.05, "n": 4, "s": 0.168}
+{"t": 1793942640.140576, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.155}
+{"t": 1793942640.297803, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.141}
+{"t": 1793942659.6806903, "q": "In Rozanski and Woods' Operational viewpoint, what functional migration approaches are described for replacing an existing system, and what tradeoff drives the choice among them?", "k": 4, "tau": 0.05, "n": 4, "s": 0.154}
+{"t": 1793942667.734331, "q": "latency architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.162}
+{"t": 1793942667.8986113, "q": "latency tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.144}
+{"t": 1793942678.2691274, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.148}
+{"t": 1793942678.4194517, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.139}
+{"t": 1793942692.9552581, "q": "security architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.151}
+{"t": 1793942693.1089675, "q": "security tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.145}
+{"t": 1793942704.5412629, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.148}
+{"t": 1793942704.6922672, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.14}
+{"t": 1793942720.8104382, "q": "We designed a system using the microservices architecture pattern to support around 5,000 concurrent users for a university’s student services portal. Recently, the number of users has doubled, and we are experiencing issues with latency and service coordination. As a solution, we are considering im", "k": 4, "tau": 0.05, "n": 4, "s": 0.175}
+{"t": 1793942727.813419, "q": "scalability quality attribute scenario latency measure stimulus environment artifact response response measure", "k": 4, "tau": 0.05, "n": 4, "s": 0.241}
+{"t": 1793942734.575347, "q": "Is the proposal to migrate from a layered monolithic architecture to a cloud-native architecture using Kubernetes and a hexagonal architecture valid from a theoretical perspective, realistic given potential budget and skill limitations, and aligned with the long-term needs of the institution? The cu", "k": 4, "tau": 0.05, "n": 2, "s": 0.22}
+{"t": 1793942783.1441023, "q": "scalability architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.144}
+{"t": 1793942783.2903497, "q": "scalability tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.144}
+{"t": 1793942797.83906, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.152}
+{"t": 1793942797.9936583, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.144}
+{"t": 1793942813.7247186, "q": "Somos una fintech con cuatro desarrolladores y una billetera digital de unos 20.000 usuarios. Proponemos adoptar CQRS con event sourcing para todo el dominio, incluidos los módulos de perfil de usuario y configuración, y coordinar cada transferencia entre el servicio de cuentas y el servicio de noti", "k": 4, "tau": 0.05, "n": 0, "s": 0.189}

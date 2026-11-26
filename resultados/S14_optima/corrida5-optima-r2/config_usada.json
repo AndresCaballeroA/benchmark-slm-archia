@@ -1,0 +1,17 @@
+{
+  "id_corrida": "corrida5-optima-r2",
+  "modelo": "qwen2.5:7b-instruct-q4_K_M",
+  "modo_formato": "descrito",
+  "retro": true,
+  "casos": "/home/jovyan/paquete_S10/benchmark-slm/conjunto_evaluacion/casos_sin_T5.jsonl",
+  "max_tokens": 2048,
+  "num_ctx": 8192,
+  "temperatura": 0,
+  "semilla": 42,
+  "reintentos": 1,
+  "t2_recuperacion": "indice_corregido_2x2000_fragmentos_guardados_text-embedding-3-small",
+  "t2_indice": "resultados/indice_S10/indice.json",
+  "t2_condicion": "corregido_2x2000",
+  "t2_embeddings": "text-embedding-3-small",
+  "t2_prompt": "experimento_recorte.prompt_t2 (igual que indice_S12)"
+}

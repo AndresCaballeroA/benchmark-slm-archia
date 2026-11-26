@@ -1,0 +1,32 @@
+{
+ "T1-01": {
+  "hyde": "ADD 3.0 refers to the third major version of the Agile Database Development (ADD) methodology, a set of practices and guidelines for building and maintaining relational databases in agile software development environments. It emphasizes iterative development, continuous integration, automated testing, and close collaboration between database developers and application developers. ADD 3.0 updates earlier versions with improved tooling support, clearer workflows for schema changes, better documentation standards, and alignment with modern CI/CD pipelines. The methodology aims to reduce database-related risks, improve delivery speed, and maintain data integrity throughout the development lifecycle. It is used primarily by development teams working on relational database projects within agile teams, though specific implementation details may vary by organization.",
+  "s": 7.374,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "T1-02": {
+  "hyde": "In software architecture, a proxy is a component that acts on behalf of another component or service, intercepting requests and forwarding them while potentially adding behavior such as authentication, logging, rate limiting, caching, or load balancing. The proxy can modify, delay, or filter requests and responses, enabling separation of concerns, improved security, scalability, and control over access to the underlying service. It may be implemented as a network proxy, a remote procedure call (RPC) proxy, or an object proxy within an application. The primary purposes are to hide complexity, manage traffic, enforce policies, and provide a standardized interface, allowing clients to interact with the proxy instead of directly with the target component.\n\n(Word count: 100)",
+  "s": 1.411,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "T1-03": {
+  "hyde": "The Factory pattern is used when the creation of objects should be delegated to specific classes rather than instantiated directly by client code, especially when the concrete type to be created depends on runtime conditions such as input parameters, configuration, or external factors. It centralizes object creation logic, hides implementation details, and allows for easier extension—new object types can be added by implementing the factory interface without modifying existing client code. It is commonly applied in scenarios involving complex object initialization, dependency injection, variant selection, or when the exact class to instantiate cannot be determined at compile time.\n\n(Word count: 100)",
+  "s": 1.186,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "T1-04": {
+  "hyde": "Un escenario de atributo de calidad es una descripción estructurada que muestra cómo un sistema o componente debe comportarse en relación con un atributo específico de calidad (por ejemplo, confiabilidad, seguridad, rendimiento o mantenibilidad), incluyendo las condiciones de entrada, las acciones del sistema y las respuestas esperadas bajo esas condiciones. Suele incluir: (1) contexto o precondición (por ejemplo, estado del sistema, entrada del usuario o entorno), (2) estimulación o evento que provoca la interacción (por ejemplo, solicitud de servicio, carga de trabajo o cambio de configuración), (3) respuesta del sistema (salida, estado o comportamiento observado), y (4) criterio de aceptación o verificación para el atributo de calidad (por ejemplo, “no fallar bajo carga constante durante al menos 8 h” o “mantener cifrado activo sin interrupciones”). Se usa típicamente durante la definición de requisitos de calidad, pruebas",
+  "s": 2.056,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "T1-05": {
+  "hyde": "A utility tree is a software architecture modeling technique used to represent the functional decomposition of a system into reusable, hierarchical components called utilities. Each utility performs a specific task and can be combined to achieve higher-level goals. Utility trees help visualize dependencies, identify reusable elements, and assess trade-offs such as complexity, performance, and maintainability. They are often drawn as trees or graphs where nodes represent utilities and edges indicate required inputs or dependencies. For example, in a simple video game, a utility tree might include utilities like \"LoadLevel\", \"RenderScene\", \"HandleInput\", \"ApplyPhysics\", and \"SaveProgress\"; \"RenderScene\" depends on \"LoadLevel\" and \"ApplyPhysics\", while \"SaveProgress\" depends on the game state produced by other utilities. This structure aids designers and developers in planning, testing, and iterating on functionality while maintaining clarity and modularity.",
+  "s": 1.709,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "T1-06": {
+  "hyde": "Un \"viewtype\" en la documentación de arquitecturas de software es un tipo o categoría de vista (view) utilizada para representar aspectos específicos del sistema desde una perspectiva particular, como funcional, estructural, dinámica o de despliegue. Los viewtypes ayudan a describir la arquitectura desde múltiples ángulos coherentes y complementarios, facilitando la comprensión y la comunicación entre diferentes actores (por ejemplo, desarrolladores, testers, operadores). Ejemplos comunes incluyen: la vista estructural (que muestra componentes, módulos y sus relaciones), la vista funcional (que describe flujos de funcionamiento o casos de uso), la vista dinámica (que muestra interacciones entre componentes en tiempo de ejecución, como secuencias o diagramas de estados), y la vista de despliegue (que indica cómo los componentes se distribuyen en nodos o entornos físicos o lógicos). Est",
+  "s": 2.075,
+  "modelo": "granite4.2:8b-q4_K_M"
+ }
+}

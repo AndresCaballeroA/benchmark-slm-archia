@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Respuesta teóricamente correcta y prudente, con plan de migración por fases viable, pero alinea solo parcialmente los puntos clave al omitir escenarios medibles, diagnóstico explícito del cuello de botella, matices de publish-sub (independencia de consumidores/consumer groups) y pautas concretas de manejo de fallas (idempotencia, DLQ, outbox)."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 0,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Confunde el utility tree con módulos de utilidades, no menciona ATAM ni atributos/escenarios ni priorización, y el ejemplo no corresponde al concepto solicitado."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Teóricamente sólida sobre EDA/Kafka, con recomendaciones accionables y costos/compromisos explícitos, y cubre todos los puntos clave: desacoplo y escalado, límites de la asincronía y complejidad, factibilidad operativa con mitigaciones, escenarios medibles y migración incremental con manejo de fallas y pruebas."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Correcta en lo esencial pero genérica; no aborda la contención reporte–facturación ni el costo/limitaciones del scale‑up, y omite criticar la capa de abstracción y proponer pruebas de desempeño, cubriendo solo parcialmente los puntos clave."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre detección <5 s, failover <30 s y no pérdida con réplica síncrona y trade-offs claros, aunque la mención de “replay de WAL por el servicio” es conceptualmente imprecisa y añade complejidad innecesaria."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Define parcialmente viewtype (elementos y relaciones) pero confunde el marco de Clements con viewpoints/4+1/C4, no nombra ni caracteriza los tres viewtypes ni explica la relación con estilos, por lo que la aplicabilidad es genérica y la alineación cubre solo uno de los puntos clave."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "La respuesta es mayormente correcta y bien matizada sobre EDA/Kafka, aunque es inconsistente respecto al impacto en latencia; ofrece pasos accionables y considera costos/operación, y cubre casi todos los puntos clave (falta explicitar escenarios medibles y manejo de DLQ/outbox)."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "Reconoce bien los beneficios de ES/CQRS y aconseja acotar el alcance con pasos accionables, pero valida indebidamente una saga para notificaciones, omite riesgos de consistencia eventual y no aborda snapshots/idempotencia ni la alternativa outbox o la tensión de borrado, por lo que la alineación a los puntos clave es parcial."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cumple los puntos clave con tres tácticas arquitectónicas y trade-offs, pero sobreafirma (p.ej., mTLS “invalida” tokens y correlación ≠ rastro a prueba de manipulación), aunque sigue siendo aplicable y concreta en líneas generales."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Enumera y describe con precisión big bang, ejecución en paralelo y migración escalonada, y expone el trade‑off riesgo vs costo tal como en el contexto, sin atribuciones erróneas."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "La respuesta es teóricamente sólida y precisa, ofrece pasos accionables con métricas, pilotos, rollback y riesgos claros, y cubre casi todos los puntos clave aunque omite explicitar la independencia editor–suscriptor y detalles como DLQ/outbox o uso de servicio gestionado/Kafka sizing."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Respuesta correcta para proxies de red con ejemplos concretos, pero omite el patrón Proxy y sus usos (remoto/virtual/protección), el vínculo táctico y los trade-offs, cubriendo solo parte de los puntos clave."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Tácticas correctas y aplicables que cubren detección<5s, recuperación<30s y replicación síncrona con trade-offs claros, pero el rank no es coherente con las probabilidades (el 3 tiene la mayor)."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Correcta en lo esencial y enumera bien las seis partes, pero el uso y el ejemplo son genéricos y sin métrica cuantitativa, no distingue escenarios generales vs. concretos ni destaca la verificabilidad explícita."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "La respuesta es fiel a los fragmentos (razones para catalogar, complejidad de patrones y elección por tradeoffs y costo), responde la pregunta, pero no cubre puntos clave sobre estímulo–respuesta y que la táctica no internaliza tradeoffs, y solo alude parcialmente a patrones como paquetes de tácticas."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Identifica bien los riesgos del big bang y propone alternativas y plan de reversa, pero incluye una afirmación errónea sobre desplegar antes de la semana crítica y omite detalles clave (ETL/reconciliación y respaldo/restauración), aunque ofrece un plan aplicable con pasos y mitigaciones concretas."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Propone tres tácticas arquitectónicas correctas y accionables (autenticación con tokens cortos, auditoría inmutable y detección en tiempo real) con riesgos/compromisos, pero omite autorización explícita y confunde levemente la relación de latencia con el SLA de 1 minuto; cumple casi todos los puntos clave salvo que la “rationale” no menciona explícitamente el 100% de rechazo."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Respuesta fiel al contexto y correcta en elementos y uso para rendimiento, pero introduce una relación no canónica (co-ubicación), omite las relaciones dinámicas de despliegue y no distingue los casos de confiabilidad; aun así cita adecuadamente la fuente."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Es correcta y consistente con ATAM y la priorización por importancia/dificultad, pero no explicita la raíz “utilidad” ni los niveles del árbol y el ejemplo no es medible, lo que reduce aplicabilidad y cobertura de los puntos clave."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Propone tres tácticas con campos requeridos y cubre balanceo y réplica de BD, pero confunde “mirroring” sin detallar replicación síncrona y sobrestima logging/replay para no perder confirmaciones; es genérica y no incluye una táctica explícita de detección con umbral de 5 s."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Encapsula reglas y usa interfaz estable con toggles y pruebas con trade-offs claros, pero confunde dominios al mezclar la firma en el motor de reglas y no aísla explícitamente a los proveedores con un adaptador/Strategy, faltando ese punto clave."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y caracterización de los tres viewtypes correctas, pero falta la relación viewtype–estilo–vista y ejemplos/estilos concretos, quedando genérica y con cobertura parcial de los puntos clave."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Definición y usos correctos con ejemplos concretos, pero no distingue Factory Method de Abstract Factory, por lo que falta un punto clave."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición y uso del utility tree correctos y ubicados en ATAM con priorización por importancia y dificultad, pero falta un ejemplo concreto y medible de una rama completa, lo que limita la aplicabilidad y deja un punto clave sin cubrir."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos con ejemplos concretos (lazy, acceso remoto, control), pero no menciona costos/compromisos ni relaciona explícitamente la táctica de intermediario, cubriendo ~4/6 puntos clave."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre prevención, trazabilidad y detección con tácticas arquitectónicas concretas y trade-offs; leve imprecisión al proponer mTLS para todas las llamadas (especialmente móviles) y sobreafirmar rechazo 100% solo con autenticación endurecida."
+ }
+]

@@ -1,0 +1,251 @@
+{
+ "generado_con": "arnes/ejemplos_test_s17.py",
+ "regla_de_eleccion": "Por tarea, el caso cuya nota de Granite recomendada queda más cerca de la media de Granite en esa tarea (empate: id menor). Es una regla fija para ilustrar el caso típico, no el favorable.",
+ "fuente_notas": "resultados/S16_final/test_final/calif (3 evaluadores ciegos; mediana por eje)",
+ "ejemplos": [
+  {
+   "tarea": "T1",
+   "id_caso": "T1-06",
+   "idioma": "es",
+   "cobertura": "indexado",
+   "pregunta": "¿Qué es un viewtype en la documentación de arquitecturas de software y qué ejemplos existen?",
+   "media_granite_en_la_tarea": 3.167,
+   "respuestas": [
+    {
+     "config": "optima_r1",
+     "nombre": "Línea base (S14_optima, r1)",
+     "id_ciego": "X094",
+     "inicio_respuesta": "{\n  \"definition\": \"Un viewtype en la documentación de arquitecturas de software es un tipo de vista que define la apariencia y el comportamiento de una interfaz de usuario en un sistema de software.\",\n  \"useCases\": \"Se utilizan para especificar cómo se renderizará una vista en diferentes contextos o dispositivos, permitiendo una mayor flexibilidad ",
+     "nota_mediana": {
+      "correccion": 0,
+      "viabilidad": 0,
+      "alineacion": 0,
+      "media": 0.0
+     },
+     "justificaciones": {
+      "eA": "Define viewtype como un tipo de vista de interfaz de usuario, totalmente ajeno al concepto de Documenting Software Architectures; no menciona módulos, C&C ni asignación.",
+      "eB": "Fuera de tema: describe un viewtype como plantilla de interfaz de usuario y no los viewtypes de módulos, C&C y asignación.",
+      "eC": "Confunde viewtype con un tipo de vista de interfaz de usuario; no tiene relación con los viewtypes de módulos, componentes y conectores y asignación."
+     }
+    },
+    {
+     "config": "granite_rec",
+     "nombre": "Granite 4.2 8B recomendada (S16)",
+     "id_ciego": "X078",
+     "inicio_respuesta": "{\n  \"definition\": \"Un viewtype es una especificación de los tipos de elementos y tipos de relaciones que se pueden usar para describir la arquitectura de un sistema desde una perspectiva particular. Define los elementos y relaciones permitidos en los views que pertenecen a ese viewtype, restringiendo así el contenido y la forma en que se documenta ",
+     "nota_mediana": {
+      "correccion": 4,
+      "viabilidad": 3,
+      "alineacion": 3,
+      "media": 3.333
+     },
+     "justificaciones": {
+      "eA": "Definicion correcta con la restriccion de vistas y los tres viewtypes bien caracterizados, pero no explica la relacion viewtype, estilo y vista ni da estilos de ejemplo.",
+      "eB": "Definición precisa con restricción de vistas y caracterización de los tres viewtypes, pero no explica la relación con estilos y vistas ni da estilos de ejemplo.",
+      "eC": "Buena definición con restricción y caracterización de los tres viewtypes, pero no relaciona viewtype, estilo y vista ni da estilos de ejemplo; error menor tiempo de realidad."
+     }
+    },
+    {
+     "config": "gpt-5-mini",
+     "nombre": "gpt-5-mini (salidas guardadas del S10)",
+     "id_ciego": "X006",
+     "inicio_respuesta": "{\n  \"definition\": \"Un viewtype (tipo de vista) en la documentación de arquitecturas de software es una categoría o plantilla que define cómo representar y organizar la información arquitectónica para responder a unas preocupaciones y a unos stakeholders concretos. Un viewtype especifica qué elementos y relaciones incluir, qué notación usar y qué pr",
+     "nota_mediana": {
+      "correccion": 2,
+      "viabilidad": 3,
+      "alineacion": 2,
+      "media": 2.333
+     },
+     "justificaciones": {
+      "eA": "Confunde viewtype con viewpoint y lista nueve tipos de vista; no presenta los tres viewtypes de Clements como tales ni la relación con estilos, y no da estilos por viewtype.",
+      "eB": "Confunde viewtype con viewpoints y vistas genéricas, lista nueve tipos y no reconoce los tres viewtypes de Clements ni la relación con estilos; ejemplos abundantes pero mezclados entre marcos.",
+      "eC": "Confunde viewtype con viewpoint y lista nueve tipos de vista; no presenta los tres viewtypes de Clements ni la relación viewtype, estilo y vista."
+     }
+    }
+   ]
+  },
+  {
+   "tarea": "T2",
+   "id_caso": "T2-01",
+   "idioma": "es",
+   "cobertura": "no_indexado",
+   "pregunta": "¿Para que se utiliza la tactica de desempeño Dividir y paralelizar?",
+   "media_granite_en_la_tarea": 3.611,
+   "respuestas": [
+    {
+     "config": "optima_r1",
+     "nombre": "Línea base (S14_optima, r1)",
+     "id_ciego": "X100",
+     "inicio_respuesta": "La táctica de dividir y paralelizar se utiliza principalmente cuando el proceso overall no puede ser dividido fácilmente en subprocesos independientes. Este enfoque es particularmente útil para situaciones donde el cálculo final de los subprocesos no es costoso en comparación con el tiempo de respuesta más largo del proceso original. Además, es nec",
+     "nota_mediana": {
+      "correccion": 2,
+      "viabilidad": 2,
+      "alineacion": 2,
+      "media": 2.0
+     },
+     "justificaciones": {
+      "eA": "Invierte la condición central al decir que se usa cuando el proceso no puede dividirse, no indica que reduce el tiempo de respuesta ni describe el mecanismo; sí menciona consolidación y recursos libres.",
+      "eB": "Invierte el contexto al decir que se usa cuando el proceso no puede dividirse y no explica el propósito de reducir el tiempo de respuesta; sí recoge el costo de consolidación y la necesidad de recursos libres.",
+      "eC": "Invierte el sentido del fragmento al decir que se usa cuando el proceso no puede dividirse, no explica el objetivo de reducir el tiempo de respuesta ni el mecanismo; solo rescata condiciones de consolidación y recursos libres."
+     }
+    },
+    {
+     "config": "granite_rec",
+     "nombre": "Granite 4.2 8B recomendada (S16)",
+     "id_ciego": "X114",
+     "inicio_respuesta": "La táctica de desempeño \"Dividir y paralelizar\" se utiliza para reducir el tiempo de respuesta de procesos largos y extensos al dividirlos en subprocesos más pequeños que pueden ejecutarse de forma independiente en paralelo, y luego consolidar sus resultados en una única salida final.\n\n[SSA ch.25 p.22 | Software Systems Architecture, ch. 25 Perform",
+     "nota_mediana": {
+      "correccion": 5,
+      "viabilidad": 3,
+      "alineacion": 3,
+      "media": 3.667
+     },
+     "justificaciones": {
+      "eA": "Fiel y bien citado sobre objetivo y mecanismo; omite las condiciones de efectividad y el compromiso que el contexto sí traía.",
+      "eB": "Objetivo y mecanismo fieles al fragmento con cita correcta; omite las cuatro condiciones de efectividad y el tradeoff, presentes en el contexto.",
+      "eC": "Fiel y bien citada en objetivo y mecanismo, pero muy breve: omite casi todas las condiciones de efectividad y el tradeoff de eficiencia."
+     }
+    },
+    {
+     "config": "gpt-5-mini",
+     "nombre": "gpt-5-mini (salidas guardadas del S10)",
+     "id_ciego": "X028",
+     "inicio_respuesta": "Se utiliza para reducir el tiempo de respuesta dividiendo un proceso en subprocesos independientes que se ejecutan en paralelo; es útil cuando la tarea puede particionarse y el coste de consolidar los resultados es pequeño, pero requiere más recursos y añade sobrecargas de particionado/consolidación (no es práctico si no hay recursos sobrantes o si",
+     "nota_mediana": {
+      "correccion": 5,
+      "viabilidad": 4,
+      "alineacion": 4,
+      "media": 4.333
+     },
+     "justificaciones": {
+      "eA": "Fiel al contexto: objetivo, condiciones y trade-off de recursos; la consolidación en un único resultado queda implícita y no da ejemplo.",
+      "eB": "Fiel al contexto: reducción del tiempo de respuesta, condiciones y costo en recursos; la consolidación solo aparece como costo y no da ejemplo.",
+      "eC": "Fiel al fragmento: objetivo, mecanismo, condiciones y sobrecosto de recursos; cita solo el contexto recuperado; breve y sin ejemplo."
+     }
+    }
+   ]
+  },
+  {
+   "tarea": "T3",
+   "id_caso": "T3-02",
+   "idioma": "es",
+   "cobertura": "indexado",
+   "pregunta": "Nuestro servicio de autorización de pagos con tarjeta corre hoy en un único nodo de aplicación con una base de datos PostgreSQL primaria. El negocio exige que, si falla un nodo de aplicación o la base de datos primaria durante la operación normal en horario pico, el sistema detecte la falla en menos de 5 segundos, restablezca el servicio en menos de 30 segundos y no pierda ninguna transacción ya confirmada, con una disponibilidad mensual de 99,95 %. Devuelve exactamente tres tácticas arquitectónicas como un arreglo JSON; cada elemento debe incluir name, rationale, categories, success_probability (número entre 0 y 1) y rank (1-3).",
+   "media_granite_en_la_tarea": 4.083,
+   "respuestas": [
+    {
+     "config": "optima_r1",
+     "nombre": "Línea base (S14_optima, r1)",
+     "id_ciego": "X020",
+     "inicio_respuesta": "[\n    {\n        \"name\": \"Database Mirroring\",\n        \"purpose\": \"Ensure high availability and fault tolerance of the primary database\",\n        \"rationale\": \"Database mirroring provides real-time data replication to a mirror database, allowing for automatic failover in case of primary database failure. This meets the requirement of detecting and r",
+     "nota_mediana": {
+      "correccion": 2,
+      "viabilidad": 2,
+      "alineacion": 3,
+      "media": 2.333
+     },
+     "justificaciones": {
+      "eA": "Cubre réplica de base de datos y balanceo de nodos, pero no exige replicación síncrona, usa replay de logs como garantía de no pérdida, no detalla la detección y el rank no es coherente con las probabilidades.",
+      "eB": "Usa terminología ajena a PostgreSQL (mirroring), no explicita detección ni replicación síncrona y asegura que el replay de logs garantiza cero pérdidas; balanceo genérico y ranks incoherentes con las probabilidades.",
+      "eC": "Usa mirroring (término de otro motor) sin replicación síncrona, no incluye táctica de detección y supone que el replay de logs evita perder transacciones confirmadas; el rank no es coherente con las probabilidades."
+     }
+    },
+    {
+     "config": "granite_rec",
+     "nombre": "Granite 4.2 8B recomendada (S16)",
+     "id_ciego": "X005",
+     "inicio_respuesta": "[{\"name\":\"Active Health Checks with Fast Failover\",\"purpose\":\"Detect application node or primary DB failure within <5s and trigger automatic failover\",\"rationale\":\"Deploy lightweight, periodic health probes from multiple locations that validate both application responsiveness and DB connectivity. Use a dedicated failover coordinator that monitors p",
+     "nota_mediana": {
+      "correccion": 4,
+      "viabilidad": 4,
+      "alineacion": 5,
+      "media": 4.333
+     },
+     "justificaciones": {
+      "eA": "Cubre detección en 5 s, failover en 30 s, replicación síncrona de PostgreSQL y su costo en latencia; la tercera táctica (circuit breaker con replay de WAL) es confusa y no trata split-brain.",
+      "eB": "Cubre detección con límite de 5 s, failover en 30 s y replicación síncrona de PostgreSQL con trade-off de latencia; la tercera táctica (circuit breaker con replay de WAL) es confusa y redundante.",
+      "eC": "Buena terna: detección con health checks bajo 5 s, failover a standby bajo 30 s y replicación síncrona con trade-off de latencia; la tercera táctica (circuit breaker con replay de WAL) es confusa."
+     }
+    },
+    {
+     "config": "gpt-5-mini",
+     "nombre": "gpt-5-mini (salidas guardadas del S10)",
+     "id_ciego": "X013",
+     "inicio_respuesta": "[\n  {\n    \"name\": \"Replicación síncrona primaria-respaldo con conmutación por error automática (Patroni/etcd o repmgr+sentinel)\",\n    \"purpose\": \"Eliminar punto único de fallo de la base de datos y permitir detección y conmutación por error en <30s sin perder transacciones confirmadas.\",\n    \"rationale\": \"La configuración de PostgreSQL en modo de r",
+     "nota_mediana": {
+      "correccion": 4,
+      "viabilidad": 5,
+      "alineacion": 4,
+      "media": 4.333
+     },
+     "justificaciones": {
+      "eA": "Tácticas concretas y correctas (Patroni, replicación síncrona, health checks, VIP) con riesgos de latencia y split-brain; la tercera repite la replicación síncrona y el rank 3 tiene la mayor probabilidad.",
+      "eB": "Tácticas muy concretas (Patroni, synchronous_commit, VIP o balanceador con health checks) con split-brain y latencia como trade-offs; el rank 3 tiene la mayor probabilidad, incoherente, y la tercera táctica repite la primera.",
+      "eC": "Terna concreta con replicación síncrona, Patroni, nodos en caliente con health checks y trade-offs como split-brain; la tercera táctica repite la primera y el rank no es coherente con las probabilidades."
+     }
+    }
+   ]
+  },
+  {
+   "tarea": "T4",
+   "id_caso": "T4-02",
+   "idioma": "en",
+   "cobertura": "indexado",
+   "pregunta": "Our platform currently relies on a layered monolithic architecture and is deployed on-premises. Due to organizational changes, we are now required to ensure 24/7 availability and provide services to multiple international branches. We are proposing to migrate to a cloud-native architecture using Kubernetes and adopt a hexagonal architecture to improve adaptability and maintainability. Is this proposal valid from a theoretical perspective, realistic given potential budget and skill limitations, and aligned with the long-term needs of the institution?",
+   "media_granite_en_la_tarea": 4.2,
+   "respuestas": [
+    {
+     "config": "optima_r1",
+     "nombre": "Línea base (S14_optima, r1)",
+     "id_ciego": "X058",
+     "inicio_respuesta": "[THEORY]\n{\n  \"positiveAspects\": \"The proposed architecture addresses the need for high availability and scalability, which are crucial for international operations. Hexagonal architecture enhances the separation of concerns, making the system more adaptable and maintainable. Cloud-native technologies like Kubernetes provide robust tools for managin",
+     "nota_mediana": {
+      "correccion": 3,
+      "viabilidad": 3,
+      "alineacion": 2,
+      "media": 2.667
+     },
+     "justificaciones": {
+      "eA": "Generica: menciona costo, capacitacion, Kubernetes gestionado y migracion por fases, pero no separa que hexagonal no aporta disponibilidad, omite redundancia sin estado y del dato, plan de reversa y escenarios medibles.",
+      "eB": "Genérica: menciona capacitación, Kubernetes gestionado y migración por fases, pero no explica que hexagonal no da disponibilidad, ni redundancia sin estado y de datos, ni escenarios medibles.",
+      "eC": "Genérica: menciona costo, capacitación, Kubernetes gestionado y migración por fases, pero no separa hexagonal de disponibilidad, ni redundancia sin estado, ni plan de reversa, ni escenarios medibles."
+     }
+    },
+    {
+     "config": "granite_rec",
+     "nombre": "Granite 4.2 8B recomendada (S16)",
+     "id_ciego": "X097",
+     "inicio_respuesta": "[THEORY]\n{\n  \"positiveAspects\": \"Adopting hexagonal architecture promotes bounded contexts, clear separation of concerns, and testability, which aligns with maintainability goals. Migrating to Kubernetes in the cloud enables elastic scaling, self‑healing, and geographic distribution, supporting 24/7 availability across multiple international branch",
+     "nota_mediana": {
+      "correccion": 4,
+      "viabilidad": 5,
+      "alineacion": 4,
+      "media": 4.333
+     },
+     "justificaciones": {
+      "eA": "Muy concreta en piloto, capacitación, Kubernetes gestionado, observabilidad y reversa con escenarios medibles, pero liga hexagonal a contextos acotados y no exige servicios sin estado ni base de datos redundante.",
+      "eB": "Muy concreta en piloto, capacitación, costos, Kubernetes gestionado, rollback y escenarios de failover; asocia hexagonal con bounded contexts y microservicios y no trata estado ni base de datos redundante.",
+      "eC": "Plan muy concreto con piloto, Kubernetes administrado, capacitación, costos, escenarios medibles de failover y reversa, pero asocia hexagonal con contextos acotados y microservicios y no advierte que la disponibilidad exige instancias sin estado y datos redundantes."
+     }
+    },
+    {
+     "config": "gpt-5-mini",
+     "nombre": "gpt-5-mini (salidas guardadas del S10)",
+     "id_ciego": "X046",
+     "inicio_respuesta": "[THEORY]\n{\n  \"positiveAspects\": \"The proposal is theoretically sound: Kubernetes + cloud-native patterns provide scalability, resilience, self-healing, and multi-region deployment options needed for 24/7 availability; hexagonal architecture (ports & adapters) improves testability, separation of concerns, and adaptability to changing infrastructure ",
+     "nota_mediana": {
+      "correccion": 4,
+      "viabilidad": 5,
+      "alineacion": 4,
+      "media": 4.333
+     },
+     "justificaciones": {
+      "eA": "Plan por fases muy concreto con costos, habilidades, reversa y escenarios medibles; no aclara que hexagonal no aporta disponibilidad ni la necesidad de instancias sin estado y datos redundantes.",
+      "eB": "Evaluación sólida con pilotos, Kubernetes gestionado, estrategia de datos, SLO trazables y plan de reversa; no aclara que hexagonal no aporta disponibilidad.",
+      "eC": "Muy completo: K8s gestionado, strangler, habilidades, costos, SLO y RTO trazados, reversa y DR; no separa explícitamente que hexagonal aporta modificabilidad y no disponibilidad."
+     }
+    }
+   ]
+  }
+ ]
+}

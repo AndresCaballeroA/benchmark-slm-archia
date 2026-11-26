@@ -1,0 +1,197 @@
+{
+ "evaluador": "gpt-5 (gpt-5-2025-08-07), reasoning_effort low, json_schema estricto, una llamada por ítem",
+ "items": 126,
+ "acuerdo_por_eje": {
+  "correccion": {
+   "kappa_frente_a_mediana_claude": 0.877,
+   "kappa_frente_a_cada_claude": {
+    "A": 0.867,
+    "B": 0.891,
+    "C": 0.869
+   },
+   "acuerdo_exacto": 0.667,
+   "dif_absoluta_media": 0.373,
+   "sesgo_gpt_menos_claude": 0.23
+  },
+  "viabilidad": {
+   "kappa_frente_a_mediana_claude": 0.867,
+   "kappa_frente_a_cada_claude": {
+    "A": 0.852,
+    "B": 0.852,
+    "C": 0.862
+   },
+   "acuerdo_exacto": 0.667,
+   "dif_absoluta_media": 0.365,
+   "sesgo_gpt_menos_claude": 0.159
+  },
+  "alineacion": {
+   "kappa_frente_a_mediana_claude": 0.91,
+   "kappa_frente_a_cada_claude": {
+    "A": 0.909,
+    "B": 0.911,
+    "C": 0.902
+   },
+   "acuerdo_exacto": 0.698,
+   "dif_absoluta_media": 0.325,
+   "sesgo_gpt_menos_claude": -0.151
+  }
+ },
+ "calidad_por_config": {
+  "final_s14": {
+   "gpt5": {
+    "correccion": 3.714,
+    "viabilidad": 3.048,
+    "alineacion": 2.619,
+    "media": 3.127,
+    "cumple_calidad_S6": false
+   },
+   "claude_mediana": {
+    "media": 3.175
+   },
+   "sesgo_gpt_menos_claude": -0.048,
+   "n": 21
+  },
+  "gpt-5-mini": {
+   "gpt5": {
+    "correccion": 4.381,
+    "viabilidad": 4.333,
+    "alineacion": 3.667,
+    "media": 4.127,
+    "cumple_calidad_S6": true
+   },
+   "claude_mediana": {
+    "media": 4.048
+   },
+   "sesgo_gpt_menos_claude": 0.079,
+   "n": 21
+  },
+  "granite_rec": {
+   "gpt5": {
+    "correccion": 4.048,
+    "viabilidad": 4,
+    "alineacion": 3.429,
+    "media": 3.825,
+    "cumple_calidad_S6": true
+   },
+   "claude_mediana": {
+    "media": 3.714
+   },
+   "sesgo_gpt_menos_claude": 0.111,
+   "n": 21
+  },
+  "optima_r1": {
+   "gpt5": {
+    "correccion": 2.952,
+    "viabilidad": 2.571,
+    "alineacion": 1.714,
+    "media": 2.413,
+    "cumple_calidad_S6": false
+   },
+   "claude_mediana": {
+    "media": 2.143
+   },
+   "sesgo_gpt_menos_claude": 0.27,
+   "n": 21
+  },
+  "q35_4b_alt": {
+   "gpt5": {
+    "correccion": 3.81,
+    "viabilidad": 3.429,
+    "alineacion": 3.19,
+    "media": 3.476,
+    "cumple_calidad_S6": false
+   },
+   "claude_mediana": {
+    "media": 3.444
+   },
+   "sesgo_gpt_menos_claude": 0.032,
+   "n": 21
+  },
+  "q38_27b_techo": {
+   "gpt5": {
+    "correccion": 4.238,
+    "viabilidad": 4.095,
+    "alineacion": 3.81,
+    "media": 4.048,
+    "cumple_calidad_S6": true
+   },
+   "claude_mediana": {
+    "media": 4.016
+   },
+   "sesgo_gpt_menos_claude": 0.032,
+   "n": 21
+  }
+ },
+ "orden": {
+  "spearman_medias_por_config": 1.0,
+  "orden_gpt5": [
+   "gpt-5-mini",
+   "q38_27b_techo",
+   "granite_rec",
+   "q35_4b_alt",
+   "final_s14",
+   "optima_r1"
+  ],
+  "orden_claude": [
+   "gpt-5-mini",
+   "q38_27b_techo",
+   "granite_rec",
+   "q35_4b_alt",
+   "final_s14",
+   "optima_r1"
+  ]
+ },
+ "pareadas_gpt5": {
+  "granite_rec_menos_optima_r1": {
+   "diferencia": 1.413,
+   "ic95": [
+    1.0,
+    1.825
+   ],
+   "n": 21
+  },
+  "granite_rec_menos_final_s14": {
+   "diferencia": 0.698,
+   "ic95": [
+    0.397,
+    1.016
+   ],
+   "n": 21
+  },
+  "granite_rec_menos_gpt-5-mini": {
+   "diferencia": -0.302,
+   "ic95": [
+    -0.635,
+    0.048
+   ],
+   "n": 21
+  },
+  "granite_rec_menos_q35_4b_alt": {
+   "diferencia": 0.349,
+   "ic95": [
+    0.032,
+    0.698
+   ],
+   "n": 21
+  },
+  "granite_rec_menos_q38_27b_techo": {
+   "diferencia": -0.222,
+   "ic95": [
+    -0.476,
+    0.016
+   ],
+   "n": 21
+  },
+  "gpt-5-mini_menos_optima_r1": {
+   "diferencia": 1.714,
+   "ic95": [
+    1.286,
+    2.143
+   ],
+   "n": 21
+  }
+ },
+ "llamadas": 126,
+ "usd": 1.1919,
+ "nota": "Mediana Claude = mediana entera de los 3 evaluadores Claude por eje. Kappa ponderada cuadrática (0 a 5). IC95 bootstrap percentil, 10000 remuestreos por caso. gpt-5 es de la misma familia que gpt-5-mini."
+}

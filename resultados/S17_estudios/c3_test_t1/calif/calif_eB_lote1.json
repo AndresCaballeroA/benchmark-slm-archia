@@ -1,0 +1,149 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde ADD 3.0 con una red neuronal de visión por computador; respuesta fuera de tema sin ningún punto clave."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Definición, seis partes, general frente a concreto, usos y ejemplo cuantitativo correctos; leve mezcla entre fuente y estímulo en el ejemplo."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición y seis partes precisas con citas y usos correctos, pero el ejemplo es un escenario general sin medida cuantitativa concreta."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Ubica bien el árbol en el paso 5 de ATAM y la priorización, pero el ejemplo final confunde con estructuras de árbol y no tiene escenario medible."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Niega que ADD 3.0 sea un término reconocido y lo inventa como registro de decisiones; no cubre ningún punto clave de Attribute-Driven Design."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Describe solo el proxy de red de consumo (ocultar IP, censura); omite el patrón, el tipo de proxy remoto o de protección, la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "No reconoce ADD 3.0 como método de arquitectura y propone D&D o trastorno de atención; fuera de tema y sin contenido aplicable."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Buena definición, usos remoto, protección y diferido, costos y ejemplo concreto; no liga el proxy a la táctica de intermediario ni a proxies inversos o gateways."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, caso de uso en tiempo de ejecución y ejemplos correctos; no distingue Factory Method de Abstract Factory y no desarrolla compromisos."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 5,
+  "justificacion": "Cubre creación desacoplada, familias de productos y subclases, y ejemplos concretos; mezcla Factory Method y Abstract Factory en una sola definición y no trata costos."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Interpreta viewtype como tipo de vista de interfaz de usuario; no tiene relación con los viewtypes de módulos, C&C y asignación."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Define bien los tres viewtypes con ejemplo de sistema y estilos por viewtype; la relación entre viewtype, estilo y vista queda apenas enunciada."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Inventa que ADD 3.0 es un marco de documentación de decisiones; no lo identifica como Attribute-Driven Design ni cubre drivers, iteración o conceptos de diseño."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Definición creacional correcta, desacoplamiento, decisión en subclases o configuración, ejemplo de pagos detallado y compromisos explícitos de indirección y sobreuso."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Buena definición, usos remoto, protección y diferido, costos y ejemplo concreto; no liga el proxy a la táctica de intermediario ni a proxies inversos o gateways."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre elección en tiempo de ejecución, desacoplamiento, Abstract Factory, testabilidad y varios ejemplos concretos; no menciona costos de la indirección."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Definición, seis partes, general frente a concreto y usos correctos con ejemplo cuantitativo; rotula como general un escenario que en realidad es concreto."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Niega que ADD 3.0 sea un término reconocido y lo inventa como registro de decisiones; no cubre ningún punto clave de Attribute-Driven Design."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Ubica bien el árbol en ATAM y su propósito con ejemplo y compromisos; omite la raíz de utilidad y la priorización por importancia y dificultad, y la rama del ejemplo queda difusa."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Afirma bien el caso de clase elegida en tiempo de ejecución con un ejemplo de conexiones; no lo define como creacional ni distingue variantes ni menciona beneficios o costos."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 4,
+  "justificacion": "Definición, ATAM, priorización por importancia y dificultad y propósito correctos; el ejemplo se queda en el refinamiento de seguridad sin escenario medible y responde en inglés."
+ }
+]

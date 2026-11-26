@@ -1,0 +1,149 @@
+[
+  {
+    "id_ciego": "X001",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Confunde ADD 3.0 con una red neuronal de visión; fuera de tema, no cubre ningún punto clave."
+  },
+  {
+    "id_ciego": "X002",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Define bien el escenario, sus seis partes, general frente a concreto, usos y ejemplo cuantitativo; en el ejemplo la fuente y el estímulo se mezclan un poco."
+  },
+  {
+    "id_ciego": "X003",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición, seis partes, general y concreto y usos correctos con citas; el ejemplo es un escenario general sin medida cuantitativa concreta."
+  },
+  {
+    "id_ciego": "X004",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Ubica el árbol en el paso 5 de ATAM y la priorización por importancia y dificultad, pero omite la raíz y los escenarios de ejemplo no son medibles y confunden con un módulo Tree."
+  },
+  {
+    "id_ciego": "X005",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 0,
+    "justificacion": "No reconoce Attribute-Driven Design e inventa un marco de registro de decisiones; ningún punto clave cubierto."
+  },
+  {
+    "id_ciego": "X006",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Reduce el proxy a un servidor de red para ocultar IP o evadir censura; omite el patrón, la táctica de intermediario y los costos."
+  },
+  {
+    "id_ciego": "X007",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Trata ADD 3.0 como término ambiguo (D&D, trastorno de atención) y no da contenido de arquitectura."
+  },
+  {
+    "id_ciego": "X008",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Define el proxy como intermediario con usos remoto, protección, perezoso y caché, costos y ejemplo concreto; no nombra proxy inverso ni la táctica de intermediario de forma explícita."
+  },
+  {
+    "id_ciego": "X009",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Correcta y con casos de uso en tiempo de ejecución y ejemplos; no distingue Factory Method de Abstract Factory y no desarrolla compromisos."
+  },
+  {
+    "id_ciego": "X010",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Cubre creación desacoplada, subclases y familias de productos con buenos ejemplos; mezcla Factory Method y Abstract Factory sin distinguirlos y sin compromisos."
+  },
+  {
+    "id_ciego": "X011",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Confunde viewtype con un tipo de vista de interfaz de usuario; fuera de tema."
+  },
+  {
+    "id_ciego": "X012",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Define viewtype y caracteriza módulos, C&C y asignación con estilos y un sistema de ejemplo; la relación con la vista queda implícita y el uso de un viewtype se plantea de forma algo confusa."
+  },
+  {
+    "id_ciego": "X013",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 0,
+    "justificacion": "Presenta ADD 3.0 como documentación de decisiones arquitectónicas; idea central incorrecta y ningún punto clave."
+  },
+  {
+    "id_ciego": "X014",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre creacional, decisión en tiempo de ejecución, desacople, subclases, ejemplo de pagos y compromisos; meter validación de negocio en la fábrica es discutible."
+  },
+  {
+    "id_ciego": "X015",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Define el proxy como intermediario con usos remoto, protección, perezoso y caché, costos y ejemplo concreto; no nombra proxy inverso ni la táctica de intermediario de forma explícita."
+  },
+  {
+    "id_ciego": "X016",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Correcta, cubre tipo en tiempo de ejecución, desacople, Abstract Factory, testabilidad y varios ejemplos concretos; no menciona costos del patrón."
+  },
+  {
+    "id_ciego": "X017",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define el escenario con sus seis partes y usos, ejemplo con medidas cuantitativas, pero llama general a un escenario concreto y confunde fuente con estímulo."
+  },
+  {
+    "id_ciego": "X018",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 0,
+    "justificacion": "No reconoce Attribute-Driven Design e inventa un marco de registro de decisiones; ningún punto clave cubierto."
+  },
+  {
+    "id_ciego": "X019",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Define el árbol y su uso en ATAM con ejemplo y compromisos, pero omite la raíz y los criterios de importancia y dificultad, confunde la numeración de pasos y el ejemplo mezcla niveles."
+  },
+  {
+    "id_ciego": "X020",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Indica el uso en tiempo de ejecución con un ejemplo de conexiones, pero no lo nombra creacional ni distingue variantes, desacople o compromisos."
+  },
+  {
+    "id_ciego": "X021",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 4,
+    "justificacion": "Fiel al texto: jerarquía de factores, refinamientos y escenarios, uso en ATAM y priorización por importancia y dificultad; el ejemplo no llega a un escenario medible y responde en inglés."
+  }
+]

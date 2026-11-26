@@ -1,0 +1,687 @@
+{
+ "generado_con": "arnes/c1_diagnostico_s17.py",
+ "reglas_causas": {
+  "rechazo_o_sin_contenido": "no lo cubre|se niega|niega a responder|no est[aá] en el (material|contexto)|sin contenido evaluable|no aporta (ningún )?contenido|no responde",
+  "error_conceptual_o_fuera_de_tema": "fuera de tema|confunde|incorrect|equivocad|error conceptual|niega que|impreciso|imprecisi[oó]n",
+  "sin_compromisos_ni_costos": "compromis|costo|trade-?off|desventaja|beneficios? o costos|cu[aá]ndo no|caso donde .* no convenga|no explicita beneficios",
+  "ejemplo_no_concreto_o_ausente": "sin (un )?ejemplo|sin un caso concreto|ejemplo (es |son )?(gen[eé]ric|vago|confus|d[eé]bil|superficial|poco)|ejemplos? (gen[eé]ricos|superficiales|confusos)|ejemplo [^;,.]*(sin|no tiene|carece)[^;,.]*(medi|cuantitativ|escenario)|no da [^;,.]*ejemplo|ni da [^;,.]*ejemplo|ejemplo solo repite",
+  "definicion_incompleta_o_superficial": "escuet|superficial|vag[ao]|incomplet|d[eé]bil|gen[eé]ric[ao]s? pero|apenas|queda (solo )?(insinuad|impl[ií]cit)",
+  "respuesta_corta": "breve|escuet|corta\\b",
+  "omite_punto_clave_especifico": "no relaciona|no explica|omite|no menciona|falta|no distingue|no ubica|no contrasta|no identifica|no enumera|no presenta"
+ },
+ "n_items": 290,
+ "causas": {
+  "test_S16": {
+   "n": 36,
+   "n_bajo_4": 25,
+   "frecuencia_en_bajos": {
+    "rechazo_o_sin_contenido": [
+     2,
+     0.08
+    ],
+    "error_conceptual_o_fuera_de_tema": [
+     11,
+     0.44
+    ],
+    "sin_compromisos_ni_costos": [
+     6,
+     0.24
+    ],
+    "ejemplo_no_concreto_o_ausente": [
+     10,
+     0.4
+    ],
+    "definicion_incompleta_o_superficial": [
+     5,
+     0.2
+    ],
+    "respuesta_corta": [
+     2,
+     0.08
+    ],
+    "omite_punto_clave_especifico": [
+     19,
+     0.76
+    ]
+   },
+   "media_ejes": {
+    "correccion": 3.25,
+    "viabilidad": 2.611,
+    "alineacion": 2.528
+   }
+  },
+  "test_S14": {
+   "n": 24,
+   "n_bajo_4": 20,
+   "frecuencia_en_bajos": {
+    "rechazo_o_sin_contenido": [
+     2,
+     0.1
+    ],
+    "error_conceptual_o_fuera_de_tema": [
+     6,
+     0.3
+    ],
+    "sin_compromisos_ni_costos": [
+     6,
+     0.3
+    ],
+    "ejemplo_no_concreto_o_ausente": [
+     5,
+     0.25
+    ],
+    "definicion_incompleta_o_superficial": [
+     2,
+     0.1
+    ],
+    "respuesta_corta": [
+     1,
+     0.05
+    ],
+    "omite_punto_clave_especifico": [
+     10,
+     0.5
+    ]
+   },
+   "media_ejes": {
+    "correccion": 2.917,
+    "viabilidad": 2.375,
+    "alineacion": 2.208
+   }
+  },
+  "dev": {
+   "n": 230,
+   "n_bajo_4": 162,
+   "frecuencia_en_bajos": {
+    "rechazo_o_sin_contenido": [
+     10,
+     0.062
+    ],
+    "error_conceptual_o_fuera_de_tema": [
+     2,
+     0.012
+    ],
+    "sin_compromisos_ni_costos": [
+     42,
+     0.259
+    ],
+    "ejemplo_no_concreto_o_ausente": [
+     52,
+     0.321
+    ],
+    "definicion_incompleta_o_superficial": [
+     30,
+     0.185
+    ],
+    "respuesta_corta": [
+     5,
+     0.031
+    ],
+    "omite_punto_clave_especifico": [
+     101,
+     0.623
+    ]
+   },
+   "media_ejes": {
+    "correccion": 4.217,
+    "viabilidad": 2.835,
+    "alineacion": 3.026
+   }
+  },
+  "todos": {
+   "n": 290,
+   "n_bajo_4": 207,
+   "frecuencia_en_bajos": {
+    "rechazo_o_sin_contenido": [
+     14,
+     0.068
+    ],
+    "error_conceptual_o_fuera_de_tema": [
+     19,
+     0.092
+    ],
+    "sin_compromisos_ni_costos": [
+     54,
+     0.261
+    ],
+    "ejemplo_no_concreto_o_ausente": [
+     67,
+     0.324
+    ],
+    "definicion_incompleta_o_superficial": [
+     37,
+     0.179
+    ],
+    "respuesta_corta": [
+     8,
+     0.039
+    ],
+    "omite_punto_clave_especifico": [
+     130,
+     0.628
+    ]
+   },
+   "media_ejes": {
+    "correccion": 3.99,
+    "viabilidad": 2.769,
+    "alineacion": 2.897
+   }
+  },
+  "test_S16_por_config": {
+   "optima_r1": {
+    "media": 1.278,
+    "correccion": 1.667,
+    "viabilidad": 1.333,
+    "alineacion": 0.833,
+    "media_sin_T1_01": 1.533,
+    "causas": {
+     "error_conceptual_o_fuera_de_tema": 4,
+     "omite_punto_clave_especifico": 4,
+     "sin_compromisos_ni_costos": 2,
+     "definicion_incompleta_o_superficial": 2,
+     "respuesta_corta": 1
+    }
+   },
+   "gpt-5-mini": {
+    "media": 3.278,
+    "correccion": 3.333,
+    "viabilidad": 3.5,
+    "alineacion": 3.0,
+    "media_sin_T1_01": 3.933,
+    "causas": {
+     "error_conceptual_o_fuera_de_tema": 3,
+     "omite_punto_clave_especifico": 5,
+     "sin_compromisos_ni_costos": 2
+    }
+   },
+   "final_s14": {
+    "media": 2.889,
+    "correccion": 3.5,
+    "viabilidad": 2.667,
+    "alineacion": 2.5,
+    "media_sin_T1_01": 3.467,
+    "causas": {
+     "ejemplo_no_concreto_o_ausente": 4,
+     "definicion_incompleta_o_superficial": 3,
+     "omite_punto_clave_especifico": 5,
+     "rechazo_o_sin_contenido": 1,
+     "sin_compromisos_ni_costos": 2,
+     "respuesta_corta": 1
+    }
+   },
+   "q35_4b_alt": {
+    "media": 2.889,
+    "correccion": 3.333,
+    "viabilidad": 2.5,
+    "alineacion": 2.833,
+    "media_sin_T1_01": 3.467,
+    "causas": {
+     "ejemplo_no_concreto_o_ausente": 3,
+     "error_conceptual_o_fuera_de_tema": 3,
+     "sin_compromisos_ni_costos": 2,
+     "omite_punto_clave_especifico": 4,
+     "definicion_incompleta_o_superficial": 1
+    }
+   },
+   "q38_27b_techo": {
+    "media": 3.278,
+    "correccion": 4.0,
+    "viabilidad": 2.833,
+    "alineacion": 3.0,
+    "media_sin_T1_01": 3.933,
+    "causas": {
+     "ejemplo_no_concreto_o_ausente": 3,
+     "omite_punto_clave_especifico": 2,
+     "sin_compromisos_ni_costos": 2,
+     "error_conceptual_o_fuera_de_tema": 1
+    }
+   },
+   "granite_rec": {
+    "media": 3.167,
+    "correccion": 3.667,
+    "viabilidad": 2.833,
+    "alineacion": 3.0,
+    "media_sin_T1_01": 3.8,
+    "causas": {
+     "sin_compromisos_ni_costos": 2,
+     "omite_punto_clave_especifico": 5,
+     "error_conceptual_o_fuera_de_tema": 1,
+     "ejemplo_no_concreto_o_ausente": 2,
+     "rechazo_o_sin_contenido": 1
+    }
+   }
+  }
+ },
+ "longitud": {
+  "test_S16": {
+   "n": 36,
+   "palabras_mediana": 149.0,
+   "todos": {
+    "correccion": 0.293,
+    "viabilidad": 0.343,
+    "alineacion": 0.467,
+    "media": 0.456
+   },
+   "sin_rechazos": {
+    "n": 34,
+    "correccion": 0.119,
+    "viabilidad": 0.185,
+    "alineacion": 0.421,
+    "media": 0.389
+   }
+  },
+  "test_S14": {
+   "n": 24,
+   "palabras_mediana": 145.5,
+   "todos": {
+    "correccion": 0.147,
+    "viabilidad": 0.45,
+    "alineacion": 0.442,
+    "media": 0.384
+   },
+   "sin_rechazos": {
+    "n": 22,
+    "correccion": -0.056,
+    "viabilidad": 0.373,
+    "alineacion": 0.278,
+    "media": 0.273
+   }
+  },
+  "dev_finalistas_S16": {
+   "n": 40,
+   "palabras_mediana": 224.0,
+   "todos": {
+    "correccion": 0.171,
+    "viabilidad": 0.534,
+    "alineacion": 0.604,
+    "media": 0.605
+   },
+   "sin_rechazos": {
+    "n": 40,
+    "correccion": 0.171,
+    "viabilidad": 0.534,
+    "alineacion": 0.604,
+    "media": 0.605
+   }
+  },
+  "dev_barrido1_S16": {
+   "n": 50,
+   "palabras_mediana": 169.0,
+   "todos": {
+    "correccion": 0.228,
+    "viabilidad": 0.496,
+    "alineacion": 0.53,
+    "media": 0.538
+   },
+   "sin_rechazos": {
+    "n": 46,
+    "correccion": 0.133,
+    "viabilidad": 0.386,
+    "alineacion": 0.416,
+    "media": 0.512
+   }
+  },
+  "dev_barrido2_S16": {
+   "n": 50,
+   "palabras_mediana": 224.0,
+   "todos": {
+    "correccion": 0.152,
+    "viabilidad": 0.546,
+    "alineacion": 0.563,
+    "media": 0.515
+   },
+   "sin_rechazos": {
+    "n": 44,
+    "correccion": -0.034,
+    "viabilidad": 0.309,
+    "alineacion": 0.415,
+    "media": 0.327
+   }
+  },
+  "dev_ronda1_S14": {
+   "n": 20,
+   "palabras_mediana": 143.0,
+   "todos": {
+    "correccion": 0.337,
+    "viabilidad": 0.468,
+    "alineacion": 0.49,
+    "media": 0.555
+   },
+   "sin_rechazos": {
+    "n": 20,
+    "correccion": 0.337,
+    "viabilidad": 0.468,
+    "alineacion": 0.49,
+    "media": 0.555
+   }
+  },
+  "dev_ronda4_S14": {
+   "n": 20,
+   "palabras_mediana": 215.5,
+   "todos": {
+    "correccion": 0.156,
+    "viabilidad": 0.284,
+    "alineacion": 0.152,
+    "media": 0.238
+   },
+   "sin_rechazos": {
+    "n": 20,
+    "correccion": 0.156,
+    "viabilidad": 0.284,
+    "alineacion": 0.152,
+    "media": 0.238
+   }
+  },
+  "dev_ronda5_S14": {
+   "n": 20,
+   "palabras_mediana": 180.0,
+   "todos": {
+    "correccion": 0.054,
+    "viabilidad": 0.526,
+    "alineacion": 0.152,
+    "media": 0.394
+   },
+   "sin_rechazos": {
+    "n": 19,
+    "correccion": 0.033,
+    "viabilidad": 0.537,
+    "alineacion": 0.209,
+    "media": 0.419
+   }
+  },
+  "dev_ronda6_S14": {
+   "n": 30,
+   "palabras_mediana": 172.0,
+   "todos": {
+    "correccion": 0.305,
+    "viabilidad": 0.48,
+    "alineacion": 0.367,
+    "media": 0.56
+   },
+   "sin_rechazos": {
+    "n": 30,
+    "correccion": 0.305,
+    "viabilidad": 0.48,
+    "alineacion": 0.367,
+    "media": 0.56
+   }
+  },
+  "agregado_sin_rechazos": {
+   "n": 275,
+   "correccion": {
+    "rho": 0.208,
+    "ic95": [
+     0.108,
+     0.336
+    ]
+   },
+   "viabilidad": {
+    "rho": 0.471,
+    "ic95": [
+     0.347,
+     0.541
+    ]
+   },
+   "alineacion": {
+    "rho": 0.476,
+    "ic95": [
+     0.371,
+     0.567
+    ]
+   },
+   "media": {
+    "rho": 0.509,
+    "ic95": [
+     0.401,
+     0.592
+    ]
+   }
+  },
+  "tramos_sin_rechazos": {
+   "cortes_palabras": [
+    155.0,
+    225.0
+   ],
+   "corta": {
+    "n": 94,
+    "correccion": 3.681,
+    "viabilidad": 2.287,
+    "alineacion": 2.298,
+    "media": 2.755
+   },
+   "media": {
+    "n": 90,
+    "correccion": 4.411,
+    "viabilidad": 3.089,
+    "alineacion": 3.289,
+    "media": 3.596
+   },
+   "larga": {
+    "n": 91,
+    "correccion": 4.341,
+    "viabilidad": 3.275,
+    "alineacion": 3.484,
+    "media": 3.7
+   }
+  },
+  "por_campo_sin_rechazos": {
+   "definition": {
+    "correccion": 0.27,
+    "viabilidad": 0.376,
+    "alineacion": 0.437
+   },
+   "useCases": {
+    "correccion": 0.272,
+    "viabilidad": 0.45,
+    "alineacion": 0.493
+   },
+   "examples": {
+    "correccion": 0.024,
+    "viabilidad": 0.393,
+    "alineacion": 0.309
+   }
+  },
+  "granite": {
+   "test_S16": {
+    "n": 6,
+    "palabras": [
+     98,
+     284,
+     251,
+     27,
+     229,
+     101
+    ],
+    "palabras_mediana": 165.0,
+    "campos_mediana": {
+     "definition": 43.5,
+     "useCases": 53.0,
+     "examples": 61.0
+    }
+   },
+   "dev_finalistas_S16": {
+    "n": 20,
+    "palabras": [
+     223,
+     225,
+     427,
+     218,
+     199,
+     176,
+     303,
+     171,
+     500,
+     261,
+     187,
+     274,
+     347,
+     190,
+     222,
+     284,
+     261,
+     310,
+     378,
+     210
+    ],
+    "palabras_mediana": 243.0,
+    "campos_mediana": {
+     "definition": 93.5,
+     "useCases": 63.0,
+     "examples": 81.0
+    }
+   }
+  },
+  "gpt5mini_test_palabras_mediana": 254.0,
+  "q38_test_palabras_mediana": 188.0
+ },
+ "recuperacion_T1": {
+  "test": {
+   "casos": [
+    {
+     "id": "T1-01",
+     "cobertura": "fuera_de_corpus",
+     "n_paginas_recuperadas": 0,
+     "paginas_oro": 0,
+     "aciertos": 0,
+     "alguna_pagina_oro": null
+    },
+    {
+     "id": "T1-02",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 0,
+     "paginas_oro": 1,
+     "aciertos": 0,
+     "alguna_pagina_oro": false
+    },
+    {
+     "id": "T1-03",
+     "cobertura": "fuera_de_corpus",
+     "n_paginas_recuperadas": 0,
+     "paginas_oro": 0,
+     "aciertos": 0,
+     "alguna_pagina_oro": null
+    },
+    {
+     "id": "T1-04",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 5,
+     "aciertos": 4,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "T1-05",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 2,
+     "paginas_oro": 2,
+     "aciertos": 1,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "T1-06",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 4,
+     "aciertos": 2,
+     "alguna_pagina_oro": true
+    }
+   ],
+   "n": 6,
+   "fuera_de_corpus": 2,
+   "dentro_con_alguna_pagina_oro": 3,
+   "dentro": 4,
+   "dentro_sin_contexto": 1,
+   "fuera_con_contexto": 0
+  },
+  "dev": {
+   "casos": [
+    {
+     "id": "D-T1-01",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 1,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-02",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 2,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-03",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 1,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-04",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 2,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-05",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 2,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-06",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 2,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-07",
+     "cobertura": "fuera_de_corpus",
+     "n_paginas_recuperadas": 0,
+     "paginas_oro": 0,
+     "aciertos": 0,
+     "alguna_pagina_oro": null
+    },
+    {
+     "id": "D-T1-08",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 2,
+     "aciertos": 1,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-09",
+     "cobertura": "indexado",
+     "n_paginas_recuperadas": 4,
+     "paginas_oro": 1,
+     "aciertos": 1,
+     "alguna_pagina_oro": true
+    },
+    {
+     "id": "D-T1-10",
+     "cobertura": "fuera_de_corpus",
+     "n_paginas_recuperadas": 0,
+     "paginas_oro": 0,
+     "aciertos": 0,
+     "alguna_pagina_oro": null
+    }
+   ],
+   "n": 10,
+   "fuera_de_corpus": 2,
+   "dentro_con_alguna_pagina_oro": 8,
+   "dentro": 8,
+   "dentro_sin_contexto": 0,
+   "fuera_con_contexto": 0
+  }
+ }
+}

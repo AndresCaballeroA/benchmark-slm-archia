@@ -1,0 +1,156 @@
+[
+ {
+  "id_ciego": "X105",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Definición correcta, seis partes, usos y dos ejemplos cuantificados; no distingue escenarios generales de concretos."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Pooling con PgBouncer acertado y riesgos explícitos; el escritor único y el esquema mínimo son tácticas débiles y algunas razones no citan los 10.000 usuarios."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Balanceo, optimización de base de datos y caché genéricos; no ataca la contención de escritura en PostgreSQL ni liga las razones a los 200 ms."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Malinterpreta el contexto al presentar como diferencia que las tácticas no se inventan, ignora que los patrones agrupan decisiones y cita un fragmento [3] inexistente."
+ },
+ {
+  "id_ciego": "X109",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto y cita bien; lista solo tres partes reconociendo que el fragmento no trae las demás y explica bien general frente a concreto."
+ },
+ {
+  "id_ciego": "X110",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Definición vaga sin las seis partes, sin escenarios generales y concretos; el ejemplo usa criterios de aceptación en lugar de la estructura del escenario."
+ },
+ {
+  "id_ciego": "X111",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Correcto como patrón creacional con ejemplos de bases de datos y GUI y beneficio de extensión; no separa explícitamente Factory Method de Abstract Factory ni da compromisos."
+ },
+ {
+  "id_ciego": "X112",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Elementos y relaciones fieles y citados; el uso para desempeño y confiabilidad queda en lo genérico porque el contexto no lo detalla, sin inventar."
+ },
+ {
+  "id_ciego": "X113",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que no hay contexto recuperado y no inventa citas, pero no aporta nada sobre la táctica."
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Fiel y bien citado sobre objetivo y mecanismo; omite las condiciones de efectividad y el compromiso que el contexto sí traía."
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Árbol jerárquico con priorización por importancia y dificultad y ejemplo rico; omite el nivel de refinamientos y menciona un AAD impreciso."
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto: objetivo, mecanismo, los cuatro factores y el compromiso de eficiencia frente a recursos, con cita correcta."
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres enfoques y el compromiso riesgo costo fieles al contexto; extrapola levemente el compromiso de la migración por etapas."
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Seis partes y general frente a concreto fieles y citados; la medida de respuesta no trae ejemplo como latencia o tiempo de reparación."
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Acota event sourcing a cuentas, propone outbox, piloto y log append-only; no pide cuantificar requisitos ni propone lecturas fuertes para saldos y sobrevalora la saga en lo positivo."
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Definición y usos correctos pero escuetos; no relaciona con la táctica de intermediario, no da costos y los ejemplos son genéricos."
+ },
+ {
+  "id_ciego": "X121",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Valida la propuesta como correcta sin señalar sobreingeniería en perfil y configuración ni cuestionar la saga; sugerencias genéricas de capacitación."
+ },
+ {
+  "id_ciego": "X122",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Niega que ADD 3.0 exista y lo confunde con un documento o con ADR; incorrecto y sin contenido útil."
+ },
+ {
+  "id_ciego": "X123",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "Señala sobreingeniería y la complejidad para cuatro desarrolladores con piloto e incremento, pero confunde CQRS como alternativa simple, usa consistencia eventual fuerte y omite saldos y cuantificación."
+ },
+ {
+  "id_ciego": "X124",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Plugins con inyección de dependencias, extracción de módulos y reglas externalizadas, todas de modificabilidad, con riesgos y compromisos explícitos y ligadas a la medida."
+ },
+ {
+  "id_ciego": "X125",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Elementos, relaciones dinámicas y citas fieles; el soporte a desempeño y confiabilidad se limita a lo que dice el contexto, sin cuellos de botella ni réplicas."
+ },
+ {
+  "id_ciego": "X126",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Pooling, cola asíncrona y réplicas de lectura concretas con riesgos; generar la factura asíncrona cambia la respuesta medida y no todas las razones citan los 200 ms."
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "qwen2.5:7b-instruct-q4_K_M": {
+    "vram_gb": 5.13,
+    "total_gb": 5.13,
+    "pct_gpu": 100,
+    "contexto": 8192,
+    "carga_en_frio_ms": 3559
+  }
+}

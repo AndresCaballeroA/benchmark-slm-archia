@@ -1,0 +1,212 @@
+[
+ {
+  "id_ciego": "X061",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Define bien clientes, servidores, request-reply síncrono y asimetría, lista los cuatro análisis y contrasta con peer-to-peer; ejemplos algo genéricos (EJB, N capas) y sin compromisos."
+ },
+ {
+  "id_ciego": "X062",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Definición, beneficios y límites correctos con un escenario concreto en Rapide y costos explícitos; solo nombra un ADL, por lo que el punto de dos ADL queda parcial."
+ },
+ {
+  "id_ciego": "X063",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición aceptable y ejemplos concretos con umbrales y conteo de dependencias, pero no atribuye a Ford, Parsons y Kua, casi no cubre las dimensiones y no plantea compromisos."
+ },
+ {
+  "id_ciego": "X064",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define saga y compensaciones con ejemplos concretos de ambas variantes, pero no da ventajas ni desventajas de coreografía y orquestación y describe la coreografía sin aludir a eventos."
+ },
+ {
+  "id_ciego": "X065",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica la relación es un, abstracción, ausencia de ciclos y evolución con ejemplos concretos; distingue las dos herencias pero sin mencionar la sustituibilidad."
+ },
+ {
+  "id_ciego": "X066",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el patrón y da el ejemplo bancario, pero omite instantáneas o proyecciones y no menciona ninguna desventaja pese a que la pregunta la pide."
+ },
+ {
+  "id_ciego": "X067",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Cubre alcance, interacciones externas, clave, contenido del TLCD y ausencia de detalle interno y temporal; omite las funciones del sistema y el ejemplo es genérico."
+ },
+ {
+  "id_ciego": "X068",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Nombra las cuatro vistas y el análisis global, pero confunde la correspondencia con viewtypes (C&C para la vista de módulos, expande C&C mal) y responde en inglés a una pregunta en español."
+ },
+ {
+  "id_ciego": "X069",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición y usos correctos con ejemplo de subconjuntos incrementales y riesgo de ciclos; no menciona la documentación en matriz o UML y la afirmación sobre acoplamiento es imprecisa."
+ },
+ {
+  "id_ciego": "X070",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Distingue bien variabilidad y dinamismo con ejemplos, pero casi no dice qué documentar (puntos de variación, tiempo de enlace, recomendaciones) y responde en inglés."
+ },
+ {
+  "id_ciego": "X071",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica con precisión ambas estrategias, cuándo conviene cada una y cómo declararla en la clave; el ejemplo es el abstracto A, B, C con referencias a figuras no disponibles."
+ },
+ {
+  "id_ciego": "X072",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y varios ADL con sus capacidades, pero no menciona ningún límite para documentar ni da un ejemplo de uso concreto."
+ },
+ {
+  "id_ciego": "X073",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre todos los puntos con ejemplo de persistencia y distinción de herencias con sustituibilidad; la idea de operaciones opcionales en el padre que los hijos pueden omitir es imprecisa."
+ },
+ {
+  "id_ciego": "X074",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición exacta, menciona refinamiento, órdenes de recorrido y elementos puente entre estilos, pero no nombra hermanos ni árbol y el ejemplo es breve y abstracto."
+ },
+ {
+  "id_ciego": "X075",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Define la asignación a equipos e incluye COTS y herramientas, pero apenas explica por qué la estructura de equipos es arquitectónica ni que refleja la descomposición; usos y ejemplos genéricos."
+ },
+ {
+  "id_ciego": "X076",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Distinción correcta y ejemplos concretos de ambos casos, pero no explica qué documentar ni da recomendaciones de documentación, y responde en inglés."
+ },
+ {
+  "id_ciego": "X077",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Define bien el estilo, la asimetría y los cuatro análisis, pero omite por completo el contraste con peer-to-peer y los ejemplos son mínimos."
+ },
+ {
+  "id_ciego": "X078",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre definición, reproducción, proyecciones, ventajas, desventajas y ejemplo bancario con cuándo evitarlo; habla de rollback seguro y consistencia entre réplicas con cierta imprecisión, y responde en inglés."
+ },
+ {
+  "id_ciego": "X079",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre relación, reglas, visibilidad, criterios, usos y límite de análisis de impacto con el ejemplo concreto y correcto del A-7E."
+ },
+ {
+  "id_ciego": "X080",
+  "correccion": 3,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Ejemplo detallado de ambas variantes con costos explícitos, pero se equivoca al decir que si falla B solo se compensa B y no da ventajas o desventajas propias de cada variante."
+ },
+ {
+  "id_ciego": "X081",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Define bien el estilo y la asimetría con un ejemplo N capas detallado y compromisos explícitos, pero no enumera los análisis que permite y solo insinúa el contraste con peer-to-peer sin nombrarlo."
+ },
+ {
+  "id_ciego": "X082",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Explica la relación es un, abstracción, ciclos y propósito con un ejemplo concreto de autenticación, pero no distingue herencia de interfaz y de implementación, que la pregunta pide."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Ejemplos concretos con umbrales, pero la presenta como puntaje para comparar variantes candidatas y la liga a ADR automatizados; no cita a Ford, Parsons y Kua ni sus dimensiones."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Atribuye a Kruchten, menciona RUP y describe las cuatro vistas, pero no nombra los escenarios o casos de uso como el más uno ni su papel de validación, y no da ejemplo."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Describe correctamente filtros, tuberías y cómputo dirigido por datos, pero omite asincronía e independencia, no da ningún compromiso y el ejemplo se reduce a mencionar Unix."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Atribuye a Kruchten y RUP, enumera las cinco vistas con su preocupación y el papel del más uno, con ejemplo concreto de comercio electrónico; sin compromisos."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define la vista combinada y cuándo usar overlay o híbrido con el ejemplo de procesos en capas, pero no explica las obligaciones de documentación de cada uno ni el compromiso de sincronizar vistas."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Distingue híbrido y overlay por duración y documentación, da criterios, compromisos y ejemplo detallado; usa un híbrido para un solo análisis, lo que contradice su propia regla."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Explica propósito, separación descripción e implementación y las tres vistas, pero lista mal algunos productos esenciales, trata la limitación de forma tangencial y no da ejemplo de uso."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Explica bien el análisis global, pero llama despliegue a la vista de código, no relaciona las vistas con viewtypes ni estilos y responde en inglés a una pregunta en español."
+ }
+]

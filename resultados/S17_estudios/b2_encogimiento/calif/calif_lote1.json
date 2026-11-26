@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X001",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Tres tácticas válidas (bloqueo por asiento, cola acotada, reserva con expiración) con rank coherente, pero la 1 y la 3 se solapan, responde 'reservado' antes de reservar y no declara ningún compromiso."
+  },
+  {
+    "id_ciego": "X002",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto y bien citada en técnica, cargas y reducción del riesgo; no define la contención ni el nivel aceptable y traduce mal deadlock mezclando dos medidas del fragmento p.21."
+  },
+  {
+    "id_ciego": "X003",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Definición genérica de herencia centrada en reutilizar código; no menciona 'es un', extensión y evolución ni distingue herencia de interfaz y de implementación; ejemplo trivial."
+  },
+  {
+    "id_ciego": "X004",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Menciona arranque en frío, latencia a la base y la carga de 300 MB por póliza, pero no concluye que una función por póliza es mala idea, dice que el lote quizá no es paralelizable y no pide meta medible ni piloto."
+  },
+  {
+    "id_ciego": "X005",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Gateway y cola cubren parte de la interoperabilidad y la entrega, pero el gateway no resuelve SOAP o CSV por SFTP, la tercera táctica es de pruebas y el rank contradice las probabilidades (0.9 en rank 1, 0.95 en rank 2)."
+  },
+  {
+    "id_ciego": "X006",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre beneficios de gRPC, necesidad de proxy en el navegador, medir primero, gRPC solo interno, piloto y reversa; imprecisiones menores (WebAssembly, 'bajo ancho de banda')."
+  },
+  {
+    "id_ciego": "X007",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Afirma que la propuesta permite despliegue independiente y cumple la meta, sin ver que el esquema compartido con joins acopla a los equipos; sugiere transacciones distribuidas y réplicas de lectura poco pertinentes."
+  },
+  {
+    "id_ciego": "X008",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto y completa en técnica, cargas, nivel aceptable y reducción; abusa de citas textuales en inglés y atribuye a p.21 un texto de p.20; no menciona los mutex."
+  },
+  {
+    "id_ciego": "X009",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Logs centralizados con payment_id, detección de anomalías con umbral en menos de 5 minutos y correlación para ubicar el servicio, rank coherente y compromisos concretos; responde en inglés a una pregunta en español."
+  },
+  {
+    "id_ciego": "X010",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Mocks de servicios, reloj simulado y base en memoria cubren pruebas sin SMS, bugs de fecha y el tiempo de CI con rank coherente; no menciona abstraer dependencias tras interfaces y las rationales son escuetas."
+  },
+  {
+    "id_ciego": "X011",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Usa bloqueo optimista para deshacer y no perder datos, lo cual es un error conceptual; la retroalimentación del cálculo es correcta, pero el rank contradice las probabilidades y falta guardado automático claro."
+  },
+  {
+    "id_ciego": "X012",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Solo rescata la consistencia transaccional distribuida e ignora pérdida de datos, inconsistencias y estrategias del fragmento; dice que el ejemplo no se menciona aunque el contexto lo anuncia (truncado)."
+  },
+  {
+    "id_ciego": "X013",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Acepta la caché para lectura, detecta la sobreventa por los 60 s, propone reservas y decremento atómico, riesgos operativos, equipo, piloto y reversa; sugiere una transacción conjunta Redis y base poco realista."
+  },
+  {
+    "id_ciego": "X014",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Concluye que el monolito modular es adecuado, explica beneficios, riesgos del despliegue único y la disciplina, propone umbrales medibles y ruta de extracción; algo repetitivo y con un canary por módulo dudoso."
+  },
+  {
+    "id_ciego": "X015",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Reconoce el valor de los plugins y señala riesgos de seguridad, mismo proceso, falta de revisión y acoplamiento; propone API, permisos, aislamiento, CI, banderas y piloto, aunque llama 'inviable en teoría' al patrón y sobredimensiona con Kubernetes."
+  },
+  {
+    "id_ciego": "X016",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Inventa una 'vista de dominio', omite la vista física o de despliegue, describe mal las vistas y no explica el papel unificador de los escenarios ni menciona RUP."
+  },
+  {
+    "id_ciego": "X017",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Reloj inyectable y simulación del SMS son válidas y el rank es coherente, pero afirma que los contenedores aíslan el reloj del sistema y no vincula las tácticas al límite de 10 minutos."
+  },
+  {
+    "id_ciego": "X018",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define bien la relación 'es un', módulos abstractos, sin ciclos y su uso para extensión y evolución con un ejemplo concreto; no distingue con claridad herencia de interfaz y de implementación."
+  },
+  {
+    "id_ciego": "X019",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Identifica la sobreventa por los 60 s y propone decremento atómico con Lua, piloto y reversa, pero afirma que Redis carece de operaciones atómicas y confunde scripts Lua con bloqueo optimista; no trata disponibilidad de Redis."
+  },
+  {
+    "id_ciego": "X020",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Muestreo adaptativo correcto, pero el backoff exponencial puede incumplir el minuto para pedidos y deja el push como respaldo; la táctica de modo 4G de bajo consumo no es implementable desde la app."
+  },
+  {
+    "id_ciego": "X021",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Guardado por paso, cálculo asíncrono con progreso y deshacer con búfer local atacan el escenario con rank coherente y compromisos concretos; no detalla dónde se guarda el borrador ni su cifrado."
+  },
+  {
+    "id_ciego": "X022",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 1,
+    "justificacion": "Reconoce correctamente que el contexto no trata la reentrancia y no inventa contenido, pero no cubre ninguno de los puntos clave."
+  },
+  {
+    "id_ciego": "X023",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre beneficios, proxy gRPC-Web, medir con APM, gRPC solo interno y alternativa REST, pero sugiere JSONP y WebAssembly, explica mal la incompatibilidad del navegador y la migración incremental queda parcial."
+  },
+  {
+    "id_ciego": "X024",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Define bien la relación 'es un', comunes en el padre y variaciones en los hijos, con propósito de extensión y ejemplo de MVC; no distingue herencia de interfaz de herencia de implementación."
+  },
+  {
+    "id_ciego": "X025",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Adaptadores con capa anticorrupción y pasarela idempotente con reintentos y acuses son pertinentes, pero no declara compromisos, la plantilla es de proceso y el rank contradice las probabilidades (0.90 en rank 3)."
+  },
+  {
+    "id_ciego": "X026",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define correctamente la asignación de módulos a equipos, el espejo de estructuras y los equipos de COTS y herramientas, pero no explica por qué la estructura del equipo es arquitectónica ni da un ejemplo concreto."
+  },
+  {
+    "id_ciego": "X027",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto: define capacidad de respuesta, tiempo de entrega y throughput con su compromiso y ejemplos; no cita los fragmentos por identificador y el ejemplo de la base de datos queda sin cifras."
+  }
+]

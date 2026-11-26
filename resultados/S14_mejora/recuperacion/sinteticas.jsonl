@@ -1,0 +1,100 @@
+{"id": "S001", "idioma": "es", "libro": "SSA18", "pagina": 18, "pregunta": "¿Cómo puede un diagrama de estado UML expresar restricciones arquitectónicas sin necesariamente definir el modelo completo?"}
+{"id": "S002", "idioma": "en", "libro": "EVAL", "pagina": 145, "pregunta": "How does representing both component types and instances as classes affect the distinction between types and instances in software architecture diagrams?"}
+{"id": "S003", "idioma": "es", "libro": "SSA20", "pagina": 7, "pregunta": "¿Cuál es una notación que se puede usar para documentar un modelo de plataforma de tiempo de ejecución según este capítulo?"}
+{"id": "S004", "idioma": "en", "libro": "EVAL", "pagina": 220, "pregunta": "What is the role of signals in SDL for describing communication between blocks and processes?"}
+{"id": "S005", "idioma": "es", "libro": "EVAL", "pagina": 273, "pregunta": "¿Cómo se deben describir los efectos de una resource para asegurar que sean verificables por el usuario y evitan el uso de verbos vagos en la especificación de su semántica?"}
+{"id": "S006", "idioma": "en", "libro": "EVAL", "pagina": 25, "pregunta": "What stakeholder is described as having a significant interest in the architectural documentation, both as a current and future architect, and what are their primary concerns?"}
+{"id": "S007", "idioma": "es", "libro": "EVAL", "pagina": 338, "pregunta": "¿Qué es una vista de flujo de control y cómo se representa en el tipo de vista C&C?"}
+{"id": "S008", "idioma": "en", "libro": "SSA21", "pagina": 23, "pregunta": "What is the expected resolution time for a database failure incident, and who is responsible for resolving it?"}
+{"id": "S009", "idioma": "es", "libro": "EVAL", "pagina": 175, "pregunta": "¿Qué tipo de relaciones se utilizan en el estilo de asignación de trabajo para mapear los elementos de software a los elementos de personas?"}
+{"id": "S010", "idioma": "en", "libro": "EVAL", "pagina": 180, "pregunta": "What is a view packet and how does it help in managing the complexity of large software systems?"}
+{"id": "S011", "idioma": "es", "libro": "EVAL", "pagina": 79, "pregunta": "¿Cómo se representa el estilo de uso en la vista de módulos utilizando UML según el ejemplo dado?"}
+{"id": "S012", "idioma": "en", "libro": "EVAL", "pagina": 223, "pregunta": "What is the purpose of a use case diagram in software architecture documentation?"}
+{"id": "S013", "idioma": "es", "libro": "EVAL", "pagina": 193, "pregunta": "¿En qué situaciones sería apropiado combinar vistas en la arquitectura de software?"}
+{"id": "S014", "idioma": "en", "libro": "EVAL", "pagina": 274, "pregunta": "What are the key elements that should be documented for a software interface to ensure clear communication of its usage and behavior?"}
+{"id": "S015", "idioma": "es", "libro": "EVAL", "pagina": 94, "pregunta": "¿Cómo se manejan los errores en un sistema de capas sin que una capa superior use directamente a una capa inferior?"}
+{"id": "S016", "idioma": "en", "libro": "EVAL", "pagina": 98, "pregunta": "What does the term \"interface\" encompass in the context of software architecture, and how can changes in a lower layer affect higher layers?"}
+{"id": "S017", "idioma": "es", "libro": "EVAL", "pagina": 105, "pregunta": "¿Cuál es la diferencia entre capas y capas de n-tier en una arquitectura cliente-servidor?"}
+{"id": "S018", "idioma": "en", "libro": "EVAL", "pagina": 51, "pregunta": "What are some key factors that influence software architectures according to the literature?"}
+{"id": "S019", "idioma": "es", "libro": "EVAL", "pagina": 15, "pregunta": "¿Cuáles son los tres tipos básicos de vistas en la documentación de arquitectura de software según este libro?"}
+{"id": "S020", "idioma": "en", "libro": "EVAL", "pagina": 189, "pregunta": "How can a context diagram be used to identify the core and variable elements in a product family?"}
+{"id": "S021", "idioma": "es", "libro": "SSA21", "pagina": 19, "pregunta": "¿Cómo pueden los administradores de bases de datos reconocer y manejar problemas de espacio en la base de datos para evitar que el sistema pare de funcionar?"}
+{"id": "S022", "idioma": "en", "libro": "EVAL", "pagina": 230, "pregunta": "How can a constraint language like Object Constraint Language (OCL) be used to enhance the precision of sequence diagrams in representing concurrent behavior?"}
+{"id": "S023", "idioma": "es", "libro": "EVAL", "pagina": 288, "pregunta": "¿Por qué es importante especificar más que solo las firmas de las interfaces en la documentación de arquitectura de software?"}
+{"id": "S024", "idioma": "en", "libro": "SSA18", "pagina": 15, "pregunta": "What are the key components of a state transition in the context of software architecture, and how do they interact?"}
+{"id": "S025", "idioma": "es", "libro": "EVAL", "pagina": 276, "pregunta": "¿Cómo deben manejar los recursos inesperadas condiciones en la interfaz, según el pasaje?"}
+{"id": "S026", "idioma": "en", "libro": "EVAL", "pagina": 215, "pregunta": "What are the two main types of behavioral documentation, and how do they differ in their approach and application?"}
+{"id": "S027", "idioma": "es", "libro": "EVAL", "pagina": 58, "pregunta": "¿Cuál es la definición de módulo adoptada en este libro y qué relaciones se mencionan en el contexto de la vista de módulos?"}
+{"id": "S028", "idioma": "en", "libro": "EVAL", "pagina": 34, "pregunta": "How can ambiguity in architectural documentation be minimized, and what is the importance of clearly defining notations?"}
+{"id": "S029", "idioma": "es", "libro": "EVAL", "pagina": 313, "pregunta": "¿Cómo se pueden verificar las secciones de documentación para cada stakeholder en un diseño de arquitectura de software?"}
+{"id": "S030", "idioma": "en", "libro": "EVAL", "pagina": 222, "pregunta": "What is the purpose of using schemas in software architecture design?"}
+{"id": "S031", "idioma": "es", "libro": "EVAL", "pagina": 259, "pregunta": "¿Cómo se recomienda estructurar la catalogación de vistas en el paquete de documentación para una arquitectura de software?"}
+{"id": "S032", "idioma": "en", "libro": "EVAL", "pagina": 323, "pregunta": "What are the central and final design tasks in software architecture, and how do they relate to the different views of the architecture?"}
+{"id": "S033", "idioma": "es", "libro": "EVAL", "pagina": 119, "pregunta": "¿Cómo se deben conectar los puertos de un componente con roles específicos en una vista tipo Componente-y-Conector?"}
+{"id": "S034", "idioma": "en", "libro": "EVAL", "pagina": 156, "pregunta": "What are the differences between the publish-subscribe, client-server, and call-and-return styles in terms of interactions between producers and consumers of data or services, and how can an architect ensure these differences are accurately represented in a C&C view?"}
+{"id": "S035", "idioma": "es", "libro": "EVAL", "pagina": 204, "pregunta": "¿Cuáles son los diferentes momentos en el ciclo de vida de un sistema software durante los cuales se pueden producir enlaces que afecten su comportamiento?"}
+{"id": "S036", "idioma": "en", "libro": "EVAL", "pagina": 246, "pregunta": "Based on the table provided, which stakeholders would find module views most useful, and what are the reasons for their usefulness?"}
+{"id": "S037", "idioma": "es", "libro": "EVAL", "pagina": 101, "pregunta": "¿Cuándo es innecesaria la geometría de \"sidecar\" en la arquitectura de software?"}
+{"id": "S038", "idioma": "en", "libro": "EVAL", "pagina": 120, "pregunta": "What are some examples of properties that can be used in a component-and-connector view, and how might these properties be utilized in different contexts?"}
+{"id": "S039", "idioma": "es", "libro": "SAIP", "pagina": 18, "pregunta": "¿En qué se divide este libro y qué temas cubre cada parte?"}
+{"id": "S040", "idioma": "en", "libro": "EVAL", "pagina": 297, "pregunta": "What are the design issues considered for indicating a nonexistent node in the tree module, and which option was ultimately chosen?"}
+{"id": "S041", "idioma": "es", "libro": "EVAL", "pagina": 45, "pregunta": "¿Cómo se puede documentar un sistema que utiliza diferentes estilos arquitectónicos de manera amalgamada?"}
+{"id": "S042", "idioma": "en", "libro": "EVAL", "pagina": 116, "pregunta": "What are the advantages of using rich connector abstractions in software architecture modeling?"}
+{"id": "S043", "idioma": "es", "libro": "EVAL", "pagina": 176, "pregunta": "¿Cómo se relaciona el estilo de asignación de trabajo con otros estilos de diseño en la arquitectura de software?"}
+{"id": "S044", "idioma": "en", "libro": "EVAL", "pagina": 310, "pregunta": "What is the purpose of active design reviews in software architecture?"}
+{"id": "S045", "idioma": "es", "libro": "EVAL", "pagina": 136, "pregunta": "¿Cómo se relacionan los componentes y los módulos en una vista C&C según el ejemplo proporcionado en la página?"}
+{"id": "S046", "idioma": "en", "libro": "EVAL", "pagina": 82, "pregunta": "What is the difference between the \"uses\" relation and the \"calls\" relation in software engineering?"}
+{"id": "S047", "idioma": "es", "libro": "EVAL", "pagina": 52, "pregunta": "¿Cuáles son algunos ejemplos de cómo se puede documentar más allá de las vistas en arquitectura de software?"}
+{"id": "S048", "idioma": "en", "libro": "EVAL", "pagina": 63, "pregunta": "How can the inclusion of information from other viewtypes in module views lead to confusion, and what is an example of such a situation?"}
+{"id": "S049", "idioma": "es", "libro": "EVAL", "pagina": 312, "pregunta": "¿Cada preocupación se aborda mediante una o más vistas en la descripción arquitectónica?"}
+{"id": "S050", "idioma": "en", "libro": "EVAL", "pagina": 157, "pregunta": "What are some references that discuss the development and application of architecture description languages in software architecture?"}
+{"id": "S051", "idioma": "es", "libro": "SSA18", "pagina": 10, "pregunta": "¿Cómo se organiza el hilo de comunicación entre el componente Listener de Red y los hilos que procesan consultas en el modelo de concurrencia mostrado en la figura 18–2?"}
+{"id": "S052", "idioma": "en", "libro": "EVAL", "pagina": 325, "pregunta": "What viewtype corresponds to the allocation of platform resources to hardware resources in the execution architecture view?"}
+{"id": "S053", "idioma": "es", "libro": "SSA20", "pagina": 2, "pregunta": "¿Cuáles son las preocupaciones principales que debe abordar una vista de despliegue en arquitectura de software?"}
+{"id": "S054", "idioma": "en", "libro": "SSA20", "pagina": 1, "pregunta": "What aspects does the Deployment viewpoint cover in software architecture, and why is it important for systems with complex runtime environments?"}
+{"id": "S055", "idioma": "es", "libro": "EVAL", "pagina": 30, "pregunta": "¿Cuál es la diferencia entre arquitectura y diseño en el desarrollo de software?"}
+{"id": "S056", "idioma": "en", "libro": "SSA18", "pagina": 16, "pregunta": "What is the significance of using composite and concurrent states in statechart diagrams for software architecture design?"}
+{"id": "S057", "idioma": "es", "libro": "EVAL", "pagina": 153, "pregunta": "¿Cuál es el protocoloInterface para el rol Source en el sistema PipeFilter?"}
+{"id": "S058", "idioma": "en", "libro": "EVAL", "pagina": 59, "pregunta": "What is the difference between a module's name and its responsibilities in defining its role within the system?"}
+{"id": "S059", "idioma": "es", "libro": "EVAL", "pagina": 342, "pregunta": "¿Cuándo es más adecuado distribuir la documentación de soporte en lugar de agruparla en un paquete raíz?"}
+{"id": "S060", "idioma": "en", "libro": "EVAL", "pagina": 139, "pregunta": "How can the component and connector types in an architectural description be represented using UML classes and objects?"}
+{"id": "S061", "idioma": "es", "libro": "EVAL", "pagina": 241, "pregunta": "¿Cómo determina un arquitecto cuántas vistas son suficientes y hasta qué nivel de detalle deben ser documentadas?"}
+{"id": "S062", "idioma": "en", "libro": "SSA25", "pagina": 13, "pregunta": "What are the round-trip latencies and response times for different operations at various levels of concurrency according to the performance model in Figure 25–3?"}
+{"id": "S063", "idioma": "es", "libro": "EVAL", "pagina": 300, "pregunta": "¿Qué información debe incluir una especificación de interfaz SCR según el checklist proporcionado en la página?"}
+{"id": "S064", "idioma": "en", "libro": "SSA20", "pagina": 11, "pregunta": "What are some common notations used for capturing the network model in software architecture?"}
+{"id": "S065", "idioma": "es", "libro": "EVAL", "pagina": 22, "pregunta": "¿Quiénes fueron los primeros miembros del equipo que tuvieron un influjo profundo en el trabajo, según el pasaje?"}
+{"id": "S066", "idioma": "en", "libro": "EVAL", "pagina": 227, "pregunta": "What symbols and notations are used in a use case map to represent different types of execution paths and responsibilities?"}
+{"id": "S067", "idioma": "es", "libro": "EVAL", "pagina": 216, "pregunta": "¿Qué es Statecharts y cómo se diferencia de las representaciones de máquina de estados finita tradicionales?"}
+{"id": "S068", "idioma": "en", "libro": "EVAL", "pagina": 32, "pregunta": "What criteria can be used to determine whether a design decision is architectural or non-architectural?"}
+{"id": "S069", "idioma": "es", "libro": "EVAL", "pagina": 65, "pregunta": "¿Qué diferencias existen entre las responsabilidades de un módulo y las exigencias que debe satisfacer?"}
+{"id": "S070", "idioma": "en", "libro": "EVAL", "pagina": 144, "pregunta": "How can a collaboration diagram at the instance level be used to represent the runtime structure of a system using the Filter architectural type?"}
+{"id": "S071", "idioma": "es", "libro": "EVAL", "pagina": 206, "pregunta": "¿Cuál es la ventaja de combinar estilos en la arquitectura de software y cuáles son los posibles problemas que pueden surgir al hacerlo?"}
+{"id": "S072", "idioma": "en", "libro": "EVAL", "pagina": 84, "pregunta": "How can you break a loop in the uses relation among programs using the sandwiching technique?"}
+{"id": "S073", "idioma": "es", "libro": "EVAL", "pagina": 68, "pregunta": "¿Cuál es la diferencia entre un subsistema y un módulo arbitrario en la documentación de arquitecturas de software?"}
+{"id": "S074", "idioma": "en", "libro": "EVAL", "pagina": 253, "pregunta": "What are the key components that should be included in the documentation package for a software architecture view?"}
+{"id": "S075", "idioma": "es", "libro": "EVAL", "pagina": 103, "pregunta": "¿Cómo se representa la relación \"allowed-to-use\" en el UML y cómo afecta la visibilidad de los elementos entre paquetes?"}
+{"id": "S076", "idioma": "en", "libro": "EVAL", "pagina": 333, "pregunta": "What are some examples of architectural description languages (ADLs) and what distinctive capabilities do they provide in software architecture?"}
+{"id": "S077", "idioma": "es", "libro": "EVAL", "pagina": 280, "pregunta": "¿Cuáles son las diferentes necesidades de los stakeholders en la documentación de interfaces y qué información requieren cada uno?"}
+{"id": "S078", "idioma": "en", "libro": "EVAL", "pagina": 87, "pregunta": "What are the primary purposes of using the module generalization style in software architecture?"}
+{"id": "S079", "idioma": "es", "libro": "EVAL", "pagina": 200, "pregunta": "¿Cómo se documentan los puntos de variabilidad en una arquitectura de software cuando se han explorado opciones pero aún no se han tomado decisiones sobre ellas?"}
+{"id": "S080", "idioma": "en", "libro": "EVAL", "pagina": 81, "pregunta": "What modules are involved in the Weapon Release System (WRS) and what are their primary functions?"}
+{"id": "S081", "idioma": "es", "libro": "EVAL", "pagina": 294, "pregunta": "¿Cuál es el propósito de usar notación de corchetes en el SCR-style interface para explicar los tipos de datos?"}
+{"id": "S082", "idioma": "en", "libro": "SSA20", "pagina": 10, "pregunta": "How can a network model be represented in UML to clarify network requirements for a software architecture?"}
+{"id": "S083", "idioma": "es", "libro": "EVAL", "pagina": 172, "pregunta": "¿Para qué se utiliza el estilo de implementación en la arquitectura de software y para qué no se utiliza?"}
+{"id": "S084", "idioma": "en", "libro": "EVAL", "pagina": 299, "pregunta": "What are the sufficient manipulations of trees and traversals described in the document?"}
+{"id": "S085", "idioma": "es", "libro": "EVAL", "pagina": 341, "pregunta": "¿Cómo puede la estructura interrelacionada de paquetes de vista dar a los arquitectos flexibilidad en la presentación de la documentación de soporte?"}
+{"id": "S086", "idioma": "en", "libro": "EVAL", "pagina": 296, "pregunta": "What are the possible exception conditions and their descriptions when working with the tree data structure in this software architecture documentation?"}
+{"id": "S087", "idioma": "es", "libro": "EVAL", "pagina": 179, "pregunta": "¿Cuáles son los temas principales abordados en el capítulo 9 sobre la elección de vistas en la documentación arquitectónica de software?"}
+{"id": "S088", "idioma": "en", "libro": "EVAL", "pagina": 14, "pregunta": "What are the key factors to consider when documenting a software architecture to ensure it is useful for stakeholders?"}
+{"id": "S089", "idioma": "es", "libro": "EVAL", "pagina": 83, "pregunta": "¿Cuál es la diferencia entre la relación \"usa\" y las relaciones \"incluye\" o \"hereda\" en el contexto de la arquitectura de software?"}
+{"id": "S090", "idioma": "en", "libro": "EVAL", "pagina": 114, "pregunta": "How should the variability and number of components be documented in a software architecture to ensure clarity about when the variability is resolved?"}
+{"id": "S091", "idioma": "es", "libro": "EVAL", "pagina": 219, "pregunta": "¿Qué es ROOM y cómo se utiliza en el desarrollo de sistemas de tiempo real?"}
+{"id": "S092", "idioma": "en", "libro": "SSA21", "pagina": 21, "pregunta": "How should support providers be identified and what factors should be considered when mapping support providers, incidents, and stakeholder groups?"}
+{"id": "S093", "idioma": "es", "libro": "EVAL", "pagina": 42, "pregunta": "¿Qué contiene la documentación de una vista en la arquitectura de software?"}
+{"id": "S094", "idioma": "en", "libro": "SSA20", "pagina": 9, "pregunta": "What are the primary elements that should be included in a network model for a software deployment?"}
+{"id": "S095", "idioma": "es", "libro": "EVAL", "pagina": 210, "pregunta": "¿En qué partes de la documentación se puede describir el comportamiento de los elementos en una arquitectura de software?"}
+{"id": "S096", "idioma": "en", "libro": "EVAL", "pagina": 26, "pregunta": "What types of analyses does the architecture documentation need to support, and what specific information is required for each type of analysis?"}
+{"id": "S097", "idioma": "es", "libro": "EVAL", "pagina": 13, "pregunta": "¿Cómo se define la arquitectura de software según este pasaje?"}
+{"id": "S098", "idioma": "en", "libro": "EVAL", "pagina": 238, "pregunta": "What are some useful websites for collaboration diagrams?"}
+{"id": "S099", "idioma": "es", "libro": "SSA20", "pagina": 17, "pregunta": "¿Debo realizar pruebas prácticas suficientes para validar los aspectos críticos del entorno de implementación propuesto cuando evalúo mis opciones arquitectónicas?"}
+{"id": "S100", "idioma": "en", "libro": "EVAL", "pagina": 309, "pregunta": "What are the three main objectives of reviewing software architecture documentation?"}

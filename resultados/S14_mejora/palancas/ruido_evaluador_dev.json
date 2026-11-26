@@ -1,0 +1,17 @@
+{
+ "entre_rondas_vigente_v2_T3T4_r3_r4": {
+  "pares": 20,
+  "acuerdo_exacto_por_eje": 0.733,
+  "dif_abs_media_por_eje": 0.267,
+  "dif_abs_media_nota_media": 0.233,
+  "dif_media_nota_media": 0.033
+ },
+ "misma_ronda_L8_identicas": {
+  "pares": 7,
+  "acuerdo_exacto_por_eje": 0.762,
+  "dif_abs_media_por_eje": 0.238,
+  "dif_abs_media_nota_media": 0.238,
+  "dif_media_nota_media": 0.143
+ },
+ "nota": "Misma salida calificada dos veces por evaluadores ciegos distintos (1 por item). Mide el ruido del evaluador del dev."
+}

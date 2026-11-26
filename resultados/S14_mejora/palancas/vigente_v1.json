@@ -1,0 +1,1 @@
+{"nombre": "vigente_v1", "descripcion": "L1 + L2 en T1 y T2 (T3 y T4 como la base)", "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json", "rag_tareas": ["T1"], "prompt_t2": "l2"}

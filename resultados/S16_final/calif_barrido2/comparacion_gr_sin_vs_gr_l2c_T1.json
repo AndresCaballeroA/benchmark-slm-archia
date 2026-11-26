@@ -1,0 +1,96 @@
+{
+ "base": "gr_sin",
+ "candidata": "gr_l2c_desc",
+ "excluidos": [],
+ "tareas": [
+  "T1"
+ ],
+ "calidad": {
+  "gr_sin": {
+   "correccion": 3.7,
+   "viabilidad": 2.3,
+   "alineacion": 2.8,
+   "media": 2.933,
+   "por_tarea": {
+    "T1": 2.933
+   },
+   "n": 10
+  },
+  "gr_l2c_desc": {
+   "correccion": 4.5,
+   "viabilidad": 3.5,
+   "alineacion": 3.6,
+   "media": 3.867,
+   "por_tarea": {
+    "T1": 3.867
+   },
+   "n": 10
+  }
+ },
+ "pareada_cand_menos_base": {
+  "correccion": {
+   "diferencia": 0.8,
+   "ic95": [
+    -0.2,
+    2.1
+   ],
+   "n": 10
+  },
+  "viabilidad": {
+   "diferencia": 1.2,
+   "ic95": [
+    0.5,
+    2.0
+   ],
+   "n": 10
+  },
+  "alineacion": {
+   "diferencia": 0.8,
+   "ic95": [
+    0.1,
+    1.6
+   ],
+   "n": 10
+  },
+  "media": {
+   "diferencia": 0.933,
+   "ic95": [
+    0.167,
+    1.9
+   ],
+   "n": 10
+  }
+ },
+ "pareada_por_tarea": {
+  "T1": {
+   "diferencia": 0.933,
+   "ic95": [
+    0.167,
+    1.9
+   ],
+   "n": 10
+  }
+ },
+ "runner": {
+  "gr_l2c_desc": {
+   "validez_primer_intento": 0.9556,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 4,
+   "llamada_p50_s": 4.21,
+   "llamada_p95_s": 11.69,
+   "consulta_p50_s": 9.51,
+   "consulta_p95_s": 24.46,
+   "ttft_p50_ms": 240.95
+  }
+ },
+ "criterio": {
+  "sube_media": true,
+  "ningun_eje_baja_mas_de_0.2": true,
+  "validez_ok": false,
+  "latencia_ok": true,
+  "se_queda": false
+ },
+ "nota": "IC95 bootstrap percentil, 10000 remuestreos por caso; latencia de consulta = suma de llamadas del caso (sin recuperación)"
+}

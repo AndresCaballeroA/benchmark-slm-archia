@@ -1,0 +1,58 @@
+{
+  "id_corrida": "pila_v2",
+  "config": {
+    "modelo": "qwen2.5:7b-instruct-q4_K_M",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/b4_holdout_eval/contextos_L1_holdout.json",
+    "rag_tareas": [
+      "T1"
+    ],
+    "posproceso_archia_t3": false,
+    "refuerzo_formato": false,
+    "registrar_validacion": false,
+    "instr_ctx_tareas": {},
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+      "T4"
+    ],
+    "dos_pasos": [],
+    "fewshot": "",
+    "contextos_ref": "",
+    "rag_ref_tareas": [],
+    "post_rangos": false,
+    "cove": [],
+    "cove_config_l1": "",
+    "prompt_t1": "",
+    "largo_t1": [],
+    "contextos_t1": "",
+    "sin_contexto_t1": "",
+    "bon": [
+      "T1",
+      "T3",
+      "T4"
+    ],
+    "bon_n": 4,
+    "bon_temperatura": 0.7,
+    "bon_top_p": 0.8,
+    "bon_selector": "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "max_tokens": 2048,
+    "modo_formato": "descrito",
+    "extra_cuerpo": {},
+    "extra_cuerpo_clasificador": {},
+    "nombre": "pila_v2_holdout",
+    "descripcion": "vigente_v2 + Best-of-N (voraz + 3 muestras con temperatura 0.7 y top_p 0.8) en T1, T3 y T4, selector Skywork-Reward-V2-Qwen3-1.7B",
+    "lanzador": "correr_dev_rag.sh"
+  },
+  "casos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/holdout/holdout_fresco.jsonl",
+  "casos_sha256": "aafec09ebc70c901862a39c4ea9fa266b883ae2cb5e450d487d23e04de85bb2d",
+  "modo_formato": "descrito",
+  "retro": true,
+  "num_ctx": 8192,
+  "temperatura": 0,
+  "semilla": 42,
+  "reintentos": 1,
+  "hash_codigo": {
+    "prompts.py": "5faa5d1b24c98943",
+    "correr_s14.py": "366d6ec6b3f4130a",
+    "prompts_s14.py": "31d1f7cd53a06dbe"
+  }
+}

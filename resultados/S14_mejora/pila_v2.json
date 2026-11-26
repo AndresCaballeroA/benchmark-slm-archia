@@ -1,0 +1,50 @@
+{
+ "nombre": "pila_v2",
+ "fecha": "2026-11-06",
+ "config": {
+  "nombre": "L7",
+  "descripcion": "vigente_v2 + Best-of-N (voraz + 3 muestras con temperatura 0.7 y top_p 0.8) en T1, T3 y T4, selector Skywork-Reward-V2-Qwen3-1.7B",
+  "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+  "rag_tareas": [
+   "T1"
+  ],
+  "prompt_t2": "l2",
+  "sistema_por_tarea": [
+   "T4"
+  ],
+  "bon": [
+   "T1",
+   "T3",
+   "T4"
+  ],
+  "bon_n": 4
+ },
+ "recuperacion": {
+  "emb": "q4b",
+  "excluir_indice": true,
+  "hibrido": true,
+  "rerank": "bge",
+  "k": 4,
+  "tau": 0.05,
+  "eleccion": "Mayor recall@5 en dev (0.815) con recall@10 0.852; desempate por sintéticas (recall@5 0.97). Diferencias entre las mejores configuraciones de 1 a 2 consultas de 27 en dev: dentro del ruido. Malla: malla_recuperacion_q06.json y malla_recuperacion.json (4B).",
+  "fecha": "2026-10-30",
+  "tau_eleccion": "Puntaje bge del top-1: fuera de corpus del dev casi siempre < 0.02 (12 de 13); p5 de la primera página de oro en top-4 = 0.082 (dev y sintéticas). Elegido sin mirar el test."
+ },
+ "palancas_que_quedaron": [
+  "L1 (recuperación híbrida 4B + bge, τ 0.05, 4 páginas)",
+  "L2 en T1 y T2",
+  "L3 en T4",
+  "L7 (Best-of-N, N=4, en T1, T3 y T4)"
+ ],
+ "descartadas": [
+  "L2 en T3 y T4",
+  "L2b",
+  "L3 en T1, T2 y T3",
+  "L4",
+  "L5",
+  "L6",
+  "L8"
+ ],
+ "evidencia": "palancas/decisiones.json",
+ "nota": "La corrida palancas/L7/dev-r1 es la pila_v2 en el dev (L7 se midió sobre vigente_v2 = pila_v1)."
+}

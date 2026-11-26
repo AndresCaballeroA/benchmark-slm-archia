@@ -1,0 +1,156 @@
+[
+  {
+    "id_ciego": "X105",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Define bien el escenario, enumera las seis partes con ejemplos cuantificados y usos, pero no distingue escenarios generales de concretos."
+  },
+  {
+    "id_ciego": "X106",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Pooling con PgBouncer es sólido, pero el escritor único serializa las inserciones y puede volverse cuello de botella, y el esquema mínimo es microoptimización más que táctica; riesgos y compromisos explícitos."
+  },
+  {
+    "id_ciego": "X107",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Balanceo, optimización de base de datos y caché genéricos; no ataca la ruta de escritura en PostgreSQL ni liga los rationales a los 200 ms."
+  },
+  {
+    "id_ciego": "X108",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Malinterpreta el fragmento al decir que la diferencia con los patrones es que las tácticas no se inventan, cita un fragmento [3] inexistente y omite lo que el contexto da sobre patrones como conjuntos de decisiones."
+  },
+  {
+    "id_ciego": "X109",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel al contexto: da las tres partes presentes, reconoce que faltan las demás y explica general frente a concreto con citas correctas."
+  },
+  {
+    "id_ciego": "X110",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Confunde el escenario con criterios de aceptación y pruebas, no enumera las seis partes ni distingue general y concreto; el ejemplo no identifica las partes."
+  },
+  {
+    "id_ciego": "X111",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición correcta como patrón creacional con Factory Method, extensión sin modificar código y ejemplos; no menciona costos y la elección en tiempo de ejecución queda implícita."
+  },
+  {
+    "id_ciego": "X112",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel en elementos y relaciones, incluidas las tres de migración, con citas; sobre desempeño y confiabilidad solo repite la afirmación general sin cuellos de botella ni copias en procesadores separados."
+  },
+  {
+    "id_ciego": "X113",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 1,
+    "justificacion": "Sin fragmentos recuperados reconoce correctamente que no puede responder y no inventa citas, pero no aporta contenido sobre la táctica."
+  },
+  {
+    "id_ciego": "X114",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Fiel y bien citada en objetivo y mecanismo, pero muy breve: omite casi todas las condiciones de efectividad y el tradeoff de eficiencia."
+  },
+  {
+    "id_ciego": "X115",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Estructura jerárquica, ATAM, priorización por importancia y dificultad y ejemplo amplio; omite el nivel de refinamientos y menciona AAD en lugar de ADD."
+  },
+  {
+    "id_ciego": "X116",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Fiel al fragmento de Rozanski y Woods: objetivo, mecanismo, cuatro factores y tradeoff de eficiencia, con citas correctas."
+  },
+  {
+    "id_ciego": "X117",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Nombra y describe fielmente big bang, parallel run y staged migration, y explica el tradeoff riesgo frente a costo."
+  },
+  {
+    "id_ciego": "X118",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Seis partes y general frente a concreto fieles al contexto y citadas; la medida de respuesta no trae un ejemplo como latencia o tiempo de reparación."
+  },
+  {
+    "id_ciego": "X119",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Acierta en auditoría, sobreingeniería en perfil y configuración, saga innecesaria con outbox, piloto y log append-only; apenas roza la consistencia eventual, no pide cuantificar y presenta la saga como positiva."
+  },
+  {
+    "id_ciego": "X120",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Definición correcta y usos de caché, control de acceso y registro, pero sin relación con la táctica de intermediario, sin trade-offs ni ejemplos concretos como Nginx."
+  },
+  {
+    "id_ciego": "X121",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Valida la propuesta como correcta y alineada sin cuestionar la sobreingeniería en perfil y configuración ni la saga para notificaciones; sugerencias genéricas de capacitación y fases."
+  },
+  {
+    "id_ciego": "X122",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Niega que ADD 3.0 exista y lo confunde con otros términos; incorrecta por completo."
+  },
+  {
+    "id_ciego": "X123",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Acierta en auditoría, limitar event sourcing y piloto, pero confunde términos (consistencia eventual fuerte, saga coordinada decompuesta), no advierte saldos desactualizados ni pide cuantificar."
+  },
+  {
+    "id_ciego": "X124",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Plugins con interfaz e inyección, extracción de módulos y motor de reglas cubren cohesión, aislamiento de proveedores y binding tardío con trade-offs; la opción de microservicios es pesada para el requisito."
+  },
+  {
+    "id_ciego": "X125",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Elementos y relaciones fieles y citados; para desempeño y confiabilidad solo infiere desde la afirmación general sin reasignación ni copias en procesadores separados."
+  },
+  {
+    "id_ciego": "X126",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Pooling, procesamiento asíncrono y réplicas de lectura ligados a la carga y a los 200 ms con riesgos claros; volver asíncrona toda la generación cambia la semántica de la respuesta."
+  }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X079",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y útil pero con imprecisiones y sin enumerar las seis partes completas; aporta un ejemplo genérico sin métricas concretas, cubriendo solo parte de los puntos clave."
+ },
+ {
+  "id_ciego": "X080",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "La respuesta es fiel al contexto y correcta en la distinción táctica–patrón y el manejo de tradeoffs, responde a la pregunta con citas pertinentes, pero omite las razones para catalogar tácticas o ejemplos de refinamiento exigidos por los puntos clave."
+ },
+ {
+  "id_ciego": "X081",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "La respuesta es fiel y correcta según los fragmentos DSA, enumera elementos y relaciones del estilo de despliegue y reconoce la falta de detalles sobre análisis; sin embargo, no cubre los puntos clave de rendimiento y confiabilidad solicitados (bottlenecks, balanceo, migración/copias) por lo que la alineación es parcial."
+ },
+ {
+  "id_ciego": "X082",
+  "correccion": 3,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Acciona con tácticas concretas y riesgos claros y cumple todos los puntos clave, pero una táctica propone ACK antes de persistir (contradice “creado y persistido”), lo que introduce una imprecisión relevante en la corrección teórica."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre todos los puntos clave con recomendaciones correctas y plan accionable, aunque hay una imprecisión/contradicción menor respecto a hacer asíncrona la consulta de estado del cajero y una exageración al llamar anti‑patrón al escalado vertical."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Mayormente correcta y aplicable con migración por fases, evaluación de habilidades y opciones gestionadas, pero confunde hexagonal con despliegues independientes, no aborda la necesidad de instancias sin estado y redundancia de la base de datos, ni convierte 24/7 e internacionalización en escenarios medibles."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Propone tácticas válidas (pooling y async) pero mezcla conceptos en réplicas/“sharding”, prioriza lecturas en un flujo de escritura y el ranking no es consistente con las probabilidades ni con la restricción de presupuesto, aunque aborda latencia, carga y riesgos."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "La respuesta evalúa correctamente los riesgos (big bang, sin reversa, nueva tecnología, falta de observabilidad) y propone acciones concretas y aplicables, pero no reconoce explícitamente que el big bang es la opción más barata y presenta un matiz dudoso al ver positivo desplegar justo antes de matrículas; cubre todos los puntos clave salvo ese aspecto de costo y menciona pruebas/migración por fases, mover la ventana, reversa y operación."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición mayormente correcta y coherente con ATAM en términos generales, pero el ejemplo es genérico y no incluye una rama completa y medible ni ubica explícitamente el utility tree en ATAM, por lo que la aplicabilidad y la cobertura de puntos clave quedan limitadas."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "La respuesta es fiel al contexto de SAIP al definir la táctica y diferenciarla del patrón respecto a los tradeoffs y cita la fuente, pero no menciona razones para catalogar/refinar tácticas, por lo que no cubre todos los puntos clave."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "La respuesta es fiel al contexto y correcta sobre foco en un solo atributo y manejo de tradeoffs, responde claramente lo pedido con cita precisa, pero no menciona la noción de “decisión de diseño”/estímulo ni las razones para catalogar tácticas, cubriendo solo ~3 de 5 puntos clave."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "La respuesta es técnicamente sólida, cubre todos los puntos clave (metas medibles, crítica a asincronía total, contención DB y réplica/horarios, sobrecosto de abstracción, límites del escalado vertical y validación con pruebas realistas) y propone acciones concretas con riesgos y métricas."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Tácticas correctas y pertinentes (Strategy para reglas, Adapter para firmas, separación de dominios), con trade-offs y riesgos, pero la justificación de binding tardío es implícita y la mención de despliegue independiente en un monolito es imprecisa."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "La respuesta es teóricamente sólida y bien argumentada aunque sobregeneraliza al calificar el big bang como inviable, es muy accionable con pasos concretos y mitigaciones claras, pero no aborda explícitamente mover la ventana lejos de matrículas ni reconoce el big bang como la opción más barata, cubriendo parcialmente los puntos clave."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 0,
+  "justificacion": "Reconoce correctamente que el contexto no aporta la definición ni uso de la táctica y evita inventar, pero no ofrece contenido útil para la decisión y no cubre ninguno de los puntos clave solicitados."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde el concepto de viewtype de documentación arquitectónica con vistas de UI, no menciona los tres viewtypes ni su relación con estilos y vistas, por lo que es incorrecta, inaplicable y no cubre los puntos clave."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Reconoce correctamente CQRS/event sourcing para auditoría y lecturas, pero es genérica, no aborda consistencia eventual ni PII, y omite cuestionar la saga de notificaciones y cuantificar requisitos, por lo que queda incompleta y parcialmente desalineada."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 1,
+  "viabilidad": 3,
+  "alineacion": 0,
+  "justificacion": "Confunde ADD 3.0 con Architectural Decision Documentation, omite drivers e iteraciones; aunque da ejemplos aplicables de documentación, no cubre ningún punto clave solicitado."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 2,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Mezcla aciertos con errores conceptuales (atribuye a hexagonal bounded contexts y beneficios de disponibilidad/fault tolerance), pero ofrece un plan faseado muy accionable con costos/skills/rollback, y aunque cubre migración gradual y capacitación, omite el SPOF de base de datos/estateless y escenarios medibles para sucursales internacionales."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición teóricamente correcta con ejemplos claros y casos de uso, pero no menciona costos/compromisos ni vincula explícitamente la táctica de “intermediario”, por lo que cubre solo ~2/3 de los puntos clave."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Propone microservicios, CI/CD y feature toggles, que no son tácticas de modificabilidad apropiadas para localizar reglas ni aislar proveedores; es genérica y poco aplicable al objetivo de un solo módulo en <2 días, y no cubre los puntos clave salvo parcialmente el de trade-offs y el formato básico."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Confunde una condición clave (dice que se usa cuando no se puede particionar) y omite el objetivo de reducir latencia y el mecanismo completo; solo cubre parcialmente condiciones y trade-offs del contexto."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Definición y ejemplos correctos distinguen Factory Method y Abstract Factory, con casos de uso claros y ejemplos concretos, aunque no explicita costos o compromisos."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre tres tácticas plausibles y con trade-offs, pero falta una táctica clara de autenticación/autorizarción per-request (p. ej., RBAC/MFA) y se sobreafirma el bloqueo total con blacklist/rate limiting, por lo que solo cumple parcialmente los puntos clave (detección/alerta y trazabilidad sí están)."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Define correctamente la táctica y su foco en un único atributo, diferencia bien los tradeoffs frente a patrones y cita SAIP 4.5; responde directo a la pregunta, aunque sin mayor detalle adicional."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Respuesta genérica: propone clustering y replicación sin detallar mecanismos (heartbeat/timeout, failover) ni replicación síncrona, sobrepromete “sin pérdida de datos”, no referencia metas de 5 s/30 s y solo cubre parcialmente el SPOF de la BD; menciona trade-offs de costo/latencia de forma superficial."
+ }
+]

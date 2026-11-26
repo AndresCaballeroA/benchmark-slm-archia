@@ -1,0 +1,7 @@
+# corpus con derechos de autor: se reconstruye con arnes/extraer_corpus.py
+corpus/
+__pycache__/
+*.pyc
+.env
+.clave_openai
+*.zip

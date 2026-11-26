@@ -1,0 +1,198 @@
+[
+ {
+  "id_ciego": "X085",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas completas y ancladas al ASR (autenticación, auditoría, detección con alerta) con riesgos y trade-offs; omite autorización por recurso y sobreestima que tokens cortos frenen el credential stuffing."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Enumera las seis partes y la diferencia general/concreto con citas correctas, pero altera la cita (punto 6 como Response), atribuye al fragmento un error inexistente, no da ejemplo de medida y repite toda la respuesta."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en elementos y relaciones, pero casi todo es cita en bloque y no explica cómo apoya desempeño y confiabilidad ni reconoce que el contexto no lo detalla."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos (remoto, perezoso, protección, caché) con ejemplos breves; no menciona la misma interfaz, la táctica de intermediario, proxies inversos concretos ni costos."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Reconoce auditoría y escalado de lecturas y la sobreingeniería en perfil y configuración con piloto, pero avala la saga para notificaciones, omite la consistencia eventual del saldo y queda truncada sin [NEEDS]."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto no cubre la pregunta, pero queda truncada y no aporta nada sobre la táctica ni su contraste con otras redundancias."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define el escenario, sus seis partes, general frente a concreto y usos, con ejemplo cuantitativo; rotula como general un ejemplo con valores concretos y no explica el papel de la medida de respuesta."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Motor de reglas e interfaz estable localizan el cambio tributario con riesgos y trade-offs, pero mete el proveedor de firma en el motor de impuestos sin adaptador y la suite de regresión no es una táctica arquitectónica."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Contenido central correcto con seis partes, usos y ejemplo cuantitativo, pero añade relleno fuera de tema sobre documentación y rotula como general un ejemplo concreto."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Plan escalonado muy concreto con piloto, capacitación, Kubernetes gestionado y reversa, pero no aclara que hexagonal no aporta disponibilidad ni exige servicios sin estado y datos redundantes; escenarios medibles solo parciales."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre requisitos medibles, consulta del cajero síncrona, réplica o vistas para el reporte, costo de la abstracción, límites del servidor y pruebas de carga; al inicio elogia la asincronía para el cajero y mete mucho relleno ajeno."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 2,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Tácticas completas y concretas con trade-offs, pero afirma que el log de auditoría por sí solo bloquea accesos y garantiza el 100% de rechazo, un error conceptual importante."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Responde sobre el utility tree de ATAM en lugar de proponer tácticas de seguridad para el ASR; fuera de tema."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Fiel al fragmento citado sobre el propósito de reducir el tiempo de respuesta, pero omite la consolidación, las condiciones de efectividad y el trade-off de recursos."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Plan escalonado concreto con piloto, capacitación y reversa, pero no aclara que hexagonal no aporta disponibilidad ni la necesidad de servicios sin estado y datos redundantes; incluye relleno ajeno."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Critica big bang, falta de reversa, tecnología no probada y operación pospuesta con plan por fases muy concreto; considera positivo desplegar antes de matrículas y no reconoce que big bang es lo más barato."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define el escenario, sus seis partes, general frente a concreto y usos, con ejemplo cuantitativo; rotula como general un ejemplo con valores concretos y no explica el papel de la medida de respuesta."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Correcta como patrón creacional con casos de uso y ejemplos concretos, pero no distingue Factory Method de Abstract Factory ni menciona beneficios o costos."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Responde sobre la migración de un sistema de matrícula en lugar de explicar tácticas frente a patrones; fuera de tema."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 2,
+  "justificacion": "Afirma que la táctica reduce el consumo total de recursos, lo contrario del fragmento (reduce tiempo de respuesta a costa de más recursos); solo el mecanismo es correcto."
+ },
+ {
+  "id_ciego": "X105",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al fragmento y lo cita: sin tradeoffs dentro de la táctica y tradeoffs incorporados en el patrón; define la táctica de forma pobre y no da razones para catalogarlas."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Devuelve tácticas para un monolito de facturación en lugar de explicar qué es un viewtype; fuera de tema."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Motor de reglas e interfaz estable localizan el cambio tributario, pero riesgos y trade-offs vacíos, proveedor de firma metido en el motor sin adaptador y la suite de regresión no es táctica arquitectónica."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cita bien elementos y relaciones y reconoce que el contexto no detalla el análisis, pero el resumen contradice el fragmento al decir que los elementos son unidades de módulo y no procesos."
+ },
+ {
+  "id_ciego": "X109",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Motor de reglas e interfaz estable localizan el cambio tributario con riesgos y trade-offs, pero mete el proveedor de firma en el motor de impuestos sin adaptador y la suite de regresión no es una táctica arquitectónica."
+ },
+ {
+  "id_ciego": "X110",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Teoría sólida con fases, sistema viejo en solo lectura, piloto, apoyo externo y monitoreo previo, pero queda truncada en [VIABILITY] y considera positivo desplegar antes de matrículas."
+ },
+ {
+  "id_ciego": "X111",
+  "correccion": 2,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Plan concreto que limita event sourcing a movimientos, pero afirma que CQRS garantiza consistencia fuerte inmediata, avala la saga con notificaciones y propone revertir movimientos si falla la notificación."
+ },
+ {
+  "id_ciego": "X112",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Plan escalonado muy concreto con piloto, capacitación, Kubernetes gestionado y reversa, pero no aclara que hexagonal no aporta disponibilidad ni exige servicios sin estado y datos redundantes; escenarios medibles solo parciales."
+ }
+]

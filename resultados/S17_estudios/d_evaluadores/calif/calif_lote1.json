@@ -1,0 +1,198 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Lista las seis partes y distingue escenario general y concreto citando SAIP, pero cita mal el punto 6 como Response e inventa una repetición en la fuente; la medida de respuesta no trae ejemplo y la respuesta sale duplicada."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición, seis partes, escenarios general y concreto y usos correctos, pero la respuesta queda cortada: no hay ejemplo ni se explica la medida de respuesta con valores."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define el proxy como intermediario y nombra usos de acceso, remoto, lazy y caché con ejemplos breves; no menciona la misma interfaz, la táctica de intermediario ni ningún costo."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Autenticación con tokens cortos y auditoría con detección en flujo, con riesgos y compromisos concretos; queda truncada con solo dos tácticas, sin autorización y afirma sin base que los tokens cortos frenan el credential stuffing."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el viewtype y caracteriza módulos, C&C y asignación; no explica la relación viewtype, estilo y vista ni da estilos de ejemplo por viewtype."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre requisito vago con escenarios medibles, asincronía limitada y consulta del cajero síncrona, réplica para el reporte, sobrecosto de la abstracción, límites del servidor mayor y pruebas de carga; algún aspecto positivo sobre la cola es discutible."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Responde otra pregunta (enfoques de migración del punto de vista operacional); no trata qué es un proxy."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y casos de uso correctos con ejemplos concretos; no distingue Factory Method de Abstract Factory ni menciona beneficios o compromisos."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el viewtype y caracteriza módulos, C&C y asignación; no explica la relación viewtype, estilo y vista ni da estilos de ejemplo por viewtype."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Responde con tácticas de seguridad de otro caso; no trata el utility tree."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Explica bien que los tradeoffs vienen incorporados en el patrón y no en la táctica, pero la definición de táctica es pobre y agrega un párrafo sobre arquitectura y ADR que el contexto no sostiene."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Nombra y describe fielmente big bang, ejecución paralela y migración por etapas citando SSA, pero omite el compromiso riesgo contra costo que estaba en el contexto y era la mitad de la pregunta."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Evaluación sólida de complejidad, habilidades, piloto incremental, idempotencia y retroceso, pero valida con 5000 usuarios cuando la carga es de 10000 y mete párrafos genéricos sobre documentación y ADR ajenos a la pregunta."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Plantea migración por etapas, capacitación, costo y retroceso, pero confunde hexagonal con partir en bounded contexts o microservicios, no aclara que la disponibilidad depende de instancias sin estado y datos redundantes, no pide escenarios medibles y queda truncada."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre definición, seis partes, general y concreto, usos y ejemplo de disponibilidad con medidas cuantitativas; llama general a un escenario que en realidad es concreto."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Responde sobre el estilo de despliegue de otro caso; no evalúa la propuesta de CQRS, event sourcing y saga."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas completas con detección menor a 5 s, failover y replicación síncrona de PostgreSQL con sus compromisos de latencia; la tercera táctica de reproducir el WAL tras un circuit breaker es confusa."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Partes, usos y ejemplo cuantitativo correctos, pero invierte las definiciones: llama general al escenario específico del sistema y concreto al independiente."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre requisito vago con escenarios medibles, asincronía limitada y consulta del cajero síncrona, réplica para el reporte, sobrecosto de la abstracción, límites del servidor mayor y pruebas de carga; algún aspecto positivo sobre la cola es discutible."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Tres tácticas de autenticación, auditoría y detección con alerta en menos de 1 minuto, pero sin riesgos ni compromisos declarados, sin autorización y con la afirmación dudosa sobre credential stuffing."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Sugerencias concretas y útiles, pero los aspectos negativos están vacíos y los positivos avalan la cola para el cajero y la capa genérica, contradiciendo las propias sugerencias; no advierte el sobrecosto de la abstracción."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Elementos y relaciones del estilo de despliegue fieles al contexto y bien citados; reconoce correctamente que los fragmentos no explican cómo apoya el análisis de desempeño y confiabilidad."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Sin contexto recuperado, reconoce que no puede responder y no inventa citas, pero no aporta nada sobre la redundancia activa."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Evaluación sólida de complejidad operativa, habilidades, diagnóstico previo, piloto incremental, idempotencia y retroceso; valida con 5000 usuarios cuando la carga es de 10000 y no explicita que la asincronía no reduce la carga."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Estructura completa con detección y failover, pero la táctica de base de datos usa replicación asíncrona y aun así afirma que no se pierden transacciones confirmadas, un error conceptual central."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el viewtype y caracteriza módulos, C&C y asignación; no explica la relación viewtype, estilo y vista ni da estilos de ejemplo por viewtype."
+ },
+ {
+  "id_ciego": "X027",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Pool de conexiones bien justificado y PostgreSQL respetado con compromisos, pero el escritor único es un cuello de botella para 10000 usuarios y el esquema mínimo no es una táctica arquitectónica; no hay escalado horizontal."
+ },
+ {
+  "id_ciego": "X028",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Evaluación sólida de complejidad operativa, habilidades, diagnóstico previo, piloto incremental, idempotencia y retroceso; valida con 5000 usuarios cuando la carga es de 10000 y no explicita que la asincronía no reduce la carga."
+ }
+]

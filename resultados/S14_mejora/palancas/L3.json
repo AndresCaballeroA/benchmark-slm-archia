@@ -1,0 +1,1 @@
+{"nombre": "L3", "descripcion": "vigente_v1 + prompt de sistema por tarea (prompts_s14.py)", "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json", "rag_tareas": ["T1"], "prompt_t2": "l2", "sistema_por_tarea": true}

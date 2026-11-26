@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X109",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce que el contexto no cubre Saga sin atribuir ni inventar citas; correcta pero mínima, sin explicación general marcada como tal."
+ },
+ {
+  "id_ciego": "X110",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Tres tácticas con rango coherente; cubre persistencia local, reintentos y versiones, pero no declara compromisos y sugiere detectar conflictos al editar sin conexión."
+ },
+ {
+  "id_ciego": "X111",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Concluye bien que el monolito modular es sólido, pero lo confunde con DDD, propone Pact, contenedores separados y transacciones distribuidas dentro del monolito y no plantea reglas de dependencias."
+ },
+ {
+  "id_ciego": "X112",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Tácticas sólidas con riesgos y compromisos explícitos, pero el rango 2 tiene menor probabilidad que el 3 y ofrece last writer wins como posible resolución."
+ },
+ {
+  "id_ciego": "X113",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Cita bien la definición del fragmento, pero divaga sobre la autoría de Rozanski y Woods, concluye que el material no cubre la pregunta y queda truncada."
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Fiel al fragmento y citada; cubre grupos, incidentes, proveedores, escalamiento y enfoque estratégico, sin mencionar la notación de texto y tablas."
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada; explica responsiveness, turnaround y el compromiso con el ejemplo del libro, pero no define explícitamente el throughput."
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Identifica el punto único de falla y propone dos VM con failover y piloto, pero afirma que los respaldos nocturnos sostienen la disponibilidad y no fija una meta medible ni RPO."
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Diagnóstico correcto del acoplamiento por esquema compartido y propiedad de datos, con alternativas y piloto concretos; poca ponderación del tamaño del equipo frente al costo de separar."
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Detecta el punto único de falla y propone alta disponibilidad y piloto, pero confunde datos del caso, dice que los respaldos aseguran consistencia y sugiere microservicios y bases por clínica."
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Ataca la consulta por movimiento con procesamiento por conjuntos y declara compromisos, pero la instantánea no aísla recursos de la banca móvil y la caché con TTL es débil y confusa."
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas de observabilidad correctas y con rango coherente; cubre detección en 5 minutos, localización por trazas y compromisos concretos."
+ },
+ {
+  "id_ciego": "X121",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición y usos correctos y TLCD con usuarios, sistemas externos y misión; omite la clave de notación y las funciones, admite estructura interna opcional y el ejemplo es genérico."
+ },
+ {
+  "id_ciego": "X122",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Resume bien el ejemplo de la universidad y la consistencia transaccional con cita, pero omite la pérdida de datos y las estrategias de recuperar o revertir."
+ },
+ {
+  "id_ciego": "X123",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas adecuadas con compromisos (lotes con caché, réplica de lectura, paralelismo); exagera el escalamiento lineal y no acota el paralelismo frente a la carga en línea."
+ },
+ {
+  "id_ciego": "X124",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Muy fiel al contexto con citas y resumen claro; omite el papel de los mutex y atribuye a p.21 un pasaje que está en p.20."
+ },
+ {
+  "id_ciego": "X125",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Atribuye a Kruchten y RUP y describe las vistas, pero habla de cuatro vistas principales al listar cinco, no explica la validación por escenarios ni da un ejemplo concreto."
+ },
+ {
+  "id_ciego": "X126",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición correcta pero muy escueta; no trata interacciones indirectas, el equilibrio de qué revelar ni los interesados, y el ejemplo es solo una lista de mecanismos."
+ },
+ {
+  "id_ciego": "X127",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre beneficios de gRPC, gRPC-Web con proxy, medir antes de decidir, gRPC solo interno y migración con reversa; algunas frases confusas y sugerencias raras como WebAssembly."
+ },
+ {
+  "id_ciego": "X128",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Rango invertido frente a las probabilidades, no ataca la consulta por movimiento, la cola con reintentos no mejora el desempeño y afirma sin sustento que el paralelismo no afecta la banca móvil."
+ },
+ {
+  "id_ciego": "X129",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada: define el modelo por nodo, la notación tabular y el problema de dependencias vagas con su consecuencia; repetitiva, y el ejemplo del servidor primario no está en el contexto."
+ },
+ {
+  "id_ciego": "X130",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Reemplaza LIKE por índice de texto completo y suma réplicas y caché con compromisos y rango coherente; supone MySQL sin base y no trata explícitamente la frescura de 10 minutos."
+ },
+ {
+  "id_ciego": "X131",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada: inconsistencia, estrategias de recuperar o revertir y ejemplo completo de la universidad; omite la pérdida de datos por transacciones activas."
+ },
+ {
+  "id_ciego": "X132",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Detecta la carga repetida de 300 MB, límites serverless y latencia a la base local, con piloto, alternativas y reversa; no advierte la saturación de la base local ni pregunta qué falla con las 3 horas."
+ },
+ {
+  "id_ciego": "X133",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y citada; cubre las tres definiciones y el compromiso con ejemplo, pero lee mal el ejemplo al decir que duplicar usuarios duplica el tiempo y llama inversa la relación."
+ },
+ {
+  "id_ciego": "X134",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Identifica el antipatrón de base compartida y propone propiedad de datos, APIs y eventos con ruta incremental y reversa; habla de transacciones distribuidas en una base compartida y no pondera el tamaño del equipo."
+ },
+ {
+  "id_ciego": "X135",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define el modelo y el problema de dependencias vagas con citas, pero omite la notación de texto y tablas y redacta mal el ejemplo de la biblioteca de versión incorrecta."
+ }
+]

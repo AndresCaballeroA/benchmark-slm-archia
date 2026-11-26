@@ -1,0 +1,56 @@
+{
+  "id_corrida": "granite_rec-r2",
+  "config": {
+    "modelo": "granite4.2:8b-q4_K_M",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/test_final/contextos_L1_test.json",
+    "rag_tareas": [
+      "T1"
+    ],
+    "posproceso_archia_t3": true,
+    "refuerzo_formato": true,
+    "registrar_validacion": true,
+    "instr_ctx_tareas": {
+      "T1": "general"
+    },
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+      "T4"
+    ],
+    "dos_pasos": [],
+    "fewshot": "",
+    "contextos_ref": "",
+    "rag_ref_tareas": [],
+    "post_rangos": false,
+    "cove": [],
+    "cove_config_l1": "",
+    "bon": [],
+    "bon_n": 4,
+    "bon_temperatura": 0.7,
+    "bon_top_p": 0.8,
+    "bon_selector": "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "max_tokens": 2048,
+    "modo_formato": "descrito",
+    "extra_cuerpo": {
+      "reasoning_effort": "none"
+    },
+    "extra_cuerpo_clasificador": {
+      "reasoning_effort": "none"
+    },
+    "nombre": "granite_rec",
+    "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+    "nota_test": "misma configuración que en el dev; solo cambia la ruta de los contextos (L1 sobre las preguntas del test)"
+  },
+  "casos": "/home/jovyan/paquete_S10/benchmark-slm/conjunto_evaluacion/casos_sin_T5.jsonl",
+  "casos_sha256": "3aa6c39be3a4aa8476c5bf8ba2ac0a000879e2a88810efa1d55a36f71d85a073",
+  "modo_formato": "descrito",
+  "retro": true,
+  "num_ctx": 8192,
+  "temperatura": 0,
+  "semilla": 42,
+  "reintentos": 1,
+  "hash_codigo": {
+    "prompts.py": "5faa5d1b24c98943",
+    "correr_s14.py": "1b58b8165f7a0d1a",
+    "prompts_s14.py": "31d1f7cd53a06dbe"
+  }
+}

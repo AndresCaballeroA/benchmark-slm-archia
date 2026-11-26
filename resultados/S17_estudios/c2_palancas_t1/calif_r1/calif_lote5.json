@@ -1,0 +1,212 @@
+[
+  {
+    "id_ciego": "X121",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define bien la relación is-part-of, sus reglas, la visibilidad y los criterios con el ejemplo A-7E; cubre pocos usos y no explicita el límite para el análisis de impacto."
+  },
+  {
+    "id_ciego": "X122",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición y ADL con rasgos distintivos correctos, pero omite los límites que pide la pregunta y no da un ejemplo concreto de uso."
+  },
+  {
+    "id_ciego": "X123",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Completa y concreta, con criterios de uso, compromisos y ejemplo detallado; ligera imprecisión al sugerir no usarlo cuando las reglas de negocio son compartidas."
+  },
+  {
+    "id_ciego": "X124",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Atribución y propósito correctos, incluye concurrencia y bloqueos, pero no describe los elementos de la notación (inicio, fin, responsabilidades, stubs) y el ejemplo es genérico."
+  },
+  {
+    "id_ciego": "X125",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Correcta en elementos, relaciones y uso con gestión de configuración, pero breve, sin propiedades ni correspondencia con la vista de módulos, ejemplo mínimo y respondida en inglés."
+  },
+  {
+    "id_ciego": "X126",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien el alcance y lo que agrega el TLCD, pero omite la clave y la ausencia de información temporal, y el ejemplo es genérico."
+  },
+  {
+    "id_ciego": "X127",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre alcance, interacciones, ausencia de detalle interno y temporal, y el contenido del TLCD con clave; falta mencionar las funciones del sistema y un ejemplo de dominio concreto."
+  },
+  {
+    "id_ciego": "X128",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre definición, relaciones, uso, propiedades y un ejemplo con convención de nombres; algunas traducciones imprecisas como habilidades requeridas."
+  },
+  {
+    "id_ciego": "X129",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Elementos, restricciones y ejemplo Unix correctos y precisos; no menciona ningún compromiso o caso en que el estilo no convenga."
+  },
+  {
+    "id_ciego": "X130",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Separación de modelos, cuándo aplicarlo y ejemplos concretos correctos; no menciona la consistencia eventual y atribuye auditabilidad a CQRS, más propia de event sourcing."
+  },
+  {
+    "id_ciego": "X131",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Correcta pero muy escueta: no explica el plano de control, no menciona compromisos ni diferencia con API gateway, sin escenario concreto y en inglés."
+  },
+  {
+    "id_ciego": "X132",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición y criterios de aplicación sólidos con ejemplos concretos y modelos de lectura asíncronos; no trata la consistencia eventual como compromiso."
+  },
+  {
+    "id_ciego": "X133",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Nombra cuatro vistas pero no identifica la quinta como escenarios ni su papel de validación, no menciona RUP y no da ejemplo concreto."
+  },
+  {
+    "id_ciego": "X134",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Muy completa con COTS, herramientas, estructura de equipos espejo de módulos y ejemplo con compromisos; la razón de por qué es arquitectónico queda implícita y el ejemplo tiene una inconsistencia de tamaño."
+  },
+  {
+    "id_ciego": "X135",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Definición, ADL distintivos y límite de completitud correctos, pero beneficios apenas esbozados y los ejemplos son solo una lista de nombres."
+  },
+  {
+    "id_ciego": "X136",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Explica bien las dos estrategias y cuándo usar cada una; la cita de la clave mezcla las dos convenciones y el ejemplo es abstracto con A, B y C."
+  },
+  {
+    "id_ciego": "X137",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Atribuye a Kruchten y RUP, explica cada vista con ejemplo hospitalario; confunde el conteo de cuatro vistas y no menciona el papel de validación de los escenarios."
+  },
+  {
+    "id_ciego": "X138",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Mecanismo sidecar, funciones y ejemplo concreto correctos, pero sin plano de control, sin compromisos ni distinción con API gateway, y respondida en inglés."
+  },
+  {
+    "id_ciego": "X139",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición, cuándo usarlo y ejemplos concretos correctos; no explica la fachada o proxy de enrutamiento ni menciona compromisos."
+  },
+  {
+    "id_ciego": "X140",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición y ejemplo correctos pero breves; no explica la agregación ni que la lógica de negocio queda en servicios compartidos y no da compromisos."
+  },
+  {
+    "id_ciego": "X141",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Componentes, conector, asimetría y análisis bien explicados; omite el contraste con peer-to-peer que pide la pregunta."
+  },
+  {
+    "id_ciego": "X142",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Correcta en asignación, COTS, herramientas y cartas de equipo, pero no explica que la estructura de equipos refleja la de módulos ni por qué es arquitectónica."
+  },
+  {
+    "id_ciego": "X143",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Atribución, RUP y las cinco vistas con su preocupación correctas, pero confunde el papel del +1, no da ejemplo concreto ni relación con viewtypes, y responde en inglés."
+  },
+  {
+    "id_ciego": "X144",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Estados, transiciones, uso y ejemplo con fallback correctos y concretos; no menciona compromisos como el ajuste de umbrales ni otros mecanismos complementarios."
+  },
+  {
+    "id_ciego": "X145",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Ejemplo y compromisos concretos, pero lo plantea como puntuación de cambios, no lo relaciona con Ford, Parsons y Kua, omite las dimensiones y el ejemplo de índices es confuso."
+  },
+  {
+    "id_ciego": "X146",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición de Harel y extensiones correctas, pero no lo ubica frente a notaciones de trazas, no da limitaciones y cita una referencia dudosa en el ejemplo."
+  },
+  {
+    "id_ciego": "X147",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Enumera bien las siete reglas, pero explica poco por qué importan y omite la ambigüedad y la actualización en puntos planificados."
+  },
+  {
+    "id_ciego": "X148",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición incremental con enrutamiento y ejemplos concretos, pero sin compromisos, contraste débil con big bang y respondida en inglés."
+  },
+  {
+    "id_ciego": "X149",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "La lista de reglas es correcta, pero las explicaciones y ejemplos están desfasados respecto a la numeración, por lo que la ambigüedad queda mal explicada."
+  },
+  {
+    "id_ciego": "X150",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición, interacciones directas e indirectas, tiempo de respuesta y equilibrio de lo que se expone correctos; sin ejemplo concreto de interfaz documentada y en inglés."
+  }
+]

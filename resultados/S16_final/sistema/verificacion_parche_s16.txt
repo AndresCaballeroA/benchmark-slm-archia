@@ -1,0 +1,3 @@
+Verificación del parche S16_EXTRA_BODY (22 nov 2026, sin red): payload que arma langchain-openai 1.6 en la copia ~/archia_s14
+{'model': 'granite4.2:8b-q4_K_M', 'extra_body': {'max_tokens': 2048, 'reasoning_effort': 'none'}, 'max_completion_tokens': 2048}
+El SDK de OpenAI mezcla extra_body en el cuerpo JSON: llegan max_tokens 2048 y reasoning_effort none al /v1 de Ollama.

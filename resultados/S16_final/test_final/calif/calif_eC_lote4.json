@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X079",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y uso para volver verificables los atributos, pero no enumera las seis partes (falta la fuente), apenas insinúa general frente a concreto y el ejemplo no tiene medida cuantitativa."
+ },
+ {
+  "id_ciego": "X080",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al fragmento de SAIP sobre tradeoffs y lo cita, aunque traduce mal la definición como diseño técnico, no la presenta como decisión que controla la respuesta y omite las razones para catalogar tácticas."
+ },
+ {
+  "id_ciego": "X081",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en elementos y relaciones, incluidas las tres relaciones dinámicas, y reconoce que los fragmentos no explican cómo apoya desempeño y confiabilidad; por eso no cubre esos dos puntos clave y abusa de la cita textual."
+ },
+ {
+  "id_ciego": "X082",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas válidas y concretas (cola durable, pooling con PgBouncer y partición, servicio sin estado con caché) ligadas a 200 ms y 10.000 usuarios, con riesgos explícitos; el ACK previo a la persistencia de facturas es discutible aunque lo declara."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Pide métricas, mantiene síncrona la consulta del cajero, propone réplica para el reporte y pruebas de carga, pero elogia la capa de abstracción, habla de deadlocks por lecturas en PostgreSQL y hay contradicciones entre las tres partes."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Buena atención a habilidades, costo, Kubernetes administrado, Strangler y reversa, pero confunde hexagonal con microservicios desplegables, no aclara que la disponibilidad exige instancias sin estado y datos redundantes y no pide escenarios medibles."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Incluye pooling, asíncrono y réplicas de lectura, pero el rank no es coherente con las probabilidades, llama sharding a las réplicas, prioriza lecturas en un caso de escritura intensa y apenas aborda el presupuesto."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Critica bien el big bang, la falta de reversa, la tecnología nueva y posponer la operación con pasos y hitos concretos, pero no reconoce que el big bang es lo más barato y llega a presentar como positivo desplegar antes de matrículas."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define el árbol con atributos y refinamientos y menciona priorizar por importancia y dificultad, pero no lo ubica en ATAM, omite la raíz y los escenarios hoja, y el ejemplo no tiene ninguna rama con escenario medible."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al fragmento de SAIP: técnica de diseño, foco en un solo atributo y tradeoffs incorporados en los patrones, con cita correcta, pero no define la táctica como decisión que controla la respuesta ni da razones para catalogarlas."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Respuesta fiel y bien citada sobre el manejo de tradeoffs en tácticas frente a patrones, pero la definición de táctica es parcial y no menciona ninguna razón para catalogarlas ni su refinamiento."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre todos los puntos: requisitos medibles, cajero síncrono, contención con el reporte y réplica, sobrecarga de la abstracción, límites del servidor mayor y piloto con carga simulada; pequeñas incoherencias entre aspectos positivos y umbrales."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Strategy para localizar impuestos en un módulo y adaptador para proveedores de firma, todo de modificabilidad y con trade-offs, pero usa patrones y DDD como tácticas con categorías que no son atributos y no justifica cuándo compensa el binding tardío."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala riesgos del big bang, ventana insuficiente para 2 TB, reversa con sistema viejo en solo lectura, capacitación y observabilidad previa, pero no reconoce el menor costo del big bang, no pide mover la ventana y sobrevalora la BD distribuida."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce con honestidad que el contexto no define la redundancia activa y no inventa citas, aunque atribuye la entrada del índice al fragmento equivocado; no aporta ninguno de los puntos sustantivos."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Confunde viewtype con un tipo de vista de interfaz de usuario; no tiene relación con los viewtypes de módulos, componentes y conectores y asignación."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Reconoce auditoría y escalado de lecturas y la complejidad para cuatro personas, pero elogia la saga para notificaciones, no trata la consistencia eventual de saldos, no pide cuantificar requisitos y sugiere microservicios a un equipo pequeño."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Interpreta ADD 3.0 como documentación de decisiones arquitectónicas (ADR); no describe Attribute Driven Design ni sus drivers ni su ciclo de iteración."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Plan muy concreto con piloto, Kubernetes administrado, capacitación, costos, escenarios medibles de failover y reversa, pero asocia hexagonal con contextos acotados y microservicios y no advierte que la disponibilidad exige instancias sin estado y datos redundantes."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos (protección, remoto, perezoso, caché) con ejemplos, pero no relaciona el proxy con la táctica de usar un intermediario, no menciona proxies inversos o gateways y no señala costos."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Propone microservicios, CI/CD y feature toggles, que no son tácticas de modificabilidad adecuadas para localizar el cambio en un módulo; falta el aislamiento del proveedor de firma tras una interfaz y el rank no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Invierte el sentido del fragmento al decir que se usa cuando el proceso no puede dividirse, no explica el objetivo de reducir el tiempo de respuesta ni el mecanismo; solo rescata condiciones de consolidación y recursos libres."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Correcta como patrón creacional que desacopla al cliente de las clases concretas, con ejemplos de conexiones, widgets y notificaciones, pero mezcla Factory Method y Abstract Factory sin distinguirlos y no menciona trade-offs."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Cubre trazabilidad con auditoría, detección y rate limiting con trade-offs, pero la prevención descansa en una lista negra de tokens que no garantiza el 100 % y falta autenticación fuerte y autorización por recurso."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada: foco en un solo atributo, tradeoffs controlados por el diseñador frente a incorporados en los patrones, y la razón de adaptar o aumentar patrones; la definición como decisión que controla la respuesta queda parcial."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Incluye clúster de aplicación, replicación de PostgreSQL y monitoreo, pero no exige replicación síncrona para no perder commits, la detección no se concreta en heartbeat o timeout y el rank no es coherente con las probabilidades."
+ }
+]

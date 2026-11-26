@@ -1,0 +1,35 @@
+diff -r -x __pycache__ /home/jovyan/paquete_S10/ArchIA-main/back/build_vectorstore.py /home/jovyan/archia_optima/back/build_vectorstore.py
+30a31
+> # OPTIMA (benchmark SLM): 6 PDF con titulos correctos; el original indexaba 2 y titulaba mal el de Clements
+31a33,40
+>     "Software Architecture in Practice, 3a ed. (extracto)": ["Software Architecture in practice.pdf"],
+>     "Documenting Software Architectures (Clements et al., borrador 2001)": ["Software architectures evaluation.pdf"],
+>     "Software Systems Architecture, cap. 18": ["Software Systems Architecture cap18.pdf"],
+>     "Software Systems Architecture, cap. 20": ["Software Systems Architecture cap20.pdf"],
+>     "Software Systems Architecture, cap. 21": ["Software Systems Architecture cap21.pdf"],
+>     "Software Systems Architecture, cap. 25": ["Software Systems Architecture cap25pdf.pdf"],
+> }
+> ALLOWED_BOOKS_ORIGINAL: Dict[str, List[str]] = {
+122,127c131
+<     vectordb = Chroma.from_documents(
+<     documents=chunks,
+<     embedding=emb,
+<     persist_directory=str(PERSIST_DIR),
+<     collection_name=COLLECTION_NAME,
+< )
+---
+>     # OPTIMA: una sola ingesta (el original llamaba dos veces a from_documents y duplicaba cada fragmento)
+diff -r -x __pycache__ /home/jovyan/paquete_S10/ArchIA-main/back/src/graph.py /home/jovyan/archia_optima/back/src/graph.py
+1013c1013
+<     # preview solo 2 y cada uno 400 chars
+---
+>     # OPTIMA: preview 2 y cada uno 2000 chars (original: 400)
+1017c1017
+<         snip = (snip[:400] + "…") if len(snip) > 400 else snip
+---
+>         snip = (snip[:2000] + "…") if len(snip) > 2000 else snip
+diff -r -x __pycache__ /home/jovyan/paquete_S10/ArchIA-main/back/src/services/llm_factory.py /home/jovyan/archia_optima/back/src/services/llm_factory.py
+135c135
+<             max_tokens=max_tokens,
+---
+>             max_tokens=max_tokens if max_tokens is not None else 2048,  # OPTIMA: tope de salida (original: sin tope)

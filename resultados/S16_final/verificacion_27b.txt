@@ -1,0 +1,35 @@
+# Verificación del 27B (2026-11-22T20:21:33Z)
+--- ollama list
+NAME                          ID              SIZE      MODIFIED       
+qwen3.8:27b-q4_K_M            25b843619e94    17 GB     11 seconds ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    4 weeks ago       
+nomic-embed-text:latest       0a109f422b47    274 MB    6 weeks ago       
+--- /api/show (digest, parámetros, cuantización, contexto del modelo)
+{
+ "details": {
+  "parent_model": "",
+  "format": "gguf",
+  "family": "qwen35",
+  "families": [
+   "qwen35"
+  ],
+  "parameter_size": "27.3B",
+  "quantization_level": "Q4_K_M"
+ },
+ "general.parameter_count": 27320697856,
+ "context_length": {
+  "qwen35.context_length": 262144
+ },
+ "license_primera_linea": [
+  ""
+ ],
+ "modified_at": "2026-11-22T20:21:22.411559531Z"
+}
+--- digest en ollama list
+qwen3.8:27b-q4_K_M            25b843619e94    17 GB     11 seconds ago    
+--- ollama ps tras carga de prueba (CTX 8192)
+NAME                  ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen3.8:27b-q4_K_M    25b843619e94    16 GB    100% GPU     8192       llamacpp    4 minutes from now    
+--- nvidia-smi
+memory.used [MiB], memory.total [MiB]
+17551 MiB, 24576 MiB

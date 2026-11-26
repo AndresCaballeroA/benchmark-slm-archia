@@ -1,0 +1,223 @@
+diff -ruN -x __pycache__ -x '*.pyc' archia_optima/back/src/graph.py archia_s14/back/src/graph.py
+--- archia_optima/back/src/graph.py	2026-10-23 12:53:24.420088011 +0000
++++ archia_s14/back/src/graph.py	2026-11-06 04:35:25.270246877 +0000
+@@ -967,7 +967,8 @@
+ def LLM(prompt: str) -> dict:
+     """Researcher centrado en ADD/ADD 3.0.
+     Devuelve un dict con [definition, useCases, examples] según investigatorSchema."""
+-    return llm.with_structured_output(investigatorSchema).invoke(prompt)
++    x = _s14_mensajes("investigator_LLM", "T1", prompt)
++    return _s14_bon("T1", lambda m: m.with_structured_output(investigatorSchema).invoke(x), x)
+ 
+ @tool
+ def LLMWithImages(image_path: str) -> str:
+@@ -988,6 +989,14 @@
+     """Responde con documentos locales (RAG) sobre tácticas/ADD/performance.
+     Devuelve síntesis breve seguida de un bloque SOURCES para la UI."""
+     q = (prompt or "").strip()
++    if os.getenv("S14_RAG_URL"):
++        # S14 (L1 + L2): una consulta, k paginas completas con encabezado [libro p.N | ...] y umbral tau; la instruccion
++        # de L2 (usar solo lo que respalde el contexto, citar la etiqueta, declarar el limite) viaja con el contexto.
++        docs = retriever.invoke(q)
++        ctx = "\n\n".join(d.page_content for d in docs) if docs else "(no relevant passage was retrieved)"
++        src_lines = [_clip_text(f"- {d.metadata.get('title')} (p.{d.metadata.get('page')}) — {d.metadata.get('source_path')}", 60)
++                     for d in docs]
++        return f"{S14_INSTR_CTX}\n\nRetrieved context:\n{ctx}\n\nSOURCES:\n" + "\n".join(src_lines)
+     synonyms = []
+     if re.search(r"\badd\b", q, re.I):
+         synonyms += ["Attribute-Driven Design", "ADD 3.0",
+@@ -1029,6 +1038,91 @@
+ 
+     return "\n\n".join(preview) + "\n\nSOURCES:\n" + "\n".join(src_lines)
+ 
++# ===== S14: prompts de la pila (palancas por variables de entorno; sin variables, ArchIA queda igual) =====
++S14_INSTR_CTX = ("Context from the course material (software architecture books) is given below. Use only what the "
++                 "context supports for claims about the books, and cite each passage you use with the label in brackets "
++                 "at the start of its header. If no passage was retrieved, or the passages do not cover the question, say "
++                 "explicitly that the course material does not cover it and do not cite anything. You may add general "
++                 "knowledge only when it is clearly correct, and never attribute it to the books.")
++S14 = {}
++if os.getenv("S14_PROMPTS"):
++    with open(os.environ["S14_PROMPTS"], encoding="utf-8") as _fh:
++        S14 = json.load(_fh)  # {"sistema": {"T4": ...}, "fewshot": {"T4:theory_tool": [[u, a]], ...}}
++
++
++S14_INSTR_REF = ("Reference passages from the course material (software architecture books) are given below. Use them "
++                 "when they are relevant to the case, to choose and justify your answer, and cite the label in brackets of "
++                 "each passage you use. If a passage is not relevant, ignore it and rely on sound software architecture "
++                 "knowledge; never attribute to the books something the passages do not say.")
++S14_REESCRIBIR = ("Rewrite the following software architecture case as ONE short English search query (at most 20 words) "
++                  "for a software architecture textbook. Name the main quality attribute(s) and the architectural tactics, "
++                  "patterns or concepts that the case is about. Output only the query.\n\nCase:\n{q}")
++_S14_REF_CACHE = {}
++
++
++def _s14_referencia(caso: str) -> str:
++    """L2b: el modelo reescribe el caso como consulta de libro y se recuperan 3 paginas SIN umbral (una vez por caso)."""
++    if caso not in _S14_REF_CACHE:
++        try:
++            q = llm.invoke([SystemMessage(content="You write search queries. You never answer the case and never output JSON."),
++                            HumanMessage(content=S14_REESCRIBIR.format(q=caso))]).content.strip().strip('"').splitlines()[0][:300]
++            docs = retriever.buscar(q, k=3, tau=None)
++            _S14_REF_CACHE[caso] = f"{S14_INSTR_REF}\n\nReference passages:\n" + "\n\n".join(d.page_content for d in docs) + "\n\n---\n\n"
++        except Exception as e:
++            log.warning("S14 L2b: sin referencia (%s)", e)
++            _S14_REF_CACHE[caso] = ""
++    return _S14_REF_CACHE[caso]
++
++
++S14_BON_N = int(os.getenv("S14_BON_N", "0") or 0)
++S14_BON_TAREAS = set(filter(None, os.getenv("S14_BON_TAREAS", "").split(",")))
++_S14_MUESTRAS = ([get_chat_model(temperature=float(os.getenv("S14_BON_TEMP", "0.7")), top_p=float(os.getenv("S14_BON_TOP_P", "0.8")),
++                                 seed=42 + i) for i in range(1, S14_BON_N)] if S14_BON_N > 1 else [])
++_S14_ROL = {"system": "system", "human": "user", "ai": "assistant"}
++
++
++def _s14_bon(tarea: str, fn, entrada):
++    """L7: Best-of-N. Candidato 0 = el llm global (temperatura 0); los demas, muestras con temperatura 0.7, top_p 0.8 y
++    semillas 43, 44, ...; elige el selector abierto (Skywork-Reward-V2-Qwen3-1.7B) del servicio local de S14."""
++    if tarea not in S14_BON_TAREAS or not _S14_MUESTRAS:
++        return fn(llm)
++    cands = []
++    for m in [llm] + _S14_MUESTRAS:
++        try:
++            r = fn(m)
++            if r:
++                cands.append(r)
++        except Exception as e:
++            log.warning("S14 L7: candidato fallido (%s)", e)
++    if len(cands) <= 1:
++        return cands[0] if cands else fn(llm)
++    msgs = entrada if isinstance(entrada, list) else [HumanMessage(content=str(entrada))]
++    conv = [{"role": _S14_ROL.get(getattr(x, "type", "human"), "user"), "content": x.content} for x in msgs]
++    textos = [c if isinstance(c, str) else (c.content if hasattr(c, "content") else json.dumps(c, ensure_ascii=False))
++              for c in cands]
++    try:
++        r = requests.post(os.environ["S14_RAG_URL"] + "/puntuar", json={"mensajes": conv, "respuestas": textos}, timeout=300)
++        p = r.json()["puntajes"]
++        return cands[max(range(len(cands)), key=lambda i: p[i])]
++    except Exception as e:
++        log.warning("S14 L7: selector no disponible (%s)", e)
++        return cands[0]
++
++
++def _s14_mensajes(etiqueta: str, tarea: str, user: str, caso: str = ""):
++    """L3 (prompt de sistema por tarea), L4 (ejemplos del dev) y L2b (referencia) alrededor del mensaje de ArchIA."""
++    sis = (S14.get("sistema") or {}).get(tarea)
++    fs = (S14.get("fewshot") or {}).get(f"{tarea}:{etiqueta}") or (S14.get("fewshot") or {}).get(tarea) or []
++    if tarea in (S14.get("referencia") or []) and caso and hasattr(retriever, "buscar"):
++        user = _s14_referencia(caso) + user
++    if not sis and not fs:
++        return user
++    msgs = [SystemMessage(content=sis)] if sis else []
++    for u, a in fs:
++        msgs += [HumanMessage(content=u), AIMessage(content=a)]
++    return msgs + [HumanMessage(content=user)]
++
++
+ # ===== Evaluator tools =====
+ EVAL_THEORY_PREFIX = (
+     "You are assessing the theoretical correctness of a proposed software architecture "
+@@ -1049,23 +1143,20 @@
+ @tool
+ def theory_tool(prompt: str) -> dict:
+     """Evalúa corrección teórica vs buenas prácticas (patrones, tácticas, vistas)."""
+-    return llm.with_structured_output(evaluatorSchema).invoke(
+-        f"{EVAL_THEORY_PREFIX}\n\nUser input:\n{prompt}"
+-    )
++    x = _s14_mensajes("theory_tool", "T4", f"{EVAL_THEORY_PREFIX}\n\nUser input:\n{prompt}", prompt)
++    return _s14_bon("T4", lambda m: m.with_structured_output(evaluatorSchema).invoke(x), x)
+ 
+ @tool
+ def viability_tool(prompt: str) -> dict:
+     """Evalúa viabilidad (coste, complejidad, operatividad, riesgos)."""
+-    return llm.with_structured_output(evaluatorSchema).invoke(
+-        f"{EVAL_VIABILITY_PREFIX}\n\nUser input:\n{prompt}"
+-    )
++    x = _s14_mensajes("viability_tool", "T4", f"{EVAL_VIABILITY_PREFIX}\n\nUser input:\n{prompt}", prompt)
++    return _s14_bon("T4", lambda m: m.with_structured_output(evaluatorSchema).invoke(x), x)
+ 
+ @tool
+ def needs_tool(prompt: str) -> dict:
+     """Valida alineación con necesidades/ASRs y traza decisiones a requerimientos."""
+-    return llm.with_structured_output(evaluatorSchema).invoke(
+-        f"{EVAL_NEEDS_PREFIX}\n\nUser input:\n{prompt}"
+-    )
++    x = _s14_mensajes("needs_tool", "T4", f"{EVAL_NEEDS_PREFIX}\n\nUser input:\n{prompt}", prompt)
++    return _s14_bon("T4", lambda m: m.with_structured_output(evaluatorSchema).invoke(x), x)
+ 
+ @tool
+ def analyze_tool(image_path: str, image_path2: str) -> str:
+@@ -1816,7 +1907,7 @@
+ - Output EXACTLY 3 tactics — do not list more than 3.
+ - Provide a numeric "success_probability" in [0,1] and a unique "rank" (1..3) consistent with the markdown ranking.
+ """
+-    resp = llm.invoke(prompt)
++    resp = _s14_bon("T3", lambda m: m.invoke(prompt), prompt)
+     raw = getattr(resp, "content", str(resp)).strip()
+ 
+     # LOG opcional (útil para depurar)
+@@ -1836,6 +1927,10 @@
+ 
+     # Normaliza a TOP-3 + shape final
+     struct = normalize_tactics_json(struct, top_n=3)
++    if os.getenv("S14_POST_RANGOS") == "1" and isinstance(struct, list):
++        # S14 (L8): rank 1 = mayor success_probability (orden estable); solo reordena
++        _o = sorted(range(len(struct)), key=lambda i: (-float((struct[i] or {}).get("success_probability") or 0), i))
++        struct = [{**struct[i], "rank": r} for r, i in enumerate(_o, 1)]
+     log.info(
+         "tactics_struct.len=%s names=%s",
+         len(struct) if isinstance(struct, list) else 0,
+diff -ruN -x __pycache__ -x '*.pyc' archia_optima/back/src/rag_agent.py archia_s14/back/src/rag_agent.py
+--- archia_optima/back/src/rag_agent.py	2026-10-08 23:37:04.000000000 +0000
++++ archia_s14/back/src/rag_agent.py	2026-11-06 04:07:44.126414531 +0000
+@@ -74,6 +74,27 @@
+     return _VDB
+ 
+ 
++class RetrieverS14:
++    """S14 (L1): recuperacion local por el servicio de arnes/servicio_rag_s14.py (Qwen3-Embedding-4B + BM25 sobre la
++    consulta traducida + RRF + bge-reranker-v2-m3, k paginas completas con encabezado, umbral tau)."""
++
++    def __init__(self, url: str, k: int = 4, tau: float | None = 0.05):
++        self.url, self.k, self.tau = url.rstrip("/"), k, tau
++
++    def buscar(self, q: str, k: int | None = None, tau="por_defecto"):
++        import requests
++        from langchain_core.documents import Document
++        r = requests.post(self.url + "/buscar", timeout=120,
++                          json={"q": q, "k": k or self.k, "tau": self.tau if tau == "por_defecto" else tau})
++        r.raise_for_status()
++        return [Document(page_content=p["texto"], metadata={"title": p["titulo"], "page": p["pagina"],
++                                                            "source_path": p["libro"], "puntaje": p["puntaje"]})
++                for p in r.json()["paginas"]]
++
++    def invoke(self, q, *args, **kwargs):
++        return self.buscar(q if isinstance(q, str) else str(q))
++
++
+ # src/rag_agent.py  (reemplaza tu get_retriever por este)
+ def get_retriever(title: str | list[str] | None = None, k: int = 6):
+     """
+@@ -81,6 +102,8 @@
+     - Si `title` es string: filtra por igualdad exacta en metadata.title
+     - Si `title` es lista: usa $in para cualquiera
+     """
++    if os.getenv("S14_RAG_URL"):
++        return RetrieverS14(os.environ["S14_RAG_URL"], int(os.getenv("S14_RAG_K", "4")), float(os.getenv("S14_RAG_TAU", "0.05")))
+     vectorstore = create_or_load_vectorstore()
+     if isinstance(title, list) and title:
+         return vectorstore.as_retriever(
+diff -ruN -x __pycache__ -x '*.pyc' archia_optima/back/src/services/llm_factory.py archia_s14/back/src/services/llm_factory.py
+--- archia_optima/back/src/services/llm_factory.py	2026-10-23 12:53:24.420088011 +0000
++++ archia_s14/back/src/services/llm_factory.py	2026-11-06 04:49:00.613913560 +0000
+@@ -135,6 +135,9 @@
+             max_tokens=max_tokens if max_tokens is not None else 2048,  # OPTIMA: tope de salida (original: sin tope)
+             timeout=timeout,
+             max_retries=max_retries,
++            # S14: langchain-openai 1.6 envia el tope como max_completion_tokens, que el /v1 de Ollama 0.40.2 no
++            # aplica; se repite como max_tokens para que el tope de 2048 llegue al servidor.
++            extra_body={"max_tokens": max_tokens if max_tokens is not None else 2048},
+             **kwargs,
+         )
+ 

@@ -1,0 +1,662 @@
+{
+ "generado_con": "arnes/b2_encogimiento_s17.py",
+ "control_dev": {
+  "n_items_hoja": 160,
+  "n_calificados": 160,
+  "faltan": [],
+  "evaluadores_por_item": [
+   1
+  ]
+ },
+ "control_test": {
+  "n_items_hoja": 126,
+  "n_calificados": 126,
+  "faltan": [],
+  "evaluadores_por_item": [
+   3
+  ]
+ },
+ "nota": "La base del dev es S14_optima con recuperación local (nomic, palancas/base/dev-r1); la del test es optima_r1 (T2 con fragmentos guardados de text-embedding-3-small del S10). Dev: 1 evaluador por ítem; test: mediana de 3 evaluadores.",
+ "dev": {
+  "granite_rec": {
+   "correccion": 4.275,
+   "viabilidad": 4.025,
+   "alineacion": 4.225,
+   "media": 4.175,
+   "n": 40,
+   "por_tarea": {
+    "T1": {
+     "correccion": 4.6,
+     "viabilidad": 3.9,
+     "alineacion": 3.9,
+     "media": 4.133,
+     "cumple_S6": true
+    },
+    "T2": {
+     "correccion": 4.4,
+     "viabilidad": 4.0,
+     "alineacion": 4.5,
+     "media": 4.3,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 4.2,
+     "viabilidad": 3.6,
+     "alineacion": 4.1,
+     "media": 3.967,
+     "cumple_S6": true
+    },
+    "T4": {
+     "correccion": 3.9,
+     "viabilidad": 4.6,
+     "alineacion": 4.4,
+     "media": 4.3,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": true
+  },
+  "q35_4b": {
+   "correccion": 3.825,
+   "viabilidad": 3.625,
+   "alineacion": 3.825,
+   "media": 3.758,
+   "n": 40,
+   "por_tarea": {
+    "T1": {
+     "correccion": 4.3,
+     "viabilidad": 2.8,
+     "alineacion": 3.0,
+     "media": 3.367,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 4.7,
+     "viabilidad": 4.6,
+     "alineacion": 4.4,
+     "media": 4.567,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 3.2,
+     "viabilidad": 3.3,
+     "alineacion": 4.0,
+     "media": 3.5,
+     "cumple_S6": true
+    },
+    "T4": {
+     "correccion": 3.1,
+     "viabilidad": 3.8,
+     "alineacion": 3.9,
+     "media": 3.6,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": true
+  },
+  "base": {
+   "correccion": 3.125,
+   "viabilidad": 2.425,
+   "alineacion": 2.525,
+   "media": 2.692,
+   "n": 40,
+   "por_tarea": {
+    "T1": {
+     "correccion": 2.5,
+     "viabilidad": 2.0,
+     "alineacion": 1.7,
+     "media": 2.067,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 3.7,
+     "viabilidad": 2.8,
+     "alineacion": 2.4,
+     "media": 2.967,
+     "cumple_S6": false
+    },
+    "T3": {
+     "correccion": 3.3,
+     "viabilidad": 2.7,
+     "alineacion": 3.6,
+     "media": 3.2,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 3.0,
+     "viabilidad": 2.2,
+     "alineacion": 2.4,
+     "media": 2.533,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  },
+  "pila_v2": {
+   "correccion": 3.825,
+   "viabilidad": 3.3,
+   "alineacion": 3.25,
+   "media": 3.458,
+   "n": 40,
+   "por_tarea": {
+    "T1": {
+     "correccion": 4.2,
+     "viabilidad": 3.1,
+     "alineacion": 3.1,
+     "media": 3.467,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 4.7,
+     "viabilidad": 4.1,
+     "alineacion": 3.5,
+     "media": 4.1,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 3.2,
+     "viabilidad": 2.7,
+     "alineacion": 3.3,
+     "media": 3.067,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 3.2,
+     "viabilidad": 3.3,
+     "alineacion": 3.1,
+     "media": 3.2,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  }
+ },
+ "test": {
+  "base": {
+   "correccion": 2.381,
+   "viabilidad": 2.19,
+   "alineacion": 1.857,
+   "media": 2.143,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 1.667,
+     "viabilidad": 1.333,
+     "alineacion": 0.833,
+     "media": 1.278,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 3.0,
+     "viabilidad": 2.833,
+     "alineacion": 2.333,
+     "media": 2.722,
+     "cumple_S6": false
+    },
+    "T3": {
+     "correccion": 2.5,
+     "viabilidad": 2.25,
+     "alineacion": 2.75,
+     "media": 2.5,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 2.4,
+     "viabilidad": 2.4,
+     "alineacion": 1.8,
+     "media": 2.2,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  },
+  "pila_v2": {
+   "correccion": 3.667,
+   "viabilidad": 3.0,
+   "alineacion": 2.857,
+   "media": 3.175,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.5,
+     "viabilidad": 2.667,
+     "alineacion": 2.5,
+     "media": 2.889,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 4.833,
+     "viabilidad": 3.5,
+     "alineacion": 3.167,
+     "media": 3.833,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 2.75,
+     "viabilidad": 2.75,
+     "alineacion": 3.0,
+     "media": 2.833,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 3.2,
+     "viabilidad": 3.0,
+     "alineacion": 2.8,
+     "media": 3.0,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  },
+  "granite_rec": {
+   "correccion": 3.857,
+   "viabilidad": 3.667,
+   "alineacion": 3.619,
+   "media": 3.714,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.667,
+     "viabilidad": 2.833,
+     "alineacion": 3.0,
+     "media": 3.167,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 4.333,
+     "viabilidad": 3.333,
+     "alineacion": 3.167,
+     "media": 3.611,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 3.5,
+     "viabilidad": 4.25,
+     "alineacion": 4.5,
+     "media": 4.083,
+     "cumple_S6": true
+    },
+    "T4": {
+     "correccion": 3.8,
+     "viabilidad": 4.6,
+     "alineacion": 4.2,
+     "media": 4.2,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": true
+  },
+  "q35_4b": {
+   "correccion": 3.476,
+   "viabilidad": 3.476,
+   "alineacion": 3.381,
+   "media": 3.444,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.333,
+     "viabilidad": 2.5,
+     "alineacion": 2.833,
+     "media": 2.889,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 4.5,
+     "viabilidad": 4.333,
+     "alineacion": 3.833,
+     "media": 4.222,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 2.5,
+     "viabilidad": 2.75,
+     "alineacion": 3.0,
+     "media": 2.75,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 3.2,
+     "viabilidad": 4.2,
+     "alineacion": 3.8,
+     "media": 3.733,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": false
+  }
+ },
+ "ganancias": {
+  "pila_v2": {
+   "correccion": {
+    "dev": 0.7,
+    "dev_ic95": [
+     0.3,
+     1.15
+    ],
+    "test": 1.286,
+    "test_ic95": [
+     0.714,
+     1.905
+    ],
+    "encogimiento_dev_menos_test": -0.586,
+    "encogimiento_ic95": [
+     -1.319,
+     0.115
+    ],
+    "retencion_test_sobre_dev": 1.837
+   },
+   "viabilidad": {
+    "dev": 0.875,
+    "dev_ic95": [
+     0.575,
+     1.2
+    ],
+    "test": 0.81,
+    "test_ic95": [
+     0.429,
+     1.19
+    ],
+    "encogimiento_dev_menos_test": 0.065,
+    "encogimiento_ic95": [
+     -0.44,
+     0.558
+    ],
+    "retencion_test_sobre_dev": 0.925
+   },
+   "alineacion": {
+    "dev": 0.725,
+    "dev_ic95": [
+     0.375,
+     1.1
+    ],
+    "test": 1.0,
+    "test_ic95": [
+     0.571,
+     1.429
+    ],
+    "encogimiento_dev_menos_test": -0.275,
+    "encogimiento_ic95": [
+     -0.836,
+     0.268
+    ],
+    "retencion_test_sobre_dev": 1.379
+   },
+   "media": {
+    "dev": 0.767,
+    "dev_ic95": [
+     0.467,
+     1.1
+    ],
+    "test": 1.032,
+    "test_ic95": [
+     0.651,
+     1.46
+    ],
+    "encogimiento_dev_menos_test": -0.265,
+    "encogimiento_ic95": [
+     -0.791,
+     0.237
+    ],
+    "retencion_test_sobre_dev": 1.346
+   },
+   "por_tarea_media": {
+    "T1": {
+     "dev": 1.4,
+     "test": 1.611
+    },
+    "T2": {
+     "dev": 1.133,
+     "test": 1.111
+    },
+    "T3": {
+     "dev": -0.133,
+     "test": 0.333
+    },
+    "T4": {
+     "dev": 0.667,
+     "test": 0.8
+    }
+   }
+  },
+  "granite_rec": {
+   "correccion": {
+    "dev": 1.15,
+    "dev_ic95": [
+     0.75,
+     1.55
+    ],
+    "test": 1.476,
+    "test_ic95": [
+     1.0,
+     1.952
+    ],
+    "encogimiento_dev_menos_test": -0.326,
+    "encogimiento_ic95": [
+     -0.952,
+     0.298
+    ],
+    "retencion_test_sobre_dev": 1.284
+   },
+   "viabilidad": {
+    "dev": 1.6,
+    "dev_ic95": [
+     1.275,
+     1.9
+    ],
+    "test": 1.476,
+    "test_ic95": [
+     1.0,
+     1.905
+    ],
+    "encogimiento_dev_menos_test": 0.124,
+    "encogimiento_ic95": [
+     -0.414,
+     0.682
+    ],
+    "retencion_test_sobre_dev": 0.923
+   },
+   "alineacion": {
+    "dev": 1.7,
+    "dev_ic95": [
+     1.35,
+     2.05
+    ],
+    "test": 1.762,
+    "test_ic95": [
+     1.285,
+     2.286
+    ],
+    "encogimiento_dev_menos_test": -0.062,
+    "encogimiento_ic95": [
+     -0.693,
+     0.542
+    ],
+    "retencion_test_sobre_dev": 1.036
+   },
+   "media": {
+    "dev": 1.483,
+    "dev_ic95": [
+     1.208,
+     1.767
+    ],
+    "test": 1.571,
+    "test_ic95": [
+     1.143,
+     1.968
+    ],
+    "encogimiento_dev_menos_test": -0.088,
+    "encogimiento_ic95": [
+     -0.579,
+     0.428
+    ],
+    "retencion_test_sobre_dev": 1.059
+   },
+   "por_tarea_media": {
+    "T1": {
+     "dev": 2.067,
+     "test": 1.889
+    },
+    "T2": {
+     "dev": 1.333,
+     "test": 0.889
+    },
+    "T3": {
+     "dev": 0.767,
+     "test": 1.583
+    },
+    "T4": {
+     "dev": 1.767,
+     "test": 2.0
+    }
+   }
+  },
+  "q35_4b": {
+   "correccion": {
+    "dev": 0.7,
+    "dev_ic95": [
+     0.3,
+     1.15
+    ],
+    "test": 1.095,
+    "test_ic95": [
+     0.524,
+     1.714
+    ],
+    "encogimiento_dev_menos_test": -0.395,
+    "encogimiento_ic95": [
+     -1.146,
+     0.337
+    ],
+    "retencion_test_sobre_dev": 1.565
+   },
+   "viabilidad": {
+    "dev": 1.2,
+    "dev_ic95": [
+     0.875,
+     1.525
+    ],
+    "test": 1.286,
+    "test_ic95": [
+     0.857,
+     1.667
+    ],
+    "encogimiento_dev_menos_test": -0.086,
+    "encogimiento_ic95": [
+     -0.594,
+     0.43
+    ],
+    "retencion_test_sobre_dev": 1.071
+   },
+   "alineacion": {
+    "dev": 1.3,
+    "dev_ic95": [
+     0.95,
+     1.675
+    ],
+    "test": 1.524,
+    "test_ic95": [
+     1.0,
+     2.048
+    ],
+    "encogimiento_dev_menos_test": -0.224,
+    "encogimiento_ic95": [
+     -0.855,
+     0.435
+    ],
+    "retencion_test_sobre_dev": 1.172
+   },
+   "media": {
+    "dev": 1.067,
+    "dev_ic95": [
+     0.767,
+     1.375
+    ],
+    "test": 1.302,
+    "test_ic95": [
+     0.857,
+     1.746
+    ],
+    "encogimiento_dev_menos_test": -0.235,
+    "encogimiento_ic95": [
+     -0.777,
+     0.302
+    ],
+    "retencion_test_sobre_dev": 1.22
+   },
+   "por_tarea_media": {
+    "T1": {
+     "dev": 1.3,
+     "test": 1.611
+    },
+    "T2": {
+     "dev": 1.6,
+     "test": 1.5
+    },
+    "T3": {
+     "dev": 0.3,
+     "test": 0.25
+    },
+    "T4": {
+     "dev": 1.067,
+     "test": 1.533
+    }
+   }
+  }
+ },
+ "granite_menos_otros": {
+  "pila_v2": {
+   "dev": 0.717,
+   "dev_ic95": [
+    0.517,
+    0.908
+   ],
+   "test": 0.54,
+   "test_ic95": [
+    0.206,
+    0.873
+   ]
+  },
+  "q35_4b": {
+   "dev": 0.417,
+   "dev_ic95": [
+    0.158,
+    0.675
+   ],
+   "test": 0.27,
+   "test_ic95": [
+    -0.079,
+    0.619
+   ]
+  }
+ },
+ "q35_4b_umbral": {
+  "dev_media": 3.758,
+  "dev_ic95": [
+   3.542,
+   3.983
+  ],
+  "test_media": 3.444,
+  "test_ic95": [
+   2.952,
+   3.857
+  ],
+  "dev_seleccion_S16": 3.517,
+  "fuente_dev_seleccion": "S16_final/calif_finalistas/calidad_finalistas.json",
+  "prob_bootstrap_dev_mayor_3.5": 0.992,
+  "prob_bootstrap_test_mayor_3.5": 0.43
+ },
+ "dev_al_elegir_referencia": {
+  "base": {
+   "media": 2.71,
+   "fuente": "CONTINUAR_AQUI S14 (base del dev, ronda 4)"
+  },
+  "granite_rec": {
+   "media": 4.067,
+   "fuente": "S16_final/calif_finalistas/calidad_finalistas.json (gr_s16)"
+  },
+  "q35_4b": {
+   "media": 3.517,
+   "fuente": "S16_final/calif_finalistas/calidad_finalistas.json (q35_s16)"
+  }
+ }
+}

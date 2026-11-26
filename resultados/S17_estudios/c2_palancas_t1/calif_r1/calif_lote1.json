@@ -1,0 +1,212 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición precisa de filtros, tuberías, cómputo dirigido por datos y restricciones, con ejemplos concretos; no menciona ningún compromiso ni caso en que no convenga."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define vista combinada y distingue overlay de híbrido con ejemplo de procesos en capas, pero mezcla el uso a corto plazo con la combinación en general y omite criterios de mapeo claro y el compromiso de sincronizar vistas."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien la vista combinada, distingue overlay de híbrido, da criterios de cuándo combinar y el ejemplo de capas sobre procesos; falta el compromiso entre claridad y costo de mantener vistas sincronizadas."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Explica la migración incremental con enrutamiento por gateway, cuándo usarla y cuándo no frente al big bang, compromisos de convivencia y sincronización, y un ejemplo bancario detallado."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Elementos, relaciones asignado a y contención jerárquica, propiedades requeridas y provistas y uso en desarrollo y construcción correctos, con ejemplo de directorios; casos de uso algo repetitivos."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define la interfaz con interacciones directas e indirectas y tiempo de respuesta, explica la promesa de estabilidad y da ejemplos de supuestos; no menciona que distintos interesados necesiten documentos distintos."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Relación es parte de, reglas de un solo padre sin ciclos, visibilidad, criterio de ocultamiento de información y ejemplo de módulos correctos; no trata los límites del estilo ni su insuficiencia para el análisis de impacto."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Explica núcleo, puertos y adaptadores con un ejemplo concreto de comercio electrónico, pero no distingue adaptadores primarios y secundarios, no da compromisos ni relación con Onion o Clean y el ejemplo nombra mal el adaptador nuevo."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Enumera bien las siete reglas y cubre la clave de notación y la revisión con interesados, pero el porqué de cada regla es superficial y solo toca de forma parcial la repetición, las alternativas descartadas y la actualización planificada."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define microservicios con comunicación liviana, despliegue independiente y ejemplos concretos, pero omite por completo los compromisos frente al monolito que pide la pregunta y es algo contradictoria sobre la orquestación."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre separación de modelos, proyecciones desnormalizadas por eventos, cuándo conviene y cuándo no, compromisos de consistencia eventual y un ejemplo detallado; afirma de forma imprecisa que resuelve la consistencia."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien la relación usa como especialización de depende de, sus propósitos y el efecto de los ciclos, con un ejemplo concreto; no menciona cómo se documenta (matriz o UML)."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Describe correctamente el patrón, su uso contra fallas en cascada y un ejemplo con umbral, espera y sonda, pero no nombra los tres estados ni menciona compromisos como el ajuste de umbrales."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Define los UCM, su papel entre requisitos y diseño y su uso para detectar contención y bloqueos, pero no describe la notación y el ejemplo remite a una figura sin contenido concreto."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y condiciones de uso correctas con dos ejemplos, pero no explica cómo se actualiza el modelo de lectura ni menciona consistencia eventual, complejidad añadida o que sobra en CRUD simple."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Define la generalización, su propósito de extensión y distingue herencia de interfaz e implementación con ejemplos de pagos y logger; la explicación de la herencia de interfaz es algo confusa."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Atribuye a Kruchten y RUP, enumera y explica las cinco vistas con un ejemplo completo y dice cuándo no usarlo; el papel de los escenarios como vista que valida a las demás queda parcial."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición correcta con datos propios y capacidad de negocio y un ejemplo mínimo, pero no menciona ningún compromiso frente al monolito y es demasiado escueta para decidir."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Relación es parte de con un solo padre, sin ciclos y visibilidad, los tres tipos de criterios, usos y el ejemplo A-7E correctos; el límite se dice de forma vaga sin mencionar el análisis de impacto."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición objetiva y automatizable, uso en CI/CD con pruebas de arquitectura y ejemplos con umbrales concretos; no menciona las dimensiones (atómica u holística, disparada o continua) ni a Ford, Parsons y Kua."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Buena definición, beneficios y compromisos con cuándo evitarla, pero no distingue adaptadores primarios y secundarios y el ejemplo pone a la API REST y a la base de datos implementando el mismo puerto, confundiendo puertos de entrada y salida."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define la saga con transacciones locales y compensaciones en un ejemplo claro, pero la diferencia entre coreografía y orquestación es mínima, sin ventajas ni desventajas, y omite consistencia eventual, aislamiento e idempotencia."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Describe correctamente la asignación de módulos a equipos con COTS, herramientas y estatutos, pero no explica por qué la estructura de equipos es arquitectónica ni que la descomposición de módulos se refleje en la de equipos."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define la interfaz con lo que provee y requiere, el equilibrio de qué exponer, documentos para distintos interesados y un ejemplo concreto; las interacciones indirectas no se tratan de forma explícita."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Enumera las siete reglas y menciona la revisión con desarrolladores, pero casi no explica por qué importa cada una y atribuye la clave de notación a la organización estándar en vez de a evitar la ambigüedad."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre alcance y frontera, entidades externas y clave, lo que agrega el TLCD con usuarios y misión, la ausencia de detalle interno y temporal, compromisos y un ejemplo médico detallado."
+ },
+ {
+  "id_ciego": "X027",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Define los ADL, nombra muchos con su rasgo distintivo y señala que ninguno documenta una arquitectura completa, pero no da un ejemplo de uso aplicado ni que el modelo formal pueda no ajustarse, y algunos detalles de Rapide son dudosos."
+ },
+ {
+  "id_ciego": "X028",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Explica con precisión filtros, tuberías, cómputo dirigido por datos, restricciones y análisis, cuándo no usarlo con sus costos y un ejemplo Unix detallado paso a paso."
+ },
+ {
+  "id_ciego": "X029",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el almacén de eventos inmutable y la reconstrucción por reproducción, con ventajas y ejemplos concretos, pero no menciona ninguna desventaja ni instantáneas o proyecciones."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define la migración incremental frente al cambio de golpe con ejemplos concretos, pero no explica la fachada o proxy de enrutamiento, no menciona compromisos y la explicación del nombre es confusa."
+ }
+]

@@ -1,0 +1,22 @@
+modelo,rep,id_caso,tarea,idioma,cobertura,http,latencia_s,llamadas_chat,llamadas_chat_fallidas,llamadas_estructuradas,llamadas_embeddings,tokens_entrada,tokens_salida,ms_modelo,respuesta_vacia,mermaid,error
+granite4.2:8b-q4_K_M,1,T1-01,T1,en,fuera_de_corpus,200,9.447,6,0,5,0,2190,507,6459.6,False,False,
+granite4.2:8b-q4_K_M,1,T1-02,T1,en,indexado,200,44.575,6,0,5,0,2184,449,5804.6,False,False,
+granite4.2:8b-q4_K_M,1,T1-03,T1,en,fuera_de_corpus,200,8.041,6,0,5,0,2298,636,7567.5,False,False,
+granite4.2:8b-q4_K_M,1,T1-04,T1,es,indexado,200,19.68,6,0,5,0,5049,1552,19233.7,False,False,
+granite4.2:8b-q4_K_M,1,T1-05,T1,es,indexado,200,18.848,6,0,5,0,4478,1479,18359.2,False,False,
+granite4.2:8b-q4_K_M,1,T1-06,T1,es,indexado,200,22.421,6,0,5,0,5574,1724,21902.1,False,False,
+granite4.2:8b-q4_K_M,1,T2-01,T2,es,no_indexado,200,29.378,3,0,1,0,2473,2446,28868.0,False,False,
+granite4.2:8b-q4_K_M,1,T2-02,T2,es,fuera_de_corpus,200,23.181,2,0,1,0,1737,1958,22750.8,False,False,
+granite4.2:8b-q4_K_M,1,T2-03,T2,en,indexado,200,12.099,5,0,4,0,4952,833,11573.6,False,False,
+granite4.2:8b-q4_K_M,1,T2-04,T2,es,indexado,200,29.718,3,0,1,0,2546,2493,29331.7,False,False,
+granite4.2:8b-q4_K_M,1,T2-05,T2,en,indexado,200,5.936,2,0,1,0,513,512,5815.8,False,False,
+granite4.2:8b-q4_K_M,1,T2-06,T2,en,no_indexado,200,15.016,6,0,5,0,5002,1125,14570.4,False,False,
+granite4.2:8b-q4_K_M,1,T3-01,T3,en,indexado,200,19.367,2,0,1,0,1901,1634,18977.0,False,False,
+granite4.2:8b-q4_K_M,1,T3-02,T3,es,indexado,200,23.754,2,0,1,0,2019,2000,23359.2,False,False,
+granite4.2:8b-q4_K_M,1,T3-03,T3,en,indexado,200,23.078,2,0,1,0,2041,1921,22635.6,False,False,
+granite4.2:8b-q4_K_M,1,T3-04,T3,es,indexado,200,33.782,3,0,1,0,3006,2832,33337.4,False,False,
+granite4.2:8b-q4_K_M,1,T4-01,T4,en,indexado,200,64.241,8,0,7,0,7630,2040,26680.3,False,False,
+granite4.2:8b-q4_K_M,1,T4-02,T4,en,indexado,200,23.702,8,0,7,0,9221,1644,22481.0,False,False,
+granite4.2:8b-q4_K_M,1,T4-03,T4,en,no_indexado,200,39.049,6,0,5,0,6784,3034,37998.9,False,False,
+granite4.2:8b-q4_K_M,1,T4-04,T4,es,no_indexado,500,31.07,6,1,6,0,3292,2515,29922.9,True,False,"Graph error: Error code: 400 - {'error': {'message': '{""error"":{""code"":400,""message"":""Cannot have 2 or more assistant messages at the end of the list."",""type"":""invalid_request_error""}}', 'type': 'invalid_request_error', 'param': None, 'code': None}}"
+granite4.2:8b-q4_K_M,1,T4-05,T4,es,fuera_de_corpus,500,35.371,8,1,8,0,4131,2902,34211.1,True,False,"Graph error: Error code: 400 - {'error': {'message': '{""error"":{""code"":400,""message"":""Cannot have 2 or more assistant messages at the end of the list."",""type"":""invalid_request_error""}}', 'type': 'invalid_request_error', 'param': None, 'code': None}}"

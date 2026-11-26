@@ -1,0 +1,5 @@
+modelo,rep,id_caso,tarea,idioma,cobertura,http,latencia_s,llamadas_chat,llamadas_chat_fallidas,llamadas_estructuradas,llamadas_embeddings,tokens_entrada,tokens_salida,ms_modelo,respuesta_vacia,mermaid,error
+qwen2.5:7b-instruct-q4_K_M,1,T1-01,T1,en,fuera_de_corpus,200,12.889,2,0,1,0,1691,1227,11480.3,False,False,
+qwen2.5:7b-instruct-q4_K_M,1,T1-02,T1,en,indexado,200,11.931,2,0,1,0,1689,1219,11483.3,False,False,
+qwen2.5:7b-instruct-q4_K_M,1,T1-03,T1,en,fuera_de_corpus,200,4.573,6,0,5,0,1733,372,4072.5,False,False,
+qwen2.5:7b-instruct-q4_K_M,1,T1-04,T1,es,indexado,200,11.238,2,0,1,0,1730,1158,10794.7,False,False,

@@ -1,0 +1,44 @@
+{
+ "num_parallel": 1,
+ "modelo": "granite4.2:8b-q4_K_M",
+ "n_casos_T2_dev": 10,
+ "por_concurrencia": {
+  "1": {
+   "n": 8,
+   "errores": 0,
+   "latencia_p50_s": 9.05,
+   "latencia_p95_s": 17.12,
+   "latencia_max_s": 20.5,
+   "tiempo_total_s": 74.13,
+   "peticiones_por_minuto": 6.48,
+   "tokens_salida_por_s_agregado": 95.6
+  },
+  "2": {
+   "n": 8,
+   "errores": 0,
+   "latencia_p50_s": 12.18,
+   "latencia_p95_s": 33.74,
+   "latencia_max_s": 39.88,
+   "tiempo_total_s": 83.63,
+   "peticiones_por_minuto": 5.74,
+   "tokens_salida_por_s_agregado": 94.9
+  },
+  "4": {
+   "n": 8,
+   "errores": 0,
+   "latencia_p50_s": 21.23,
+   "latencia_p95_s": 55.62,
+   "latencia_max_s": 62.13,
+   "tiempo_total_s": 83.35,
+   "peticiones_por_minuto": 5.76,
+   "tokens_salida_por_s_agregado": 95.2
+  }
+ },
+ "ollama_ps": {
+  "granite4.2:8b-q4_K_M": {
+   "size_vram_gb": 6.68,
+   "context_length": 8192
+  }
+ },
+ "vram_total_mib": 6903
+}

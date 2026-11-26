@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X082",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Fiel al fragmento y con cita; cubre lo que debe entender el lector y la notación, pero omite que no es un plan completo sino requisitos y restricciones que se refinan."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y bien citada; define respuesta, tiempo de entrega y throughput, explica el compromiso y usa ambos ejemplos del fragmento."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición y distinción entre herencia de interfaz e implementación correctas y diferenciada de la descomposición, pero no da un ejemplo concreto de módulo padre con variantes."
+ },
+ {
+  "id_ciego": "X085",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas de testabilidad válidas con rangos coherentes, reloj inyectable y compromisos; la primera atribuye al mock de SMS efectos sobre el tiempo y la de base de datos inventa un supuesto."
+ },
+ {
+  "id_ciego": "X086",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada; enumera los cuatro aspectos y la notación recomendada, pero no menciona que el modelo no es un plan detallado y se refina con el tiempo."
+ },
+ {
+  "id_ciego": "X087",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Identifica punto único de falla, respaldos en el mismo proveedor y propone RTO y RPO, pero exagera la escalabilidad, propone alta disponibilidad costosa sin ponderar el objetivo de ahorro y no plantea migración incremental."
+ },
+ {
+  "id_ciego": "X088",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto, con los tres grupos, ejemplos, efecto en calidad e interfaces funcionales; repite contenido y añade comentarios innecesarios sobre los autores."
+ },
+ {
+  "id_ciego": "X089",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Elementos, cómputo dirigido por datos, restricciones y ejemplos concretos correctos; no menciona ningún compromiso ni caso donde el estilo no convenga."
+ },
+ {
+  "id_ciego": "X090",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y completamente citada; define el modelo y describe todos sus elementos, incluido el mapeo de elementos a nodos."
+ },
+ {
+  "id_ciego": "X091",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Atribuye a Kruchten, menciona RUP y describe las cinco vistas, pero el papel validador de los escenarios queda difuso y no da ejemplo ni relación con los viewtypes."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Describe bien el patrón, sus estados y cuándo usarlo con un ejemplo concreto de pasarela de pagos; no menciona compromisos ni mecanismos complementarios más allá del fallback."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Incluye persistencia local, reintentos y vectores de versión con compromisos, pero la primera táctica propone last write wins para evitar sobrescrituras y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala bien los riesgos de seguridad, disponibilidad y falta de revisión con alternativas concretas y piloto; exagera al llamarla teóricamente inviable y el acoplamiento al esquema queda implícito."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre extensibilidad, mínimo privilegio, caídas en proceso, acoplamiento, API con permisos, piloto y reversa; tiene imprecisiones como citar GDPR y escalabilidad horizontal como ventaja."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Definición correcta pero imprecisa al llamarlo refactorización; no explica la fachada de enrutamiento, ni el contraste con big bang, ni los compromisos, aunque da un ejemplo concreto."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y completa con el ejemplo de la base de datos citado; afirma erróneamente que se duplica el número de usuarios cuando se multiplica por diez."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Describe la técnica de análisis, la repetición con cargas y la reducción temprana guiada por escenarios; omite el papel de los mutex y atribuye un pasaje a la página equivocada."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define la relación es un, módulos abstractos y usos con ejemplos, pero no distingue herencia de interfaz e implementación y afirma en general que los hijos cumplen la interfaz del padre."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Detecta la carga repetida de 300 MB, arranque en frío, latencia a la base local y costo, con lotes, caché y piloto; no pide aclarar la meta de tiempo y hay contradicción entre partes."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Canary, blue green y feature flags atacan bien el radio de 5% y la reversa con compromisos de costo; rangos incoherentes con las probabilidades y no reconoce el esquema de base de datos como límite."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 3,
+  "viabilidad": 1,
+  "alineacion": 3,
+  "justificacion": "Cita la definición y el papel arquitectónico, pero entra en un bucle de razonamiento sobre los autores, concluye que el material no cubre la pregunta y queda truncada sin respuesta clara."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Filtros, tuberías, cómputo asíncrono dirigido por datos y ejemplo de Unix correctos; no menciona compromisos ni situaciones donde el estilo no convenga."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Logs centralizados con payment_id, alertas por anomalía y correlación cubren detección y localización con compromisos; construye un motor propio en lugar de trazas distribuidas estándar."
+ },
+ {
+  "id_ciego": "X105",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre beneficios de gRPC, gRPC Web con proxy, medir primero, gRPC solo interno y migración incremental con reversa y métricas; pequeñas imprecisiones sobre cuándo gRPC rinde mejor."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, correspondencia entre módulos y equipos, COTS y herramientas correctas; explica de forma parcial por qué es arquitectónico y los ejemplos son genéricos."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel y citada en cada elemento; define el modelo y enumera nodos, almacenamiento, enlaces y mapeo de elementos a nodos."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y citada; explica la inconsistencia, las estrategias de recuperación o reversión y el ejemplo de la universidad, pero omite la pérdida de datos por transacciones activas y respaldos fuera de línea."
+ }
+]

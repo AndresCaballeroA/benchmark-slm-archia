@@ -1,0 +1,215 @@
+{
+ "generado_con": "arnes/informe_s17.py",
+ "fecha_colombia": "2026-11-25 06:46",
+ "T1": {
+  "dev_ampliado": {
+   "dif": {
+    "dif": 0.667,
+    "ic95": [
+     0.411,
+     0.911
+    ]
+   },
+   "ejes": {
+    "correccion": {
+     "dif": -0.2,
+     "ic95": [
+      -0.5,
+      0.067
+     ]
+    },
+    "viabilidad": {
+     "dif": 1.433,
+     "ic95": [
+      1.167,
+      1.7
+     ]
+    },
+    "alineacion": {
+     "dif": 0.767,
+     "ic95": [
+      0.433,
+      1.067
+     ]
+    }
+   }
+  },
+  "holdout": {
+   "antes": 2.958,
+   "despues": 3.208,
+   "dif": {
+    "dif": 0.25,
+    "ic95": [
+     -0.208,
+     0.708
+    ]
+   },
+   "ejes": {
+    "correccion": {
+     "dif": -0.625,
+     "ic95": [
+      -1.25,
+      0.0
+     ]
+    },
+    "viabilidad": {
+     "dif": 0.75,
+     "ic95": [
+      0.25,
+      1.25
+     ]
+    },
+    "alineacion": {
+     "dif": 0.625,
+     "ic95": [
+      0.0,
+      1.25
+     ]
+    }
+   },
+   "n": 8
+  },
+  "test": {
+   "antes": 3.056,
+   "despues_r1": 3.722,
+   "dif": {
+    "dif": 0.667,
+    "ic95": [
+     0.5,
+     0.833
+    ]
+   },
+   "secundaria": {
+    "dif": 0.685,
+    "ic95": [
+     0.519,
+     0.852
+    ]
+   },
+   "repeticiones": {
+    "medias": [
+     3.722,
+     3.722,
+     3.778
+    ],
+    "desviacion_estandar": 0.032
+   }
+  }
+ },
+ "sobreajuste": {
+  "holdout_calidad": {
+   "base": 2.552,
+   "pila_v2": 2.823,
+   "granite_rec": 3.542,
+   "q35_4b": 3.323,
+   "granite_T1": 3.604,
+   "granite_T1var_solo_T1": 3.208
+  },
+  "holdout_mismo_orden_que_test": true,
+  "B2_encogimiento_granite": {
+   "dev": 1.483,
+   "dev_ic95": [
+    1.208,
+    1.767
+   ],
+   "test": 1.571,
+   "test_ic95": [
+    1.143,
+    1.968
+   ],
+   "encogimiento_dev_menos_test": -0.088,
+   "encogimiento_ic95": [
+    -0.579,
+    0.428
+   ],
+   "retencion_test_sobre_dev": 1.059
+  },
+  "B3_cambio_parafrasis": {
+   "base": {
+    "media": 0.151,
+    "ic95": [
+     -0.048,
+     0.357
+    ]
+   },
+   "granite": {
+    "media": -0.103,
+    "ic95": [
+     -0.341,
+     0.103
+    ]
+   },
+   "pila_v2": {
+    "media": -0.27,
+    "ic95": [
+     -0.46,
+     -0.095
+    ]
+   }
+  },
+  "B5_13gramas": 0,
+  "B5_coseno_max": 0.7483
+ },
+ "D": {
+  "medias": [
+   3.619,
+   3.698,
+   3.651
+  ],
+  "desviacion_estandar_entre_corridas": 0.04,
+  "rango": 0.079,
+  "diferencia_media_absoluta_por_caso": {
+   "r1_r2": 0.111,
+   "r1_r3": 0.032,
+   "r2_r3": 0.079
+  },
+  "ejes_desviacion": {
+   "correccion": 0.073,
+   "viabilidad": 0.028,
+   "alineacion": 0.028
+  },
+  "cumple_S6_por_corrida": {
+   "r1": true,
+   "r2": true,
+   "r3": true
+  }
+ },
+ "D2_dentro_de_caso": {
+  "rho_medio_entre_configs_mismo_caso": 0.623,
+  "n_casos": 20,
+  "pearson_doble_centrado_loglongitud_vs_media": 0.216,
+  "nota": "doble centrado: quita el nivel de cada configuración y la dificultad de cada caso"
+ },
+ "E2": {
+  "n": 63,
+  "consultas_con_error": 0,
+  "latencia_p50_s": 19.68,
+  "latencia_p95_s": 35.45,
+  "latencia_max_s": 69.15
+ },
+ "pagos": {
+  "archivos_revisados": 301,
+  "archivos_que_mencionan_api_openai": [
+   "logs/S17/CONTINUAR_AQUI.antes_s17.md"
+  ],
+  "destinos_proxy_sistema": {
+   "ollama": 315
+  },
+  "llamadas_de_pago": 0,
+  "OPENAI_API_KEY_en_entorno": false
+ },
+ "fuentes": [
+  "b2_encogimiento/analisis_b2.json",
+  "b3_parafrasis/analisis_b3.json",
+  "b4_holdout_eval/analisis_b4.json",
+  "b5_fugas/auditoria_fugas.json",
+  "c1_diagnostico/c1_cifras.json",
+  "c2_palancas_t1/analisis_r1.json",
+  "c2_palancas_t1/analisis_r2.json",
+  "c3_test_t1/analisis_c3.json",
+  "d_evaluadores/d2_longitud.json",
+  "d_evaluadores/analisis_D1_D3.json",
+  "e_sistema/analisis_E2.json",
+  "e_sistema/e4_concurrencia/resumen_P*.json"
+ ]
+}

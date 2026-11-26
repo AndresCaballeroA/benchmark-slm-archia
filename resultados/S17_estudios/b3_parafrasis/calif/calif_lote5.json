@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X109",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Critica la asincronía total, el sobrecosto de la capa genérica y los límites del servidor mayor, pero no pide metas medibles ni identifica la contención entre el reporte y la facturación; afirma sin base que la capa de abstracción reduce carga."
+  },
+  {
+    "id_ciego": "X110",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "No ofrece contenido: dice que ADD 3.0 no está en el contexto y no define el método."
+  },
+  {
+    "id_ciego": "X111",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Definición correcta y nombra y caracteriza los tres viewtypes, pero no explica la relación viewtype, estilo y vista ni da estilos o un sistema de ejemplo."
+  },
+  {
+    "id_ciego": "X112",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre trazabilidad, detección, rate limiting y trade-offs, pero no incluye autenticación ni autorización como táctica y sobrestima que la lista negra de tokens bloquea de inmediato tokens robados no detectados."
+  },
+  {
+    "id_ciego": "X113",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Balanceo de carga y optimización de la base son pertinentes, pero el caché de facturas ignora que la carga es de escritura, no trata contención ni conexiones en PostgreSQL y no aborda el presupuesto limitado."
+  },
+  {
+    "id_ciego": "X114",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Fiel al contexto de la sección 6.1: elementos, relación allocated to y las tres relaciones dinámicas, usos de desempeño y confiabilidad, con citas correctas."
+  },
+  {
+    "id_ciego": "X115",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Ubica el árbol en el paso 5 de ATAM, describe refinamiento y priorización por importancia y dificultad, pero el ejemplo no es medible y cierra con una confusión sobre firmas de API ajena al concepto."
+  },
+  {
+    "id_ciego": "X116",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "No ofrece contenido: solo afirma que el material no cubre ADD 3.0."
+  },
+  {
+    "id_ciego": "X117",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición creacional correcta, casos de uso claros y tres ejemplos concretos; apenas insinúa Factory Method y no menciona beneficios ni costos."
+  },
+  {
+    "id_ciego": "X118",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce correctamente que el contexto no define la táctica, aunque describe mal las entradas del índice; no aporta nada sobre la redundancia activa."
+  },
+  {
+    "id_ciego": "X119",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce correctamente que no se recuperó contexto y no inventa citas, pero no aporta contenido sobre la táctica."
+  },
+  {
+    "id_ciego": "X120",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre el riesgo del big bang, la ventana de matrículas, la reversa con sistema viejo en solo lectura, pilotos, tecnología nueva y operación previa; un aspecto positivo contradice la crítica a la fecha previa a matrículas."
+  },
+  {
+    "id_ciego": "X121",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Respuesta genérica: menciona desacoplamiento, capacitación, fases y POC, pero no advierte que la asincronía no reduce la carga, no pide escenarios medibles y afirma que simplifica la complejidad."
+  },
+  {
+    "id_ciego": "X122",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Definición correcta y menciona caché, control de acceso y registro, pero no habla de proxies de red concretos, de la táctica de intermediario ni de costos."
+  },
+  {
+    "id_ciego": "X123",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Lista las seis partes y la distinción general frente a concreto con cita correcta, pero altera la cita al escribir Response en lugar de Response measure, repite todo y no da ejemplo de medida."
+  },
+  {
+    "id_ciego": "X124",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Tres tácticas arquitectónicas bien trazadas: autorización en el gateway con tokens de corta vida, auditoría inmutable y detección en menos de 60 s, con trade-offs; sobrestima que la validación rechaza el 100% de tokens robados."
+  },
+  {
+    "id_ciego": "X125",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Fiel al fragmento de SSA sobre objetivo y mecanismo, con cita correcta, pero omite las condiciones de efectividad y el trade-off de eficiencia y recursos."
+  },
+  {
+    "id_ciego": "X126",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Describe bien el desacoplamiento de clientes y la selección por configuración con ejemplos genéricos, pero no distingue Factory Method de Abstract Factory ni menciona beneficios o costos."
+  },
+  {
+    "id_ciego": "X127",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición precisa con restricción de elementos y caracteriza los tres viewtypes, pero no explica la relación con estilo y vista ni da estilos de ejemplo."
+  },
+  {
+    "id_ciego": "X128",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 1,
+    "justificacion": "Lista fielmente los elementos ambientales y reconoce que el contexto no trata desempeño ni confiabilidad, pero omite el software asignado y las relaciones aunque el contexto sí indica la asignación a plataformas."
+  },
+  {
+    "id_ciego": "X129",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre trazabilidad, monitoreo, rate limiting y trade-offs, pero no incluye autenticación ni autorización y la lista negra de tokens se presenta como rechazo inmediato sin mecanismo de detección previo."
+  },
+  {
+    "id_ciego": "X130",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Propone microservicios, CI/CD e infraestructura inmutable, que no son tácticas de modificabilidad para localizar reglas ni aíslan proveedores de firma; el rango no es coherente con las probabilidades."
+  },
+  {
+    "id_ciego": "X131",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Confunde ADD 3.0 con una red neuronal convolucional de visión; contenido completamente incorrecto."
+  },
+  {
+    "id_ciego": "X132",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Replicación síncrona con failover, nodos redundantes con health checks en menos de 5 s y trade-offs claros; el registro local con volcado asíncrono no garantiza por sí solo la recuperación que promete."
+  },
+  {
+    "id_ciego": "X133",
+    "correccion": 4,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Correcto pero limitado al proxy de red; menciona proxies inversos y usos de seguridad y caché, sin la noción de sustituto con la misma interfaz, sin táctica de intermediario ni costos."
+  },
+  {
+    "id_ciego": "X134",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Detección en menos de 5 s y PostgreSQL con réplica síncrona cubren lo esencial, pero presenta blue-green como mecanismo de failover y no declara riesgos ni trade-offs."
+  },
+  {
+    "id_ciego": "X135",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Modularizar la lógica tributaria y reglas declarativas atacan bien el cambio con trade-offs explícitos, pero no aísla a los proveedores de firma tras una interfaz o intermediario."
+  }
+]

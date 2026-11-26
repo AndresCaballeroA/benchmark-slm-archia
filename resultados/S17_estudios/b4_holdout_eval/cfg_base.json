@@ -1,0 +1,5 @@
+{
+ "nombre": "base_holdout",
+ "descripcion": "Configuración óptima con recuperación local (nomic-embed-text, índice corregido 2 x 2000), solo T2 con contexto",
+ "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S17_estudios/b4_holdout_eval/contextos_base_holdout.json"
+}

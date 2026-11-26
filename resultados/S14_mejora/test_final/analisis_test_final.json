@@ -1,0 +1,712 @@
+{
+ "evaluadores": [
+  "A",
+  "B",
+  "C"
+ ],
+ "items_por_evaluador": {
+  "A": 84,
+  "B": 84,
+  "C": 84
+ },
+ "faltantes": {
+  "A": [],
+  "B": [],
+  "C": []
+ },
+ "kappa_ponderada_cuadratica": {
+  "correccion": {
+   "pares": {
+    "A-B": 0.963,
+    "A-C": 0.973,
+    "B-C": 0.962
+   },
+   "media": 0.966
+  },
+  "viabilidad": {
+   "pares": {
+    "A-B": 0.948,
+    "A-C": 0.961,
+    "B-C": 0.955
+   },
+   "media": 0.955
+  },
+  "alineacion": {
+   "pares": {
+    "A-B": 0.971,
+    "A-C": 0.978,
+    "B-C": 0.981
+   },
+   "media": 0.977
+  }
+ },
+ "calidad": {
+  "gpt-5-mini": {
+   "correccion": 4.286,
+   "viabilidad": 4.19,
+   "alineacion": 3.81,
+   "media": 4.095,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.333,
+     "viabilidad": 3.5,
+     "alineacion": 3.0,
+     "media": 3.278,
+     "n": 6,
+     "cumple_calidad_S6": false
+    },
+    "T2": {
+     "correccion": 4.667,
+     "viabilidad": 3.667,
+     "alineacion": 3.5,
+     "media": 3.944,
+     "n": 6,
+     "cumple_calidad_S6": true
+    },
+    "T3": {
+     "correccion": 4.5,
+     "viabilidad": 5.0,
+     "alineacion": 4.5,
+     "media": 4.667,
+     "n": 4,
+     "cumple_calidad_S6": true
+    },
+    "T4": {
+     "correccion": 4.8,
+     "viabilidad": 5.0,
+     "alineacion": 4.6,
+     "media": 4.8,
+     "n": 5,
+     "cumple_calidad_S6": true
+    }
+   },
+   "cumple_calidad_S6": true
+  },
+  "optima_r1": {
+   "correccion": 2.429,
+   "viabilidad": 2.286,
+   "alineacion": 1.857,
+   "media": 2.19,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 1.333,
+     "viabilidad": 1.333,
+     "alineacion": 0.833,
+     "media": 1.167,
+     "n": 6,
+     "cumple_calidad_S6": false
+    },
+    "T2": {
+     "correccion": 2.833,
+     "viabilidad": 2.833,
+     "alineacion": 2.167,
+     "media": 2.611,
+     "n": 6,
+     "cumple_calidad_S6": false
+    },
+    "T3": {
+     "correccion": 2.75,
+     "viabilidad": 2.75,
+     "alineacion": 3.0,
+     "media": 2.833,
+     "n": 4,
+     "cumple_calidad_S6": false
+    },
+    "T4": {
+     "correccion": 3.0,
+     "viabilidad": 2.4,
+     "alineacion": 1.8,
+     "media": 2.4,
+     "n": 5,
+     "cumple_calidad_S6": false
+    }
+   },
+   "cumple_calidad_S6": false
+  },
+  "pila_v1": {
+   "correccion": 3.619,
+   "viabilidad": 3.0,
+   "alineacion": 2.714,
+   "media": 3.111,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.333,
+     "viabilidad": 2.333,
+     "alineacion": 2.333,
+     "media": 2.667,
+     "n": 6,
+     "cumple_calidad_S6": false
+    },
+    "T2": {
+     "correccion": 4.833,
+     "viabilidad": 3.833,
+     "alineacion": 3.167,
+     "media": 3.944,
+     "n": 6,
+     "cumple_calidad_S6": true
+    },
+    "T3": {
+     "correccion": 2.75,
+     "viabilidad": 2.5,
+     "alineacion": 3.0,
+     "media": 2.75,
+     "n": 4,
+     "cumple_calidad_S6": false
+    },
+    "T4": {
+     "correccion": 3.2,
+     "viabilidad": 3.2,
+     "alineacion": 2.4,
+     "media": 2.933,
+     "n": 5,
+     "cumple_calidad_S6": false
+    }
+   },
+   "cumple_calidad_S6": false
+  },
+  "pila_v2": {
+   "correccion": 3.714,
+   "viabilidad": 3.048,
+   "alineacion": 2.857,
+   "media": 3.206,
+   "n": 21,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.667,
+     "viabilidad": 2.333,
+     "alineacion": 2.667,
+     "media": 2.889,
+     "n": 6,
+     "cumple_calidad_S6": false
+    },
+    "T2": {
+     "correccion": 4.833,
+     "viabilidad": 3.667,
+     "alineacion": 3.167,
+     "media": 3.889,
+     "n": 6,
+     "cumple_calidad_S6": true
+    },
+    "T3": {
+     "correccion": 2.75,
+     "viabilidad": 2.75,
+     "alineacion": 3.0,
+     "media": 2.833,
+     "n": 4,
+     "cumple_calidad_S6": false
+    },
+    "T4": {
+     "correccion": 3.2,
+     "viabilidad": 3.4,
+     "alineacion": 2.6,
+     "media": 3.067,
+     "n": 5,
+     "cumple_calidad_S6": false
+    }
+   },
+   "cumple_calidad_S6": false
+  }
+ },
+ "comparaciones": {
+  "pila_v2_menos_optima_r1": {
+   "correccion": {
+    "diferencia": 1.286,
+    "ic95": [
+     0.667,
+     1.952
+    ],
+    "n": 21
+   },
+   "viabilidad": {
+    "diferencia": 0.762,
+    "ic95": [
+     0.381,
+     1.095
+    ],
+    "n": 21
+   },
+   "alineacion": {
+    "diferencia": 1.0,
+    "ic95": [
+     0.571,
+     1.429
+    ],
+    "n": 21
+   },
+   "media": {
+    "diferencia": 1.016,
+    "ic95": [
+     0.587,
+     1.46
+    ],
+    "n": 21
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": 1.722,
+     "ic95": [
+      0.889,
+      2.5
+     ],
+     "n": 6
+    },
+    "T2": {
+     "diferencia": 1.278,
+     "ic95": [
+      0.5,
+      2.0
+     ],
+     "n": 6
+    },
+    "T3": {
+     "diferencia": 0.0,
+     "ic95": [
+      0.0,
+      0.0
+     ],
+     "n": 4
+    },
+    "T4": {
+     "diferencia": 0.667,
+     "ic95": [
+      0.333,
+      0.933
+     ],
+     "n": 5
+    }
+   }
+  },
+  "pila_v2_menos_gpt-5-mini": {
+   "correccion": {
+    "diferencia": -0.571,
+    "ic95": [
+     -1.095,
+     0.0
+    ],
+    "n": 21
+   },
+   "viabilidad": {
+    "diferencia": -1.143,
+    "ic95": [
+     -1.619,
+     -0.667
+    ],
+    "n": 21
+   },
+   "alineacion": {
+    "diferencia": -0.952,
+    "ic95": [
+     -1.381,
+     -0.524
+    ],
+    "n": 21
+   },
+   "media": {
+    "diferencia": -0.889,
+    "ic95": [
+     -1.317,
+     -0.46
+    ],
+    "n": 21
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": -0.389,
+     "ic95": [
+      -1.111,
+      0.278
+     ],
+     "n": 6
+    },
+    "T2": {
+     "diferencia": -0.056,
+     "ic95": [
+      -0.389,
+      0.278
+     ],
+     "n": 6
+    },
+    "T3": {
+     "diferencia": -1.833,
+     "ic95": [
+      -2.583,
+      -1.333
+     ],
+     "n": 4
+    },
+    "T4": {
+     "diferencia": -1.733,
+     "ic95": [
+      -1.933,
+      -1.533
+     ],
+     "n": 5
+    }
+   }
+  },
+  "gpt-5-mini_menos_optima_r1": {
+   "correccion": {
+    "diferencia": 1.857,
+    "ic95": [
+     1.381,
+     2.333
+    ],
+    "n": 21
+   },
+   "viabilidad": {
+    "diferencia": 1.905,
+    "ic95": [
+     1.381,
+     2.381
+    ],
+    "n": 21
+   },
+   "alineacion": {
+    "diferencia": 1.952,
+    "ic95": [
+     1.429,
+     2.429
+    ],
+    "n": 21
+   },
+   "media": {
+    "diferencia": 1.905,
+    "ic95": [
+     1.46,
+     2.333
+    ],
+    "n": 21
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": 2.111,
+     "ic95": [
+      1.056,
+      3.167
+     ],
+     "n": 6
+    },
+    "T2": {
+     "diferencia": 1.333,
+     "ic95": [
+      0.556,
+      2.111
+     ],
+     "n": 6
+    },
+    "T3": {
+     "diferencia": 1.833,
+     "ic95": [
+      1.333,
+      2.583
+     ],
+     "n": 4
+    },
+    "T4": {
+     "diferencia": 2.4,
+     "ic95": [
+      2.0,
+      2.667
+     ],
+     "n": 5
+    }
+   }
+  },
+  "pila_v1_menos_optima_r1": {
+   "correccion": {
+    "diferencia": 1.19,
+    "ic95": [
+     0.571,
+     1.857
+    ],
+    "n": 21
+   },
+   "viabilidad": {
+    "diferencia": 0.714,
+    "ic95": [
+     0.333,
+     1.096
+    ],
+    "n": 21
+   },
+   "alineacion": {
+    "diferencia": 0.857,
+    "ic95": [
+     0.429,
+     1.333
+    ],
+    "n": 21
+   },
+   "media": {
+    "diferencia": 0.921,
+    "ic95": [
+     0.476,
+     1.413
+    ],
+    "n": 21
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": 1.5,
+     "ic95": [
+      0.556,
+      2.5
+     ],
+     "n": 6
+    },
+    "T2": {
+     "diferencia": 1.333,
+     "ic95": [
+      0.667,
+      2.0
+     ],
+     "n": 6
+    },
+    "T3": {
+     "diferencia": -0.083,
+     "ic95": [
+      -0.25,
+      0.0
+     ],
+     "n": 4
+    },
+    "T4": {
+     "diferencia": 0.533,
+     "ic95": [
+      0.133,
+      0.933
+     ],
+     "n": 5
+    }
+   }
+  },
+  "pila_v2_menos_pila_v1": {
+   "correccion": {
+    "diferencia": 0.095,
+    "ic95": [
+     -0.095,
+     0.286
+    ],
+    "n": 21
+   },
+   "viabilidad": {
+    "diferencia": 0.048,
+    "ic95": [
+     -0.143,
+     0.238
+    ],
+    "n": 21
+   },
+   "alineacion": {
+    "diferencia": 0.143,
+    "ic95": [
+     0.0,
+     0.333
+    ],
+    "n": 21
+   },
+   "media": {
+    "diferencia": 0.095,
+    "ic95": [
+     -0.048,
+     0.27
+    ],
+    "n": 21
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": 0.222,
+     "ic95": [
+      -0.111,
+      0.611
+     ],
+     "n": 6
+    },
+    "T2": {
+     "diferencia": -0.056,
+     "ic95": [
+      -0.167,
+      0.0
+     ],
+     "n": 6
+    },
+    "T3": {
+     "diferencia": 0.083,
+     "ic95": [
+      0.0,
+      0.25
+     ],
+     "n": 4
+    },
+    "T4": {
+     "diferencia": 0.133,
+     "ic95": [
+      -0.2,
+      0.6
+     ],
+     "n": 5
+    }
+   }
+  }
+ },
+ "runner": {
+  "pila_v2": {
+   "repeticiones": [
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 2.63,
+     "llamada_p95_s": 21.37,
+     "consulta_p50_s": 11.29,
+     "consulta_p95_s": 31.06,
+     "ttft_p50_ms": 100.5
+    },
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 2.76,
+     "llamada_p95_s": 21.67,
+     "consulta_p50_s": 11.38,
+     "consulta_p95_s": 30.39,
+     "ttft_p50_ms": 98.1
+    },
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 2.63,
+     "llamada_p95_s": 21.51,
+     "consulta_p50_s": 11.32,
+     "consulta_p95_s": 31.12,
+     "ttft_p50_ms": 83.85
+    }
+   ],
+   "validez_primer_intento_total": 1.0,
+   "estructuradas_ok": 138,
+   "estructuradas": 138,
+   "fallos_finales": 0,
+   "llamadas": 156,
+   "tasa_fallos": 0.0,
+   "consulta_p95_s_max": 31.12,
+   "cumple_validez_S6": true,
+   "cumple_fallos_S6": true
+  },
+  "pila_v1": {
+   "repeticiones": [
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 1.7,
+     "llamada_p95_s": 5.17,
+     "consulta_p50_s": 3.7,
+     "consulta_p95_s": 8.1,
+     "ttft_p50_ms": 105.95
+    },
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 1.65,
+     "llamada_p95_s": 5.13,
+     "consulta_p50_s": 3.66,
+     "consulta_p95_s": 7.99,
+     "ttft_p50_ms": 114.35
+    },
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 1.67,
+     "llamada_p95_s": 5.18,
+     "consulta_p50_s": 3.78,
+     "consulta_p95_s": 8.02,
+     "ttft_p50_ms": 105.45
+    }
+   ],
+   "validez_primer_intento_total": 1.0,
+   "estructuradas_ok": 138,
+   "estructuradas": 138,
+   "fallos_finales": 0,
+   "llamadas": 156,
+   "tasa_fallos": 0.0,
+   "consulta_p95_s_max": 8.1,
+   "cumple_validez_S6": true,
+   "cumple_fallos_S6": true
+  },
+  "optima_r1": {
+   "repeticiones": [
+    {
+     "validez_primer_intento": 0.9783,
+     "n_estructuradas": 46,
+     "fallos_finales": 1,
+     "llamadas": 52,
+     "reintentos": 1,
+     "llamada_p50_s": 0.93,
+     "llamada_p95_s": 4.48,
+     "consulta_p50_s": 2.24,
+     "consulta_p95_s": 6.92,
+     "ttft_p50_ms": 57.3
+    },
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 0.95,
+     "llamada_p95_s": 4.36,
+     "consulta_p50_s": 1.89,
+     "consulta_p95_s": 6.46,
+     "ttft_p50_ms": 57.15
+    },
+    {
+     "validez_primer_intento": 1.0,
+     "n_estructuradas": 46,
+     "fallos_finales": 0,
+     "llamadas": 52,
+     "reintentos": 0,
+     "llamada_p50_s": 0.94,
+     "llamada_p95_s": 4.35,
+     "consulta_p50_s": 1.95,
+     "consulta_p95_s": 6.49,
+     "ttft_p50_ms": 48.55
+    }
+   ],
+   "validez_primer_intento_total": 0.9928,
+   "estructuradas_ok": 137,
+   "estructuradas": 138,
+   "fallos_finales": 1,
+   "llamadas": 156,
+   "tasa_fallos": 0.0064,
+   "consulta_p95_s_max": 6.92,
+   "cumple_validez_S6": true,
+   "cumple_fallos_S6": true
+  }
+ },
+ "umbrales_S6": {
+  "media": 3.5,
+  "ningun_eje_bajo": 3.0,
+  "validez": 0.985,
+  "tasa_fallos": 0.1,
+  "p95_punta_a_punta_s": 113.13
+ },
+ "nota": "Mediana de los evaluadores por eje y por item; T4 = un item con las tres salidas (theory, viability, needs). IC95 bootstrap percentil, 10000 remuestreos por caso. Latencia del runner = suma de llamadas del caso (la de punta a punta en ArchIA va en sistema/). Las notas no se comparan con las de J1."
+}

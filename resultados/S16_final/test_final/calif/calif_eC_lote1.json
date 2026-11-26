@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Juicio correcto pero genérico: desacople, complejidad, habilidades y piloto; menciona causa raíz, pero sin escenarios medibles, sin manejo explícito de fallas ni advertir que la asincronía no reduce la carga."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Define el utility tree como un conjunto de servicios auxiliares, lo que es incorrecto; no menciona ATAM, atributos, escenarios ni priorización."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Evaluación completa y precisa: desacople y escalado de consumidores, latencia y consistencia eventual, Kafka gestionado, dimensionamiento, causa raíz, enfoque híbrido, idempotencia, DLQ y pruebas de carga."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Avala la asincronía total y la capa de abstracción sin advertir su costo; pide métricas y nota la contención del reporte sin proponer solución, y no exige pruebas de carga."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Buena terna: detección con health checks bajo 5 s, failover a standby bajo 30 s y replicación síncrona con trade-off de latencia; la tercera táctica (circuit breaker con replay de WAL) es confusa."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Confunde viewtype con viewpoint y lista nueve tipos de vista; no presenta los tres viewtypes de Clements ni la relación viewtype, estilo y vista."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Análisis sólido con costos, habilidades, consistencia, causa raíz, híbrido, piloto, idempotencia y prueba a 10k usuarios; falta un escenario con meta de latencia y hay contradicción leve sobre la latencia percibida."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Acierta en auditoría, escalado de lecturas y limitar event sourcing a cuentas, pero no cuestiona la saga para notificaciones (propone revertir la transferencia si falla la notificación) ni advierte saldos con consistencia eventual."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre autenticación con mTLS citando el 100 %, trazabilidad y detección con alerta en 1 minuto, con trade-offs; exagera que mTLS invalida tokens robados, omite autorización y asigna mal la categoría de disponibilidad."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto: nombra y describe big bang, ejecución en paralelo y migración por etapas, e identifica el trade-off de riesgo frente a costo, citando los fragmentos."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre desacople, latencia añadida, consistencia, diagnóstico previo, uso selectivo de Kafka, consultas síncronas, idempotencia, piloto y SLI p95; valida con 5k usuarios cuando la carga ya es de 10k."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Solo describe el proxy de red (ocultar IP, evadir censura, proxies residenciales); omite el patrón sustituto con la misma interfaz, la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Terna concreta con replicación síncrona, Patroni, nodos en caliente con health checks y trade-offs como split-brain; la tercera táctica repite la primera y el rank no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Enumera bien las seis partes y un uso, pero la definición es débil, el ejemplo no tiene medida cuantitativa y no distingue escenarios generales de concretos."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Fiel a los fragmentos en lo que afirma, pero no expresa la diferencia clave (la táctica no considera tradeoffs y el patrón los trae incorporados) ni reconoce que el contexto no la contiene."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Identifica la falta de reversa, la tecnología no probada y la operación pospuesta, con fases y sistema viejo en solo lectura; elogia sin base la base distribuida y afirma que el big bang antes de matrículas reduce la exposición."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tokens de vida corta con revocación, auditoría inmutable con flujo en tiempo real y motor de reglas con alerta bajo 60 s, con trade-offs; supone mal que los tokens cortos frenan el credential stuffing y omite autorización."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto en elementos, relación de asignación y uso para desempeño y confiabilidad; omite las relaciones dinámicas y añade la colocación como relación sin sustento en los fragmentos."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición correcta, ubicación en ATAM y priorización por importancia y dificultad; el ejemplo tiene rama atributo, refinamiento y escenario, pero el escenario no es medible."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Usa mirroring (término de otro motor) sin replicación síncrona, no incluye táctica de detección y supone que el replay de logs evita perder transacciones confirmadas; el rank no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "El motor de reglas localiza el cambio tributario y la interfaz estable aísla a los llamadores, con trade-offs; mete al proveedor de firma en el motor de impuestos y la suite de regresión no es una táctica arquitectónica."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición precisa y los tres viewtypes bien caracterizados, pero no explica la relación viewtype, estilo y vista ni da estilos o un sistema de ejemplo."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Correcta sobre el patrón creacional, la elección en tiempo de ejecución y la lógica centralizada, con ejemplos concretos; no distingue Factory Method de Abstract Factory ni menciona beneficios o costos."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Responde en inglés a una pregunta en español; el contenido es correcto (jerarquía, ATAM, importancia y dificultad, propósito), pero el ejemplo se queda en refinamientos sin escenario medible."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien el proxy como sustituto que controla el acceso, con usos y ejemplos concretos (RPC, proxies dinámicos); no lo relaciona con la táctica de intermediario ni menciona costos."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Terna completa: mTLS con tokens cortos y MFA citando el 100 %, auditoría inmutable atribuida al actor y detección de anomalías con alerta en 1 minuto, con trade-offs y rank coherente."
+ }
+]

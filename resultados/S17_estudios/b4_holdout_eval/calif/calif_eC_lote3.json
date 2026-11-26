@@ -1,0 +1,198 @@
+[
+ {
+  "id_ciego": "X057",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en lo esencial (sends data to, preferir C&C, no muestra instancias), con alguna generalización sobre flujo de control; omite momento, frecuencia y orden y no distingue interacción permitida de efectiva."
+ },
+ {
+  "id_ciego": "X058",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición correcta pero genérica y ejemplos poco representativos (versiones de idioma); no describe formas de composición ni compromisos ni cuándo conviene."
+ },
+ {
+  "id_ciego": "X059",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre réplica local, drivers tardíos, restricciones físicas, red supuesta y piloto escalonado con plan concreto; hay contradicciones internas (valora el cuarto con aire acondicionado y da por suficiente el enlace de 100 Mbps)."
+ },
+ {
+  "id_ciego": "X060",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Detecta bien privacidad, conflicto con la corrección, falta de experiencia y propone firma PKI o solo hashes; pero elogia la descentralización y la eliminación de un tercero de confianza cuando la universidad controla los tres nodos."
+ },
+ {
+  "id_ciego": "X061",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Identifica bien la brecha de habilidades y el costo de la plataforma y propone piloto incremental con herramientas gestionadas y rollback; no dice que el data mesh apunta a organizaciones grandes y la alternativa central queda dentro del propio mesh."
+ },
+ {
+  "id_ciego": "X062",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Concluye bien que es una vista de implementación y cita la convención de nombres como señal de falta de herramientas, pero mezcla la vista de módulos en el argumento, no da ninguna ventaja y las desventajas son especulativas."
+ },
+ {
+  "id_ciego": "X063",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre latencia acumulada, cuello de botella en Tarifas, pools de conexiones, agrupación en pocos servicios y prueba de carga; pero usa mal términos (N+1, micro-frontends, Shared Kernel), confunde 500 por minuto con 500 pps y habla de 25 equipos."
+ },
+ {
+  "id_ciego": "X064",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Define bien el estilo con repositorio y accesores y da ejemplos válidos, pero no responde la pregunta sobre el sistema de tres niveles ni habla de control, híbridos o análisis."
+ },
+ {
+  "id_ciego": "X065",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "El enmascaramiento para analítica es adecuado, pero la táctica principal (cadena de hashes en el log inmutable) dificulta el borrado en vez de lograrlo, el cifrado de respaldos no es por usuario y tiene probabilidad 0.0 y compromisos degenerados."
+ },
+ {
+  "id_ciego": "X066",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Fiel al contexto y reconoce que los fragmentos no alcanzan para ubicar a todos los interesados, pero solo aporta al jefe de proyecto y el carácter de punto de partida de la lista."
+ },
+ {
+  "id_ciego": "X067",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Valora como positivo enviar el documento la noche anterior y la aprobación rápida; solo critica el exceso de láminas y no propone revisión activa, objetivos de revisión ni sus costos."
+ },
+ {
+  "id_ciego": "X068",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición y factor de configuración aceptables pero someros; servicios de respaldo sin la idea de recurso adjunto intercambiable y el factor de procesos se confunde con usar un gestor de procesos en vez de procesos sin estado."
+ },
+ {
+  "id_ciego": "X069",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Precálculo y réplica de lectura atacan bien el escenario con riesgos explícitos; el pago asíncrono confunde acuse rápido con pago completado y el rank no es coherente con las probabilidades (0.85 en rank 2, 0.88 en rank 3)."
+ },
+ {
+  "id_ciego": "X070",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto: cuándo se necesita, qué debe explicar, las cuatro actividades, la notación, el refinamiento progresivo y un ejemplo de dependencia, respondiendo directo a lo preguntado."
+ },
+ {
+  "id_ciego": "X071",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Define el componente C&C como unidad reutilizable desplegable (noción de CBSE), da clases UML y módulos como ejemplos y no compara con el componente UML ni con el de CBSE."
+ },
+ {
+  "id_ciego": "X072",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el componente C&C con presencia en ejecución, tipos e instancias y distingue de forma breve UML y CBSE; omite puertos, la naturaleza concreta del componente UML, sus limitaciones y la diferencia con módulos."
+ },
+ {
+  "id_ciego": "X073",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "Definición del estilo, servicios del repositorio y compromisos bien explicados, pero concluye que no es 'todos', no reconoce que tres niveles es cliente servidor y confunde niveles con capas."
+ },
+ {
+  "id_ciego": "X074",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "El contexto no trae la información y la respuesta lo reconoce sin inventar, pero no aporta propiedades de componentes o conectores ni vistas para el analista de seguridad."
+ },
+ {
+  "id_ciego": "X075",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Núcleo compartido y modularización apuntan a la reutilización pero son genéricos, CI/CD no es una táctica de variabilidad que elimine las fusiones; faltan puntos de variación, control de dependencias y el costo de unificar las bifurcaciones."
+ },
+ {
+  "id_ciego": "X076",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Explica bien responsabilidades, reglas de no solapamiento y duplicación justificada con el ejemplo A-7E; la diferencia con requisitos es breve y no explica que un requisito se reparte entre varios módulos ni que hay responsabilidades sin requisito directo."
+ },
+ {
+  "id_ciego": "X077",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Fiel al contexto y reconoce que los fragmentos remiten al capítulo 9 sin dar la respuesta, pero no aprovecha que las propiedades C&C se eligen según el uso y no ofrece propiedades ni vistas."
+ },
+ {
+  "id_ciego": "X078",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Caché precalculada y réplicas de lectura atacan el escenario, pero llama sharding a la separación lectura escritura, el pago asíncrono con consistencia eventual no asegura pagos completos en 5 s, el rank contradice las probabilidades y no declara riesgos."
+ },
+ {
+  "id_ciego": "X079",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Firma de comandos, protección contra repetición con secuencia y ventana, y modo local seguro con umbrales concretos y compromisos (llaves, relojes, falsas alarmas, estaciones antiguas); el efecto de la primera táctica afirma que la firma sola rechaza repeticiones."
+ },
+ {
+  "id_ciego": "X080",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Contrapresión con Retry-After, canal separado y prioritario para alarmas citando los 10 s y cola durable idempotente, con riesgos y compromisos concretos; detalles imprecisos como la prioridad en Kafka y un reproceso que espera a que venza el plazo."
+ },
+ {
+  "id_ciego": "X081",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Señala carga y datos no representativos, la suposición lineal y la falta de modelado, pero no explica la saturación, no pide metas con percentil ni caracterizar la carga, valora el portátil como escenario real y añade rollback de migración irrelevante."
+ },
+ {
+  "id_ciego": "X082",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Núcleo compartido con plugins citando el 80 %, pruebas de contrato y migración gradual con feature flags, con riesgos y costo de migrar las bifurcaciones; no explicita tiempos de ligadura ni la dirección de dependencias y la segunda táctica es más de proceso que de arquitectura."
+ },
+ {
+  "id_ciego": "X083",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce que el material no trata sharding ni hashing consistente y no atribuye nada a los autores, que es lo esperado; no ofrece los conceptos como conocimiento general marcado."
+ },
+ {
+  "id_ciego": "X084",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Crítica genérica de la carga y los datos poco realistas y de la extrapolación, sin explicar la no linealidad ni pedir metas o caracterizar la carga; presenta el portátil como escenario realista y las sugerencias se limitan a usar mejores herramientas."
+ }
+]

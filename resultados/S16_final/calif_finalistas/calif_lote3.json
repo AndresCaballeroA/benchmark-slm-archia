@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X055",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Definición fiel con interacciones directas, indirectas y tiempo de respuesta; cubre el equilibrio de lo que se expone, varios documentos por interesado y ejemplos concretos (init, 500 ms)."
+  },
+  {
+    "id_ciego": "X056",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Fiel al fragmento p.20: grupos, clases de incidentes, proveedores, escalamiento y enfoque de estrategia con texto y tablas, todo citado; algo repetitiva."
+  },
+  {
+    "id_ciego": "X057",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel y citada: dependencias por nodo con versiones y parches, tablas, capa sobre la plataforma y problema de dependencias vagas con su fallo en ejecución; no usa el ejemplo del servidor primario y es redundante."
+  },
+  {
+    "id_ciego": "X058",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Buen juicio: BFF más simple, piloto, gateway existente, punto único de falla, N+1 y vuelta a REST; falta una meta de latencia medible, confunde las llamadas múltiples con N+1 y cita Dgraph como gateway."
+  },
+  {
+    "id_ciego": "X059",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Tres tácticas válidas (adaptadores, broker con ACK y reintentos, registro por configuración) con rangos coherentes y compromisos; las categorías no nombran la interoperabilidad."
+  },
+  {
+    "id_ciego": "X060",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Acierta en medir primero, gRPC solo interno y proxy gRPC-Web con Envoy; pero atribuye el problema del navegador a Protocol Buffers, sugiere JSONP y la migración con convivencia y reversa queda parcial."
+  },
+  {
+    "id_ciego": "X061",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Identifica riesgos de seguridad, disponibilidad y falta de revisión, y propone aislamiento, permisos, staging, piloto y desactivación rápida; no critica explícitamente el acoplamiento al esquema interno."
+  },
+  {
+    "id_ciego": "X062",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición precisa de filtros, tuberías, cómputo dirigido por datos y variantes, con ejemplos Unix y de sensores; no menciona ningún compromiso ni caso en que no convenga."
+  },
+  {
+    "id_ciego": "X063",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Define bien el diagrama de contexto y lo que agrega el TLCD, con citas; omite la clave de notación, que no muestra detalle interno ni temporal, y no da un ejemplo concreto."
+  },
+  {
+    "id_ciego": "X064",
+    "correccion": 2,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "El bloqueo optimista con rollback no preserva lo digitado ni implementa deshacer (error conceptual); rangos incoherentes con las probabilidades (0.78 en rango 2, 0.82 en rango 3); la táctica de progreso del cálculo sí acierta."
+  },
+  {
+    "id_ciego": "X065",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Diagnóstico sólido: carreras, interbloqueos, sobrecarga de 200 hilos, pool acotado, resultados inmutables, contador atómico y bitácora; falta una meta de respuesta medible y la comparación con el camino secuencial."
+  },
+  {
+    "id_ciego": "X066",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Tres tácticas de usabilidad coherentes (checkpoint local, cálculo asíncrono con progreso, pila de deshacer) con rangos consistentes y compromisos; omite el riesgo de datos tributarios sensibles en almacenamiento local."
+  },
+  {
+    "id_ciego": "X067",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Lo dicho es correcto (asimetría, análisis, EJB y N niveles), pero no nombra el conector solicitud y respuesta ni contrasta con peer-to-peer, que la pregunta pide."
+  },
+  {
+    "id_ciego": "X068",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "El muestreo adaptativo acierta; la táctica de polling dirigido por eventos es confusa y no garantiza el minuto para pedidos, la tercera es vaga y los rangos no siguen las probabilidades."
+  },
+  {
+    "id_ciego": "X069",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Reconoce correctamente que el material no cubre Saga sin inventar citas ni definiciones; respuesta mínima, sin explicación general marcada como externa."
+  },
+  {
+    "id_ciego": "X070",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Llama vista de integración al +1 en lugar de escenarios o casos de uso, no atribuye a Kruchten ni a RUP y no da ejemplo; las cuatro vistas y sus preocupaciones sí son correctas."
+  },
+  {
+    "id_ciego": "X071",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Checkpoint persistente por paso, cálculo asíncrono con progreso y deshacer o rehacer, con rangos coherentes y compromisos concretos; pequeñas imprecisiones en categorías y en la lógica de rehacer."
+  },
+  {
+    "id_ciego": "X072",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Identifica el acoplamiento por esquema compartido y la propiedad de datos, propone esquemas propios con eventos, piloto y reversa; no pondera el tamaño de los equipos ni el costo, y exagera los problemas de concurrencia."
+  },
+  {
+    "id_ciego": "X073",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 5,
+    "justificacion": "Reconoce correctamente que el material no cubre Saga sin inventar citas ni definiciones; respuesta mínima, sin explicación general marcada como externa."
+  },
+  {
+    "id_ciego": "X074",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Muestreo adaptativo y reducción del polling con rangos coherentes; pero el backoff hasta 80 s viola el minuto para pedidos y la tercera táctica (modo de radio de bajo consumo) no es implementable desde la app."
+  },
+  {
+    "id_ciego": "X075",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre la validez de los plugins, los riesgos de seguridad, estabilidad y encapsulación, y propone aislamiento, API con permisos, revisión, staging, piloto y reversa, considerando las habilidades de las facultades."
+  },
+  {
+    "id_ciego": "X076",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "ACL con adaptadores, registro de contratos y broker idempotente con ACK cubren interoperabilidad, entrega e incorporación sin tocar el núcleo; el rango 3 tiene mayor probabilidad que el 2 y sobrestima el efecto de la validación."
+  },
+  {
+    "id_ciego": "X077",
+    "correccion": 2,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Cubre acoplamiento, contención, esquemas separados con eventos y migración por fases, pero con errores conceptuales: dice que viola la fuente única de verdad, habla de consultas distribuidas y pone a Orders publicando InventoryUpdated."
+  },
+  {
+    "id_ciego": "X078",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Define bien la asignación de módulos a equipos e incluye COTS y herramientas con ejemplos; no explica por qué la estructura de equipos es arquitectónica ni que descomponer módulos equivale a dividir equipos."
+  },
+  {
+    "id_ciego": "X079",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Detecta que la caché de 60 s en el checkout causa sobreventa y propone decremento atómico, reconciliación, fallo cerrado y pruebas de carga; llama 2PC a una reserva y no plantea despliegue gradual con bandera."
+  },
+  {
+    "id_ciego": "X080",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Pool acotado, resultados por lectura fusionados, orden de bloqueos, piloto comparado con la línea base secuencial y bandera de reversa; falta una meta de respuesta medible y elogia añadir locks de forma reactiva."
+  },
+  {
+    "id_ciego": "X081",
+    "correccion": 3,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Cubre análisis, contraste con peer-to-peer y ejemplos con citas, pero afirma que la interacción es asíncrona cuando el conector solicitud y respuesta es normalmente síncrono."
+  }
+]

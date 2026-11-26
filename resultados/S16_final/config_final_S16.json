@@ -1,0 +1,160 @@
+{
+ "nombre": "config_final_S16",
+ "congelada": "2026-11-22 23:28 UTC (18:28 del 22 de noviembre, hora de Colombia), antes de correr el test del S16",
+ "servidor": "Ollama 0.40.2, contexto 8192 fijado en el servidor (OLLAMA_CONTEXT_LENGTH), un modelo a la vez",
+ "configuraciones": {
+  "recomendada": {
+   "etiqueta_test": "granite_rec",
+   "config_dev": "resultados/S16_final/barrido/cfg_granite_sin_L2c_L9_L10.json",
+   "corrida_dev": "barrido/granite4.2-8b-q4_K_M@sin+L2c+L9+L10/dev-r1",
+   "modelo": "granite4.2:8b-q4_K_M",
+   "digest_dev": "f586c02fdecd",
+   "parametros": "8.79 mil millones (Hugging Face, IBM Granite 4.2 8B); 0.79 por encima del límite de 8B del catálogo S6",
+   "presentacion": "clase 8B, con la salvedad del tamaño exacto (8.79B > 8B)",
+   "licencia": "Apache-2.0",
+   "palancas": [
+    "L1",
+    "L2 en T1 y T2",
+    "L2c en T1",
+    "L3 en T4",
+    "L9",
+    "L10"
+   ],
+   "modo": "descrito, sin razonamiento (reasoning_effort none), contexto 8192, tope 2048 tokens",
+   "config_congelada": {
+    "nombre": "granite4.2:8b@sin+L2c+L9+L10",
+    "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+    "rag_tareas": [
+     "T1"
+    ],
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+     "T4"
+    ],
+    "modelo": "granite4.2:8b-q4_K_M",
+    "max_tokens": 2048,
+    "extra_cuerpo": {
+     "reasoning_effort": "none"
+    },
+    "extra_cuerpo_clasificador": {
+     "reasoning_effort": "none"
+    },
+    "instr_ctx_tareas": {
+     "T1": "general"
+    },
+    "modo_formato": "descrito",
+    "refuerzo_formato": true,
+    "registrar_validacion": true,
+    "posproceso_archia_t3": true
+   }
+  },
+  "alternativa": {
+   "etiqueta_test": "q35_4b_alt",
+   "config_dev": "resultados/S16_final/barrido/cfg_pila_s16_qwen3.5-4b-q4_K_M.json",
+   "corrida_dev": "barrido/qwen3.5-4b-q4_K_M@pila_s16/dev-r1",
+   "modelo": "qwen3.5:4b-q4_K_M",
+   "digest_dev": "d8b0f5e9760c",
+   "parametros": "4.66 mil millones (Hugging Face); dentro del catálogo S6 (1 a 8B)",
+   "licencia": "Apache-2.0",
+   "palancas": [
+    "L1",
+    "L2 en T1 y T2",
+    "L2c en T1",
+    "L3 en T4",
+    "L9",
+    "L10"
+   ],
+   "modo": "descrito, sin razonamiento (reasoning_effort none), contexto 8192, tope 2048 tokens",
+   "config_congelada": {
+    "nombre": "qwen3.5:4b-q4_K_M@pila_s16",
+    "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+    "rag_tareas": [
+     "T1"
+    ],
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+     "T4"
+    ],
+    "modelo": "qwen3.5:4b-q4_K_M",
+    "max_tokens": 2048,
+    "extra_cuerpo": {
+     "reasoning_effort": "none"
+    },
+    "extra_cuerpo_clasificador": {
+     "reasoning_effort": "none"
+    },
+    "instr_ctx_tareas": {
+     "T1": "general"
+    },
+    "modo_formato": "descrito",
+    "refuerzo_formato": true,
+    "registrar_validacion": true,
+    "posproceso_archia_t3": true
+   }
+  },
+  "techo_local": {
+   "etiqueta_test": "q38_27b_techo",
+   "config_dev": "resultados/S16_final/barrido/cfg_pila_s16_qwen3.8-27b-q4_K_M.json",
+   "corrida_dev": "barrido/qwen3.8-27b-q4_K_M@pila_s16/dev-r1",
+   "modelo": "qwen3.8:27b-q4_K_M",
+   "digest_dev": "25b843619e94",
+   "parametros": "27.3 mil millones (/api/show: 27320697856); muy fuera del catálogo S6, solo referencia de techo",
+   "licencia": "Apache-2.0",
+   "palancas": [
+    "L1",
+    "L2 en T1 y T2",
+    "L2c en T1",
+    "L3 en T4",
+    "L9",
+    "L10"
+   ],
+   "modo": "descrito, sin razonamiento, contexto 8192, tope 2048 tokens; precarga del modelo antes del runner (la carga desde el disco tarda de 3 a 5 min y el calentamiento del runner corta a 180 s)",
+   "config_congelada": {
+    "nombre": "qwen3.8:27b-q4_K_M@pila_s16",
+    "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+    "rag_tareas": [
+     "T1"
+    ],
+    "prompt_t2": "l2",
+    "sistema_por_tarea": [
+     "T4"
+    ],
+    "modelo": "qwen3.8:27b-q4_K_M",
+    "max_tokens": 2048,
+    "extra_cuerpo": {
+     "reasoning_effort": "none"
+    },
+    "extra_cuerpo_clasificador": {
+     "reasoning_effort": "none"
+    },
+    "instr_ctx_tareas": {
+     "T1": "general"
+    },
+    "modo_formato": "descrito",
+    "refuerzo_formato": true,
+    "registrar_validacion": true,
+    "posproceso_archia_t3": true
+   }
+  }
+ },
+ "sha256_codigo": {
+  "arnes/correr_s14.py": "1b58b8165f7a0d1a",
+  "arnes/prompts_s14.py": "31d1f7cd53a06dbe",
+  "arnes/prompts.py": "5faa5d1b24c98943",
+  "arnes/runner.py": "2a107d8df53fd783",
+  "arnes/esquemas.py": "a4b6e092e3583afa",
+  "arnes/experimento_recorte.py": "71b21dd06ebd1a2b",
+  "arnes/backends.py": "7f558970d7825455",
+  "arnes/validacion_juez.py": "42d1faf436657374",
+  "~/archia_s14/back/src/utils/json_helpers.py (L10)": "f5aef97dd9660c73"
+ },
+ "contextos_test": "resultados/S14_mejora/test_final/contextos_L1_test.json",
+ "contextos_test_sha256": "9f5a0922d2add0d7",
+ "test_sha256": "3aa6c39be3a4aa8476c5bf8ba2ac0a000879e2a88810efa1d55a36f71d85a073",
+ "dev_sha256": "11361a235e576e5dd1b6d10c45b2a0f922c694818760cc0bd603b6d1ddbeddda",
+ "decisiones": "decisiones_S16.json (sección prerregistro_cierre)",
+ "nota_orden": "Todas las decisiones se registraron antes de correr el test de Granite y del 4B. El test del techo 27B arrancó antes, a las 23:23 UTC (18:23 hora de Colombia), con su propio prerregistro (prerregistro_techo_27b, 23:23 UTC), porque su configuración no dependía de esta calificación; su salida no se miró para ninguna decisión. Código con los mismos hashes en ambos."
+}

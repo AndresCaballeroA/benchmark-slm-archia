@@ -1,0 +1,635 @@
+{
+ "generado_con": "arnes/b4_holdout_s17.py",
+ "evaluadores": [
+  "eA",
+  "eB",
+  "eC"
+ ],
+ "faltantes": {
+  "eA": [],
+  "eB": [],
+  "eC": []
+ },
+ "kappa_ponderada_cuadratica": {
+  "correccion": {
+   "pares": [
+    0.917,
+    0.902,
+    0.906
+   ],
+   "media": 0.908
+  },
+  "viabilidad": {
+   "pares": [
+    0.906,
+    0.923,
+    0.871
+   ],
+   "media": 0.9
+  },
+  "alineacion": {
+   "pares": [
+    0.939,
+    0.932,
+    0.941
+   ],
+   "media": 0.937
+  }
+ },
+ "calidad": {
+  "base": {
+   "correccion": 3.031,
+   "viabilidad": 2.406,
+   "alineacion": 2.219,
+   "media": 2.552,
+   "n": 32,
+   "por_tarea": {
+    "T1": {
+     "correccion": 2.25,
+     "viabilidad": 1.75,
+     "alineacion": 1.5,
+     "media": 1.833,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 4.25,
+     "viabilidad": 2.875,
+     "alineacion": 2.25,
+     "media": 3.125,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T3": {
+     "correccion": 3.0,
+     "viabilidad": 2.625,
+     "alineacion": 2.875,
+     "media": 2.833,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 2.625,
+     "viabilidad": 2.375,
+     "alineacion": 2.25,
+     "media": 2.417,
+     "n": 8,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  },
+  "pila_v2": {
+   "correccion": 3.125,
+   "viabilidad": 2.75,
+   "alineacion": 2.594,
+   "media": 2.823,
+   "n": 32,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.5,
+     "viabilidad": 2.5,
+     "alineacion": 2.0,
+     "media": 2.667,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 3.5,
+     "viabilidad": 3.0,
+     "alineacion": 2.75,
+     "media": 3.083,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T3": {
+     "correccion": 3.0,
+     "viabilidad": 2.375,
+     "alineacion": 3.0,
+     "media": 2.792,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 2.5,
+     "viabilidad": 3.125,
+     "alineacion": 2.625,
+     "media": 2.75,
+     "n": 8,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  },
+  "granite_rec": {
+   "correccion": 3.688,
+   "viabilidad": 3.625,
+   "alineacion": 3.312,
+   "media": 3.542,
+   "n": 32,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.625,
+     "viabilidad": 2.875,
+     "alineacion": 2.375,
+     "media": 2.958,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 3.5,
+     "viabilidad": 2.75,
+     "alineacion": 2.75,
+     "media": 3.0,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T3": {
+     "correccion": 4.0,
+     "viabilidad": 4.375,
+     "alineacion": 4.25,
+     "media": 4.208,
+     "n": 8,
+     "cumple_S6": true
+    },
+    "T4": {
+     "correccion": 3.625,
+     "viabilidad": 4.5,
+     "alineacion": 3.875,
+     "media": 4.0,
+     "n": 8,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": true
+  },
+  "q35_4b": {
+   "correccion": 3.469,
+   "viabilidad": 3.281,
+   "alineacion": 3.219,
+   "media": 3.323,
+   "n": 32,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.5,
+     "viabilidad": 2.375,
+     "alineacion": 2.375,
+     "media": 2.75,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 3.75,
+     "viabilidad": 3.625,
+     "alineacion": 3.375,
+     "media": 3.583,
+     "n": 8,
+     "cumple_S6": true
+    },
+    "T3": {
+     "correccion": 3.25,
+     "viabilidad": 3.125,
+     "alineacion": 3.375,
+     "media": 3.25,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T4": {
+     "correccion": 3.375,
+     "viabilidad": 4.0,
+     "alineacion": 3.75,
+     "media": 3.708,
+     "n": 8,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": false
+  },
+  "granite_T1": {
+   "correccion": 3.531,
+   "viabilidad": 3.812,
+   "alineacion": 3.469,
+   "media": 3.604,
+   "n": 32,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.0,
+     "viabilidad": 3.625,
+     "alineacion": 3.0,
+     "media": 3.208,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T2": {
+     "correccion": 3.5,
+     "viabilidad": 2.75,
+     "alineacion": 2.75,
+     "media": 3.0,
+     "n": 8,
+     "cumple_S6": false
+    },
+    "T3": {
+     "correccion": 4.0,
+     "viabilidad": 4.375,
+     "alineacion": 4.25,
+     "media": 4.208,
+     "n": 8,
+     "cumple_S6": true
+    },
+    "T4": {
+     "correccion": 3.625,
+     "viabilidad": 4.5,
+     "alineacion": 3.875,
+     "media": 4.0,
+     "n": 8,
+     "cumple_S6": true
+    }
+   },
+   "cumple_S6": true
+  },
+  "granite_T1var_solo_T1": {
+   "correccion": 3.0,
+   "viabilidad": 3.625,
+   "alineacion": 3.0,
+   "media": 3.208,
+   "n": 8,
+   "por_tarea": {
+    "T1": {
+     "correccion": 3.0,
+     "viabilidad": 3.625,
+     "alineacion": 3.0,
+     "media": 3.208,
+     "n": 8,
+     "cumple_S6": false
+    }
+   },
+   "cumple_S6": false
+  }
+ },
+ "comparaciones": {
+  "granite_rec_menos_base": {
+   "correccion": {
+    "dif": 0.656,
+    "ic95": [
+     0.156,
+     1.125
+    ]
+   },
+   "viabilidad": {
+    "dif": 1.219,
+    "ic95": [
+     0.75,
+     1.625
+    ]
+   },
+   "alineacion": {
+    "dif": 1.094,
+    "ic95": [
+     0.75,
+     1.438
+    ]
+   },
+   "media": {
+    "dif": 0.99,
+    "ic95": [
+     0.594,
+     1.344
+    ]
+   },
+   "por_tarea_media": {
+    "T1": 1.125,
+    "T2": -0.125,
+    "T3": 1.375,
+    "T4": 1.583
+   }
+  },
+  "granite_rec_menos_pila_v2": {
+   "correccion": {
+    "dif": 0.562,
+    "ic95": [
+     0.156,
+     0.938
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.875,
+    "ic95": [
+     0.438,
+     1.281
+    ]
+   },
+   "alineacion": {
+    "dif": 0.719,
+    "ic95": [
+     0.344,
+     1.094
+    ]
+   },
+   "media": {
+    "dif": 0.719,
+    "ic95": [
+     0.375,
+     1.031
+    ]
+   },
+   "por_tarea_media": {
+    "T1": 0.292,
+    "T2": -0.083,
+    "T3": 1.417,
+    "T4": 1.25
+   }
+  },
+  "granite_rec_menos_q35_4b": {
+   "correccion": {
+    "dif": 0.219,
+    "ic95": [
+     -0.125,
+     0.531
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.344,
+    "ic95": [
+     -0.094,
+     0.719
+    ]
+   },
+   "alineacion": {
+    "dif": 0.094,
+    "ic95": [
+     -0.281,
+     0.438
+    ]
+   },
+   "media": {
+    "dif": 0.219,
+    "ic95": [
+     -0.135,
+     0.542
+    ]
+   },
+   "por_tarea_media": {
+    "T1": 0.208,
+    "T2": -0.583,
+    "T3": 0.958,
+    "T4": 0.292
+   }
+  },
+  "pila_v2_menos_base": {
+   "correccion": {
+    "dif": 0.094,
+    "ic95": [
+     -0.281,
+     0.47
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.344,
+    "ic95": [
+     0.094,
+     0.594
+    ]
+   },
+   "alineacion": {
+    "dif": 0.375,
+    "ic95": [
+     0.125,
+     0.625
+    ]
+   },
+   "media": {
+    "dif": 0.271,
+    "ic95": [
+     0.052,
+     0.49
+    ]
+   },
+   "por_tarea_media": {
+    "T1": 0.833,
+    "T2": -0.042,
+    "T3": -0.042,
+    "T4": 0.333
+   }
+  },
+  "q35_4b_menos_base": {
+   "correccion": {
+    "dif": 0.438,
+    "ic95": [
+     0.0,
+     0.875
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.875,
+    "ic95": [
+     0.562,
+     1.188
+    ]
+   },
+   "alineacion": {
+    "dif": 1.0,
+    "ic95": [
+     0.688,
+     1.312
+    ]
+   },
+   "media": {
+    "dif": 0.771,
+    "ic95": [
+     0.49,
+     1.052
+    ]
+   },
+   "por_tarea_media": {
+    "T1": 0.917,
+    "T2": 0.458,
+    "T3": 0.417,
+    "T4": 1.292
+   }
+  },
+  "granite_T1_menos_granite_rec": {
+   "correccion": {
+    "dif": -0.156,
+    "ic95": [
+     -0.344,
+     0.0
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.188,
+    "ic95": [
+     0.031,
+     0.375
+    ]
+   },
+   "alineacion": {
+    "dif": 0.156,
+    "ic95": [
+     0.0,
+     0.344
+    ]
+   },
+   "media": {
+    "dif": 0.063,
+    "ic95": [
+     -0.052,
+     0.198
+    ]
+   },
+   "por_tarea_media": {
+    "T1": 0.25,
+    "T2": 0.0,
+    "T3": 0.0,
+    "T4": 0.0
+   },
+   "solo_T1": {
+    "correccion": {
+     "dif": -0.625,
+     "ic95": [
+      -1.25,
+      0.0
+     ]
+    },
+    "viabilidad": {
+     "dif": 0.75,
+     "ic95": [
+      0.25,
+      1.25
+     ]
+    },
+    "alineacion": {
+     "dif": 0.625,
+     "ic95": [
+      0.0,
+      1.25
+     ]
+    },
+    "media": {
+     "dif": 0.25,
+     "ic95": [
+      -0.208,
+      0.708
+     ]
+    },
+    "n": 8
+   }
+  }
+ },
+ "frente_al_test": {
+  "orden_holdout": [
+   "granite_rec",
+   "q35_4b",
+   "pila_v2",
+   "base"
+  ],
+  "orden_test": [
+   "granite_rec",
+   "q35_4b",
+   "pila_v2",
+   "base"
+  ],
+  "mismo_orden": true,
+  "por_config": {
+   "base": {
+    "test_media": 2.143,
+    "holdout_media": 2.552,
+    "test_cumple_S6": false,
+    "holdout_cumple_S6": false,
+    "veredicto_igual": true,
+    "por_tarea_veredicto": {
+     "T1": [
+      false,
+      false
+     ],
+     "T2": [
+      false,
+      false
+     ],
+     "T3": [
+      false,
+      false
+     ],
+     "T4": [
+      false,
+      false
+     ]
+    }
+   },
+   "pila_v2": {
+    "test_media": 3.175,
+    "holdout_media": 2.823,
+    "test_cumple_S6": false,
+    "holdout_cumple_S6": false,
+    "veredicto_igual": true,
+    "por_tarea_veredicto": {
+     "T1": [
+      false,
+      false
+     ],
+     "T2": [
+      true,
+      false
+     ],
+     "T3": [
+      false,
+      false
+     ],
+     "T4": [
+      false,
+      false
+     ]
+    }
+   },
+   "granite_rec": {
+    "test_media": 3.714,
+    "holdout_media": 3.542,
+    "test_cumple_S6": true,
+    "holdout_cumple_S6": true,
+    "veredicto_igual": true,
+    "por_tarea_veredicto": {
+     "T1": [
+      false,
+      false
+     ],
+     "T2": [
+      true,
+      false
+     ],
+     "T3": [
+      true,
+      true
+     ],
+     "T4": [
+      true,
+      true
+     ]
+    }
+   },
+   "q35_4b": {
+    "test_media": 3.444,
+    "holdout_media": 3.323,
+    "test_cumple_S6": false,
+    "holdout_cumple_S6": false,
+    "veredicto_igual": true,
+    "por_tarea_veredicto": {
+     "T1": [
+      false,
+      false
+     ],
+     "T2": [
+      true,
+      true
+     ],
+     "T3": [
+      false,
+      false
+     ],
+     "T4": [
+      true,
+      true
+     ]
+    }
+   }
+  }
+ }
+}

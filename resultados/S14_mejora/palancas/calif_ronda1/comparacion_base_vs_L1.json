@@ -1,0 +1,107 @@
+{
+ "base": "base",
+ "candidata": "L1",
+ "calidad": {
+  "base": {
+   "correccion": 3.225,
+   "viabilidad": 2.6,
+   "alineacion": 2.3,
+   "media": 2.708,
+   "por_tarea": {
+    "T1": 1.967,
+    "T2": 2.9,
+    "T3": 3.133,
+    "T4": 2.833
+   },
+   "n": 40
+  },
+  "L1": {
+   "correccion": 4.7,
+   "viabilidad": 4.1,
+   "alineacion": 3.5,
+   "media": 4.1,
+   "por_tarea": {
+    "T2": 4.1
+   },
+   "n": 10
+  }
+ },
+ "pareada_cand_menos_base": {
+  "correccion": {
+   "diferencia": 0.8,
+   "ic95": [
+    0.1,
+    1.6
+   ],
+   "n": 10
+  },
+  "viabilidad": {
+   "diferencia": 1.4,
+   "ic95": [
+    0.8,
+    2.0
+   ],
+   "n": 10
+  },
+  "alineacion": {
+   "diferencia": 1.4,
+   "ic95": [
+    0.6,
+    2.2
+   ],
+   "n": 10
+  },
+  "media": {
+   "diferencia": 1.2,
+   "ic95": [
+    0.633,
+    1.833
+   ],
+   "n": 10
+  }
+ },
+ "pareada_por_tarea": {
+  "T2": {
+   "diferencia": 1.2,
+   "ic95": [
+    0.633,
+    1.833
+   ],
+   "n": 10
+  }
+ },
+ "runner": {
+  "base": {
+   "validez_primer_intento": 0.9889,
+   "n_estructuradas": 90,
+   "fallos_finales": 1,
+   "llamadas": 100,
+   "reintentos": 1,
+   "llamada_p50_s": 0.71,
+   "llamada_p95_s": 4.72,
+   "consulta_p50_s": 2.41,
+   "consulta_p95_s": 5.27,
+   "ttft_p50_ms": 57.45
+  },
+  "L1": {
+   "validez_primer_intento": 0.9889,
+   "n_estructuradas": 90,
+   "fallos_finales": 1,
+   "llamadas": 100,
+   "reintentos": 1,
+   "llamada_p50_s": 0.73,
+   "llamada_p95_s": 4.8,
+   "consulta_p50_s": 2.69,
+   "consulta_p95_s": 5.36,
+   "ttft_p50_ms": 55.4
+  }
+ },
+ "criterio": {
+  "sube_media": true,
+  "ningun_eje_baja_mas_de_0.2": true,
+  "validez_ok": true,
+  "latencia_ok": true,
+  "se_queda": true
+ },
+ "nota": "IC95 bootstrap percentil, 10000 remuestreos por caso; latencia de consulta = suma de llamadas del caso (sin recuperación)"
+}

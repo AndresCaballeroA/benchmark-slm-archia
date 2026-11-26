@@ -1,0 +1,481 @@
+{
+ "hoja": "calif_finalistas/ (una sola hoja ciega, 1 evaluador por ítem, semilla 20261122)",
+ "items": 160,
+ "configuraciones": {
+  "gr_l2c": "barrido/granite4.2-8b-q4_K_M@sin+L2c+descrito/dev-r1",
+  "gr_s16": "barrido/granite4.2-8b-q4_K_M@sin+L2c+L9+L10/dev-r1",
+  "q35_s16": "barrido/qwen3.5-4b-q4_K_M@pila_s16/dev-r1",
+  "q38_s16": "barrido/qwen3.8-27b-q4_K_M@pila_s16/dev-r1"
+ },
+ "calidad": {
+  "gr_l2c": {
+   "correccion": 4.125,
+   "viabilidad": 4.075,
+   "alineacion": 4.175,
+   "media": 4.125,
+   "por_tarea": {
+    "T1": 3.933,
+    "T2": 4.3,
+    "T3": 3.933,
+    "T4": 4.333
+   },
+   "n": 40
+  },
+  "gr_s16": {
+   "correccion": 4.15,
+   "viabilidad": 3.9,
+   "alineacion": 4.15,
+   "media": 4.067,
+   "por_tarea": {
+    "T1": 3.967,
+    "T2": 4.333,
+    "T3": 3.767,
+    "T4": 4.2
+   },
+   "n": 40
+  },
+  "q35_s16": {
+   "correccion": 3.6,
+   "viabilidad": 3.425,
+   "alineacion": 3.525,
+   "media": 3.517,
+   "por_tarea": {
+    "T1": 3.133,
+    "T2": 4.5,
+    "T3": 3.233,
+    "T4": 3.2
+   },
+   "n": 40
+  },
+  "q38_s16": {
+   "correccion": 4.425,
+   "viabilidad": 4.275,
+   "alineacion": 4.275,
+   "media": 4.325,
+   "por_tarea": {
+    "T1": 3.867,
+    "T2": 4.767,
+    "T3": 4.433,
+    "T4": 4.233
+   },
+   "n": 40
+  }
+ },
+ "runner": {
+  "gr_l2c": {
+   "validez_primer_intento": 0.9556,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 4,
+   "llamada_p50_s": 4.21,
+   "llamada_p95_s": 11.69,
+   "consulta_p50_s": 9.51,
+   "consulta_p95_s": 24.46,
+   "ttft_p50_ms": 240.95
+  },
+  "gr_s16": {
+   "validez_primer_intento": 0.9778,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 2,
+   "llamada_p50_s": 4.11,
+   "llamada_p95_s": 11.43,
+   "consulta_p50_s": 9.25,
+   "consulta_p95_s": 24.77,
+   "ttft_p50_ms": 262.05,
+   "validaciones_fallidas": 2,
+   "fallos_por_categoria": {
+    "json_invalido": 2
+   }
+  },
+  "q35_s16": {
+   "validez_primer_intento": 0.9889,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 1,
+   "llamada_p50_s": 2.59,
+   "llamada_p95_s": 5.55,
+   "consulta_p50_s": 4.81,
+   "consulta_p95_s": 13.06,
+   "ttft_p50_ms": 251.4,
+   "validaciones_fallidas": 1,
+   "fallos_por_categoria": {
+    "fuera_de_esquema": 1
+   }
+  },
+  "q38_s16": {
+   "validez_primer_intento": 1.0,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 0,
+   "llamada_p50_s": 12.03,
+   "llamada_p95_s": 30.35,
+   "consulta_p50_s": 29.74,
+   "consulta_p95_s": 53.8,
+   "ttft_p50_ms": 884.0,
+   "validaciones_fallidas": 0,
+   "fallos_por_categoria": {}
+  }
+ },
+ "comparaciones": {
+  "gr_s16_menos_gr_l2c": {
+   "media": {
+    "diferencia": -0.058,
+    "ic95": [
+     -0.184,
+     0.067
+    ],
+    "n": 40
+   },
+   "ejes": {
+    "correccion": {
+     "diferencia": 0.025,
+     "ic95": [
+      -0.15,
+      0.225
+     ],
+     "n": 40
+    },
+    "viabilidad": {
+     "diferencia": -0.175,
+     "ic95": [
+      -0.35,
+      -0.025
+     ],
+     "n": 40
+    },
+    "alineacion": {
+     "diferencia": -0.025,
+     "ic95": [
+      -0.2,
+      0.15
+     ],
+     "n": 40
+    }
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": 0.033,
+     "ic95": [
+      -0.267,
+      0.333
+     ],
+     "n": 10
+    },
+    "T2": {
+     "diferencia": 0.033,
+     "ic95": [
+      0.0,
+      0.1
+     ],
+     "n": 10
+    },
+    "T3": {
+     "diferencia": -0.167,
+     "ic95": [
+      -0.467,
+      0.133
+     ],
+     "n": 10
+    },
+    "T4": {
+     "diferencia": -0.133,
+     "ic95": [
+      -0.4,
+      0.133
+     ],
+     "n": 10
+    }
+   },
+   "archivo": "comparacion_gr_l2c_vs_gr_s16.json"
+  },
+  "q35_s16_menos_gr_s16": {
+   "media": {
+    "diferencia": -0.55,
+    "ic95": [
+     -0.808,
+     -0.267
+    ],
+    "n": 40
+   },
+   "ejes": {
+    "correccion": {
+     "diferencia": -0.55,
+     "ic95": [
+      -0.85,
+      -0.275
+     ],
+     "n": 40
+    },
+    "viabilidad": {
+     "diferencia": -0.475,
+     "ic95": [
+      -0.825,
+      -0.1
+     ],
+     "n": 40
+    },
+    "alineacion": {
+     "diferencia": -0.625,
+     "ic95": [
+      -0.925,
+      -0.3
+     ],
+     "n": 40
+    }
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": -0.833,
+     "ic95": [
+      -1.2,
+      -0.499
+     ],
+     "n": 10
+    },
+    "T2": {
+     "diferencia": 0.167,
+     "ic95": [
+      -0.267,
+      0.8
+     ],
+     "n": 10
+    },
+    "T3": {
+     "diferencia": -0.533,
+     "ic95": [
+      -1.067,
+      0.0
+     ],
+     "n": 10
+    },
+    "T4": {
+     "diferencia": -1.0,
+     "ic95": [
+      -1.4,
+      -0.667
+     ],
+     "n": 10
+    }
+   },
+   "archivo": "comparacion_gr_s16_vs_q35_s16.json"
+  },
+  "q38_s16_menos_gr_s16": {
+   "media": {
+    "diferencia": 0.258,
+    "ic95": [
+     0.058,
+     0.475
+    ],
+    "n": 40
+   },
+   "ejes": {
+    "correccion": {
+     "diferencia": 0.275,
+     "ic95": [
+      0.05,
+      0.5
+     ],
+     "n": 40
+    },
+    "viabilidad": {
+     "diferencia": 0.375,
+     "ic95": [
+      0.1,
+      0.675
+     ],
+     "n": 40
+    },
+    "alineacion": {
+     "diferencia": 0.125,
+     "ic95": [
+      -0.125,
+      0.375
+     ],
+     "n": 40
+    }
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": -0.1,
+     "ic95": [
+      -0.4,
+      0.233
+     ],
+     "n": 10
+    },
+    "T2": {
+     "diferencia": 0.433,
+     "ic95": [
+      0.0,
+      1.0
+     ],
+     "n": 10
+    },
+    "T3": {
+     "diferencia": 0.667,
+     "ic95": [
+      0.4,
+      0.967
+     ],
+     "n": 10
+    },
+    "T4": {
+     "diferencia": 0.033,
+     "ic95": [
+      -0.267,
+      0.333
+     ],
+     "n": 10
+    }
+   },
+   "archivo": "comparacion_gr_s16_vs_q38_s16.json"
+  },
+  "q35_s16_menos_gr_l2c": {
+   "media": {
+    "diferencia": -0.608,
+    "ic95": [
+     -0.867,
+     -0.333
+    ],
+    "n": 40
+   },
+   "ejes": {
+    "correccion": {
+     "diferencia": -0.525,
+     "ic95": [
+      -0.85,
+      -0.175
+     ],
+     "n": 40
+    },
+    "viabilidad": {
+     "diferencia": -0.65,
+     "ic95": [
+      -1.0,
+      -0.275
+     ],
+     "n": 40
+    },
+    "alineacion": {
+     "diferencia": -0.65,
+     "ic95": [
+      -0.9,
+      -0.375
+     ],
+     "n": 40
+    }
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": -0.8,
+     "ic95": [
+      -1.167,
+      -0.433
+     ],
+     "n": 10
+    },
+    "T2": {
+     "diferencia": 0.2,
+     "ic95": [
+      -0.233,
+      0.833
+     ],
+     "n": 10
+    },
+    "T3": {
+     "diferencia": -0.7,
+     "ic95": [
+      -1.1,
+      -0.267
+     ],
+     "n": 10
+    },
+    "T4": {
+     "diferencia": -1.133,
+     "ic95": [
+      -1.467,
+      -0.8
+     ],
+     "n": 10
+    }
+   },
+   "archivo": "comparacion_gr_l2c_vs_q35_s16.json"
+  },
+  "q38_s16_menos_gr_l2c": {
+   "media": {
+    "diferencia": 0.2,
+    "ic95": [
+     0.008,
+     0.417
+    ],
+    "n": 40
+   },
+   "ejes": {
+    "correccion": {
+     "diferencia": 0.3,
+     "ic95": [
+      0.025,
+      0.575
+     ],
+     "n": 40
+    },
+    "viabilidad": {
+     "diferencia": 0.2,
+     "ic95": [
+      -0.075,
+      0.475
+     ],
+     "n": 40
+    },
+    "alineacion": {
+     "diferencia": 0.1,
+     "ic95": [
+      -0.15,
+      0.35
+     ],
+     "n": 40
+    }
+   },
+   "por_tarea": {
+    "T1": {
+     "diferencia": -0.067,
+     "ic95": [
+      -0.367,
+      0.267
+     ],
+     "n": 10
+    },
+    "T2": {
+     "diferencia": 0.467,
+     "ic95": [
+      0.067,
+      1.033
+     ],
+     "n": 10
+    },
+    "T3": {
+     "diferencia": 0.5,
+     "ic95": [
+      0.167,
+      0.867
+     ],
+     "n": 10
+    },
+    "T4": {
+     "diferencia": -0.1,
+     "ic95": [
+      -0.367,
+      0.167
+     ],
+     "n": 10
+    }
+   },
+   "archivo": "comparacion_gr_l2c_vs_q38_s16.json"
+  }
+ }
+}

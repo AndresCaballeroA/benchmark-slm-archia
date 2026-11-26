@@ -1,0 +1,212 @@
+[
+ {
+  "id_ciego": "X151",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición correcta con reproducción de eventos y ejemplos concretos, pero no menciona instantáneas ni proyecciones y omite por completo las desventajas."
+ },
+ {
+  "id_ciego": "X152",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien la secuencia inmutable y la reproducción con ejemplo bancario; sin instantáneas ni proyecciones y las desventajas se reducen a evitarlo en CRUD simple."
+ },
+ {
+  "id_ciego": "X153",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Núcleo y puertos bien definidos, pero afirma pruebas sin mocks y el ejemplo confunde puertos de entrada y salida; no distingue adaptadores primarios y secundarios ni da compromisos."
+ },
+ {
+  "id_ciego": "X154",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien el diagrama de contexto, su clave y la ausencia de detalle interno y temporal, con ejemplo concreto; del TLCD omite las funciones del sistema."
+ },
+ {
+  "id_ciego": "X155",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos, pero no explica cómo se documenta y el ejemplo es vago, sin una relación concreta entre módulos."
+ },
+ {
+  "id_ciego": "X156",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición precisa con elementos, propiedades, bucles y ejemplo concreto de uso entre módulos; no menciona la matriz ni la notación UML para documentarlo."
+ },
+ {
+  "id_ciego": "X157",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Explica bien la dirección de dependencias y el cambio de tecnología, pero el ejemplo mezcla adaptadores de entrada y salida sin distinguirlos y no da compromisos."
+ },
+ {
+  "id_ciego": "X158",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Correcto, con los tres estados, umbral, tiempo de espera y respaldo en un ejemplo concreto de pagos; no menciona compromisos como el ajuste de umbrales."
+ },
+ {
+  "id_ciego": "X159",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre definición, necesidad, hermanos, padre e hijo, recorrido en profundidad o amplitud y elementos puente entre estilos, con ejemplo concreto."
+ },
+ {
+  "id_ciego": "X160",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien la malla y sus funciones con ejemplo de sidecar en Istio, pero no menciona el plano de control ni compromisos o la diferencia con un API gateway."
+ },
+ {
+  "id_ciego": "X161",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Completo, con estados, umbrales numéricos, respaldo y compromisos explícitos; leve imprecisión al atribuir más latencia al estado abierto y limitarlo a dependencias no críticas."
+ },
+ {
+  "id_ciego": "X162",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición correcta, recorridos y elementos puente con ejemplo concreto; no explica por qué una vista completa es demasiado grande para presentarse de una vez."
+ },
+ {
+  "id_ciego": "X163",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Origen y propósito correctos y menciona concurrencia, pero casi no describe la notación, omite el puente entre requisitos y diseño y el ejemplo remite a una figura."
+ },
+ {
+  "id_ciego": "X164",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y ejemplos correctos, pero no trata los compromisos frente al monolito que pide la pregunta ni la propiedad de los datos por servicio."
+ },
+ {
+  "id_ciego": "X165",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Nombra las cuatro vistas y explica bien el análisis global, pero relaciona las vistas con la vista lógica y de proceso de RUP en lugar de los viewtypes correctos."
+ },
+ {
+  "id_ciego": "X166",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Distingue bien variabilidad y dinamismo con puntos de variación, tiempo de enlace, réplicas y reasignación en ejemplos concretos; faltan recomendaciones de documentación."
+ },
+ {
+  "id_ciego": "X167",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define con precisión el estilo, la asimetría y cuatro análisis con ejemplos, pero no contrasta con peer-to-peer como pide la pregunta."
+ },
+ {
+  "id_ciego": "X168",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien la malla y los sidecar con ejemplo concreto de Istio y Envoy, pero omite el plano de control y no menciona compromisos ni la diferencia con un API gateway."
+ },
+ {
+  "id_ciego": "X169",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición correcta con ejemplo de cambio de base de datos, pero afirma pruebas sin mocks, no distingue adaptadores primarios y secundarios ni da compromisos."
+ },
+ {
+  "id_ciego": "X170",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien los statecharts y su anidamiento y concurrencia, pero no da limitaciones, no los contrasta con notaciones de trazas y los ejemplos remiten a figuras."
+ },
+ {
+  "id_ciego": "X171",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica las tres vistas con un ejemplo concreto, pero agrega Sistemas a la sigla, llama esenciales a productos que son de apoyo y mezcla una referencia a Siemens."
+ },
+ {
+  "id_ciego": "X172",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define con precisión la interfaz, las interacciones directas e indirectas, el tiempo de respuesta y qué no exponer, con ejemplo concreto; no menciona distintos interesados."
+ },
+ {
+  "id_ciego": "X173",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y ejemplos correctos, pero omite los compromisos frente al monolito que pide la pregunta y la propiedad de los datos por servicio."
+ },
+ {
+  "id_ciego": "X174",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Definición y criterio de qué exponer correctos, pero breve, sin tiempo de respuesta, sin distintos interesados y sin un ejemplo concreto de interfaz documentada."
+ },
+ {
+  "id_ciego": "X175",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Muy completa: interacciones directas e indirectas, lo provisto y lo requerido, regla de qué exponer, varios documentos por interesado y ejemplo concreto; omite el tiempo de respuesta."
+ },
+ {
+  "id_ciego": "X176",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Lo presenta como criterio medible para guiar el cambio incremental con umbrales concretos, pero no habla de automatización, no da las dimensiones de clasificación ni pruebas en el pipeline."
+ },
+ {
+  "id_ciego": "X177",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Explica bien el propósito, la separación descripción e implementación y las tres vistas, pero llama esenciales a productos de apoyo, la limitación queda parcial y no da ejemplo de uso."
+ },
+ {
+  "id_ciego": "X178",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición, propiedades, bucles y usos correctos, pero el ejemplo solo repite la definición y no explica cómo se documenta con matriz o UML."
+ },
+ {
+  "id_ciego": "X179",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Define bien la extensión de Harel con anidamiento y regiones ortogonales, pero no ubica los modelos completos frente a trazas, no da limitaciones y el ejemplo remite a una figura."
+ },
+ {
+  "id_ciego": "X180",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre definición, necesidad, jerarquía, recorridos, elementos puente y ejemplo bancario detallado con compromisos; confunde al inicio el sentido de la completitud descriptiva."
+ }
+]

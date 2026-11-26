@@ -1,0 +1,14 @@
+{
+  "descripcion": "S12: variantes de cuantizacion (Q4_K_M homogeneo en Phi; Q8_0 de los tres 3B) y modelos de 7 a 8 B en Q4_K_M. Mismo arnes, casos, modos y parametros que corrida3-S10 (descrito con reintento retro, json_schema, 2048 tokens, contexto 8192, temperatura 0, semilla 42). L40-24C, Ollama 0.40.2.",
+  "casos": "../conjunto_evaluacion/casos_sin_T5.jsonl",
+  "resultados": "../resultados",
+  "corpus": "../corpus",
+  "backend": "openai",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "modelos": ["phi3.5:3.8b-mini-instruct-q4_K_M", "qwen2.5:3b-instruct-q8_0", "llama3.2:3b-instruct-q8_0", "phi3.5:3.8b-mini-instruct-q8_0", "qwen2.5:7b-instruct-q4_K_M", "llama3.1:8b-instruct-q4_K_M", "mistral:7b-instruct-v0.3-q4_K_M"],
+  "modos_formato": ["descrito", "json_schema"],
+  "retro_en_modos": ["descrito"],
+  "num_ctx": 8192,
+  "reintentos": 1,
+  "max_tokens": 2048
+}

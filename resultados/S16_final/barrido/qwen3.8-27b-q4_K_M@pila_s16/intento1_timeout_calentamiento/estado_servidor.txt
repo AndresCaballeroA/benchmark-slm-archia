@@ -1,0 +1,1 @@
+ollama reiniciado en frío 2026-11-22T20:26:56Z MAX_LOADED=1 CTX=8192

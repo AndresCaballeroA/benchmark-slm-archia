@@ -1,0 +1,8 @@
+{
+ "optima_r1": "/home/jovyan/paquete_S10/S14_optima/corrida5-optima-r1",
+ "gpt-5-mini": [
+  "corrida3-S10-r1/gpt-5-mini__descrito (T1, T3, T4)",
+  "indice_S10/gpt-5-mini__t2 (corregido_2x2000, r1)"
+ ],
+ "n_gpt": 46
+}

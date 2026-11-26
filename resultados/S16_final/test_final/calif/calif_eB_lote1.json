@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Juicio correcto pero genérico: desacople, complejidad operativa, habilidades y piloto; menciona causa raíz y servicio gestionado sin escenarios medibles, sin dimensionar el broker ni manejo explícito de fallas."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 0,
+  "justificacion": "Define el utility tree como un conjunto de servicios auxiliares, concepto equivocado; no menciona ATAM, atributos, refinamientos, priorización ni escenarios."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Análisis preciso y completo: desacople y escalado de consumidores, latencia y consistencia eventual, Kafka gestionado y capacidad, perfilar causa raíz, SLOs, migración híbrida incremental con idempotencia, DLQ y pruebas de carga."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Elogia la capa de abstracción y la asincronía total sin advertir su costo; reconoce que el requisito es vago y que el servidor grande no ataca la causa, pero no propone réplica para el reporte ni pruebas de carga."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre detección con límite de 5 s, failover en 30 s y replicación síncrona de PostgreSQL con trade-off de latencia; la tercera táctica (circuit breaker con replay de WAL) es confusa y redundante."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Confunde viewtype con viewpoints y vistas genéricas, lista nueve tipos y no reconoce los tres viewtypes de Clements ni la relación con estilos; ejemplos abundantes pero mezclados entre marcos."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Muy concreta en costos, habilidades, alternativas, piloto, causa raíz y pruebas con 10.000 usuarios; se contradice sobre si la asincronía reduce o aumenta la latencia y no fija una meta medible de respuesta."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Acierta en auditoría con event sourcing, sobreingeniería en perfil y configuración y carga para cuatro personas; no trata la consistencia eventual de saldos y respalda la saga para notificaciones, incluso compensando la transferencia."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas con autenticación, trazabilidad y detección en 1 minuto y trade-offs; sobreafirma que mTLS invalida tokens robados sin importar su validez, no incluye autorización y la trazabilidad por correlation IDs es débil."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel a los fragmentos: nombra big bang, ejecución en paralelo y migración por etapas y el tradeoff riesgo frente a costo, con citas correctas y sin atribuirlo a otros libros."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Diagnóstico de causa raíz, adopción solo en flujos asíncronos, consultas síncronas, consumidores idempotentes, piloto, SLI p95 y capacitación; imprecisión menor al validar con 5.000 usuarios cuando la carga ya es 10.000."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Describe solo el proxy de red de consumo (ocultar IP, saltar censura, proxies residenciales); omite el patrón de diseño, sus variantes, la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Tácticas muy concretas (Patroni, synchronous_commit, VIP o balanceador con health checks) con split-brain y latencia como trade-offs; el rank 3 tiene la mayor probabilidad, incoherente, y la tercera táctica repite la primera."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Enumera bien las seis partes pero no explica la medida de respuesta, no distingue escenarios generales y concretos y el ejemplo de disponibilidad carece de valor cuantitativo."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Fiel a los fragmentos sobre técnicas catalogadas, patrones como paquetes de decisiones y tradeoffs en la elección; no dice que la táctica atiende un solo atributo ni que el contexto no trae el contraste explícito de tradeoffs."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala el riesgo del big bang sin reversa, la tecnología no dominada y la operación pospuesta, con fases y métricas; elogia sin fundamento una base distribuida tipo Cassandra y llega a decir que migrar antes de matrículas reduce el riesgo."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tokens cortos con revocación, log de auditoría inmutable y motor de reglas con alerta en menos de 60 s, ranks coherentes y trade-offs claros; afirma sin razón que los tokens cortos frenan el credential stuffing y no incluye autorización."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel a los fragmentos en elementos ambientales, asignación y uso para desempeño y confiabilidad; agrega la co-ubicación como relación sin sustento, omite las relaciones de migración y no advierte que el contexto llega truncado."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición jerárquica correcta, la ubica en ATAM con priorización por importancia y dificultad; el ejemplo tiene atributo y refinamiento pero escenarios sin medida y no nombra la raíz de utilidad."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Usa terminología ajena a PostgreSQL (mirroring), no explicita detección ni replicación síncrona y asegura que el replay de logs garantiza cero pérdidas; balanceo genérico y ranks incoherentes con las probabilidades."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Motor de reglas tributarias, interfaz estable con toggles y suite de regresión con riesgos y costos; mezcla el proveedor de firma dentro del motor de impuestos, no usa adaptador y la suite de pruebas no es táctica de modificabilidad."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición exacta y los tres viewtypes bien caracterizados con cita; no explica la relación viewtype, estilo y vista ni da estilos de ejemplo o un sistema concreto."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición creacional correcta, casos de uso en tiempo de ejecución y lógica compleja, ejemplos concretos; no distingue Factory Method de Abstract Factory ni menciona beneficios o costos."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición fiel con refinamientos, uso en ATAM y priorización por importancia y dificultad; el ejemplo se queda en el refinamiento de seguridad sin escenario medible."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien el patrón Proxy con variantes virtual, protección, remoto y caché y ejemplos concretos; no lo relaciona con la táctica de intermediario ni menciona costos como el salto extra."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "mTLS, JWT cortos con MFA escalonada, auditoría inmutable con identidad del actor y detección de anomalías con alerta en 1 minuto, ranks coherentes y trade-offs explícitos de costo, latencia y falsos positivos."
+ }
+]

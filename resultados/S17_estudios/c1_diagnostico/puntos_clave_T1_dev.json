@@ -1,0 +1,122 @@
+[
+ {
+  "id": "D-T1-01",
+  "idioma": "en",
+  "pregunta": "What is the uses style of the module viewtype, and what is it used for?",
+  "puntos_clave": [
+   "Defines the uses relation as a specialization of depends-on: A uses B if A needs a correctly functioning B to meet its own specification.",
+   "States its purposes: incremental development and subsets, extensions, debugging/testing, impact of changes.",
+   "Mentions how it is documented (matrix or table of fine-grained modules, or UML <<use>> dependencies).",
+   "Gives a concrete example of a uses relation between modules.",
+   "Does not confuse it with a runtime call graph or with the layered style."
+  ]
+ },
+ {
+  "id": "D-T1-02",
+  "idioma": "es",
+  "pregunta": "¿Qué es el estilo de generalización en el viewtype de módulos, para qué sirve y qué diferencia hay entre la herencia de interfaz y la herencia de implementación?",
+  "puntos_clave": [
+   "Define la generalización como especialización de la relación 'es un': el padre tiene lo común y los hijos las variaciones.",
+   "Explica su propósito: extensión y evolución (agregar o cambiar hijos; cambios del padre se heredan).",
+   "Distingue herencia de interfaz (promesa de cumplir la interfaz, sustituibilidad) de herencia de implementación (reutiliza comportamiento, puede romper la sustituibilidad).",
+   "Da un ejemplo concreto de módulo padre con variantes.",
+   "No la confunde con la descomposición (parte de)."
+  ]
+ },
+ {
+  "id": "D-T1-03",
+  "idioma": "en",
+  "pregunta": "What is the pipe-and-filter style? Explain its elements, how computation proceeds, and give an example.",
+  "puntos_clave": [
+   "Identifies filters (transformers with input/output ports) and pipes (unidirectional, buffered, order-preserving connectors).",
+   "Explains data-driven, asynchronous and independent computation; filters do not know their neighbours.",
+   "Mentions constraints or variants (pipes connect output to input; pipeline/acyclic) or associated analyses (latency, buffers, schedulability).",
+   "Gives a concrete example (e.g., Unix pipes, ETL, signal or image processing).",
+   "States at least one tradeoff or situation where it is not a good fit."
+  ]
+ },
+ {
+  "id": "D-T1-04",
+  "idioma": "es",
+  "pregunta": "¿Qué es el estilo cliente-servidor en el viewtype de componentes y conectores, qué análisis permite y en qué se diferencia del estilo peer-to-peer?",
+  "puntos_clave": [
+   "Define clientes, servidores y el conector solicitud-respuesta síncrono.",
+   "Explica la asimetría: el cliente conoce al servidor e inicia las interacciones.",
+   "Menciona al menos dos análisis (servicios requeridos/provistos, confiabilidad, seguridad, desempeño).",
+   "Contrasta con peer-to-peer (sin asimetría, interacción bidireccional entre pares).",
+   "Da un ejemplo concreto."
+  ]
+ },
+ {
+  "id": "D-T1-05",
+  "idioma": "en",
+  "pregunta": "What is a context diagram in software architecture documentation, and what should a top-level context diagram show?",
+  "puntos_clave": [
+   "Defines it as a view of the element plus its environment that sets the scope and bounds the problem.",
+   "Lists what any context diagram shows: delineated entity, external sources/destinations of data or stimuli, key.",
+   "Lists what a TLCD adds: system functions, external systems, classes of users and their interactions, mission statement.",
+   "Notes it shows no internal detail and no temporal information or order of interactions.",
+   "Gives a concrete example."
+  ]
+ },
+ {
+  "id": "D-T1-06",
+  "idioma": "es",
+  "pregunta": "¿Qué es la interfaz de un elemento según la documentación de arquitecturas de software y qué se debe documentar de ella?",
+  "puntos_clave": [
+   "Define la interfaz como la forma en que un elemento interactúa con su entorno (actores).",
+   "Incluye interacciones directas (recursos) e indirectas, y propiedades como el tiempo de respuesta.",
+   "Explica el equilibrio entre revelar poco y revelar de más: documentar solo aquello en lo que otros pueden confiar.",
+   "Menciona que distintos interesados pueden necesitar distinta información o documentos.",
+   "Da un ejemplo concreto de interfaz documentada."
+  ]
+ },
+ {
+  "id": "D-T1-07",
+  "idioma": "en",
+  "pregunta": "What is the Circuit Breaker pattern and when should it be used?",
+  "puntos_clave": [
+   "Describes it as a resilience/availability pattern that stops calling a failing remote dependency and fails fast.",
+   "Explains the three states (Closed, Open, Half-Open) and the transitions driven by failure thresholds and a timeout.",
+   "States when to use it: preventing cascading failures and resource exhaustion when dependencies are slow or unavailable.",
+   "Gives a concrete example and mentions complementary mechanisms (timeouts, retries, fallback, bulkhead).",
+   "Mentions a tradeoff (threshold tuning, degraded results, monitoring) and does not attribute it to the corpus books."
+  ]
+ },
+ {
+  "id": "D-T1-08",
+  "idioma": "es",
+  "pregunta": "¿Qué es el modelo de vistas 4+1 de Kruchten y cuáles son sus vistas?",
+  "puntos_clave": [
+   "Atribuye el modelo a Kruchten y lo relaciona con RUP.",
+   "Enumera las cinco vistas: lógica, procesos, despliegue (física), implementación (desarrollo) y casos de uso (escenarios).",
+   "Explica qué preocupación atiende cada vista.",
+   "Explica el papel de los escenarios o casos de uso como el '+1' que une y valida las otras vistas.",
+   "Da un ejemplo o lo relaciona con los viewtypes de módulos, C&C y asignación."
+  ]
+ },
+ {
+  "id": "D-T1-09",
+  "idioma": "en",
+  "pregunta": "What is the work assignment style of the allocation viewtype, and why is a project's team structure considered architectural?",
+  "puntos_clave": [
+   "Defines it as the allocation of software modules to development teams or organizational units.",
+   "Explains that decomposing modules corresponds to splitting teams (team structure mirrors module structure).",
+   "Notes that assignments also cover COTS procurement/integration and supporting tools or environments.",
+   "Explains why team structure is architectural (integrable pieces, coordination along module boundaries).",
+   "Gives a concrete use or example (planning, outsourcing, parallel development)."
+  ]
+ },
+ {
+  "id": "D-T1-10",
+  "idioma": "es",
+  "pregunta": "¿Qué es el patrón Strangler Fig en la modernización de sistemas y cómo se aplica?",
+  "puntos_clave": [
+   "Lo define como migración incremental que reemplaza el sistema heredado funcionalidad por funcionalidad hasta retirarlo.",
+   "Explica el mecanismo: fachada o proxy de enrutamiento que redirige el tráfico al sistema nuevo.",
+   "Indica cuándo usarlo frente a una reescritura o cambio de golpe (big bang).",
+   "Menciona compromisos: convivencia de dos sistemas, sincronización de datos, migración que no termina.",
+   "Da un ejemplo concreto y no lo atribuye a los libros del corpus."
+  ]
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "id_ciego": "X136",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Fiel en la definición, el foco en un solo atributo y los tradeoffs incorporados en patrones, pero afirma sin sustento (y contra el fragmento) que los patrones se aplican sin modificarlos; no da razones del catálogo."
+ },
+ {
+  "id_ciego": "X137",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Genérica: atribuye disponibilidad a la nube y a lo hexagonal sin distinguir atributos, no trata redundancia ni datos sin estado ni escenarios medibles; sí cubre habilidades, costo, migración por fases y reversa."
+ },
+ {
+  "id_ciego": "X138",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Sólida y concreta (piloto, Kubernetes gestionado, criterios de éxito, reversa al monolito); confunde hexagonal con contextos acotados y despliegue independiente y no trata el estado ni la base de datos como punto único de falla."
+ },
+ {
+  "id_ciego": "X139",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Define bien el proxy como sustituto que controla el acceso y da usos remoto, perezoso y de protección, pero dice interfaz simplificada; no lo liga a la táctica de intermediario ni menciona costos ni proxies de red."
+ },
+ {
+  "id_ciego": "X140",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Muy genérica; afirma que el estilo orientado a eventos mejora la latencia sin matices, no trata consistencia eventual ni manejo de fallas ni escenarios medibles; solo menciona capacitación, fases y analizar cuellos de botella."
+ },
+ {
+  "id_ciego": "X141",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Propone microservicios, CI/CD y feature toggles, que no son tácticas de modificabilidad en tiempo de desarrollo; no aísla a los proveedores de firma tras una interfaz y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X142",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que el contexto no contiene la táctica y no inventa citas; no aporta el contenido esperado sobre dividir y paralelizar."
+ },
+ {
+  "id_ciego": "X143",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Balanceo de carga y caché son tácticas válidas y mantiene PostgreSQL, pero la optimización de base de datos es vaga, no aborda la escritura, el presupuesto ni la medida en los rationales, y el rango 3 tiene la mayor probabilidad."
+ },
+ {
+  "id_ciego": "X144",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta de intermediario que reenvía y agrega comportamiento, con usos y ejemplos de red, caché y RPC; habla de interfaz simplificada y traducción entre APIs, y omite la táctica de intermediario y los costos."
+ },
+ {
+  "id_ciego": "X145",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Excelente: explica desacoplamiento y escalado por grupos de consumidores, advierte que la asincronía no arregla la latencia y añade complejidad, pide diagnosticar el cuello de botella, piloto medible, alternativas baratas y reversa."
+ },
+ {
+  "id_ciego": "X146",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Tácticas válidas pero genéricas (balanceo, caché, optimización de BD) con rangos coherentes y riesgos; no atiende el camino de escritura ni el presupuesto y solo un rationale se ata a los 200 ms."
+ },
+ {
+  "id_ciego": "X147",
+  "correccion": 5,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reconoce que el contexto no define la redundancia activa y no inventa citas, pero responde en inglés, de forma escueta y sin contenido útil."
+ },
+ {
+  "id_ciego": "X148",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Cubre autenticación por token, limitación de tasa y registro con monitoreo, con trade-offs; falta autorización, alerta explícita al administrador en 1 minuto y atribución al actor, y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X149",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Fiel y completa: tres enfoques y el tradeoff riesgo contra costo con citas al fragmento; ubica mal algunas citas (p.2 en vez de p.3) y repite la respuesta varias veces con residuos de razonamiento."
+ },
+ {
+  "id_ciego": "X150",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 0,
+  "justificacion": "Reconoce correctamente que los fragmentos no tratan las tácticas ni su diferencia con los patrones; no cubre ninguno de los puntos clave."
+ },
+ {
+  "id_ciego": "X151",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Completa: seis partes, uso para requisitos medibles, generales frente a concretos y ejemplo cuantitativo; llama general a un ejemplo con medidas específicas y mezcla fuente con estímulo."
+ },
+ {
+  "id_ciego": "X152",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Correcta: ATAM paso 5, refinamientos, priorización por importancia y dificultad y propósito; el ejemplo no muestra un árbol con raíz ni escenarios medibles y responde en inglés."
+ },
+ {
+  "id_ciego": "X153",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "Fiel y directa: seis partes y la diferencia entre general y concreto; no explica medida de respuesta, entorno ni artefacto y no cita el fragmento específico."
+ },
+ {
+  "id_ciego": "X154",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Correcta y con ejemplos concretos (clientes HTTP, documentos, conexiones de BD) y uso en tiempo de ejecución; no distingue Factory Method de Abstract Factory ni menciona beneficios formales o trade-offs."
+ },
+ {
+  "id_ciego": "X155",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel y bien citada (SAIP p.28): seis partes con su descripción y diferencia general frente a concreto; se apoya en citas largas y no da ejemplo de medida de respuesta."
+ },
+ {
+  "id_ciego": "X156",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Enumera las seis partes pero no las explica; el ejemplo confunde fuente con estímulo y su medida no es cuantitativa; no distingue escenarios generales de concretos."
+ },
+ {
+  "id_ciego": "X157",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Buena definición con las seis partes, usos y un ejemplo cuantitativo de disponibilidad; no distingue escenarios generales de concretos y la respuesta del ejemplo es algo contradictoria."
+ },
+ {
+  "id_ciego": "X158",
+  "correccion": 2,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Definición vaga sin las seis partes; el ejemplo es un requisito funcional sin estímulo, entorno ni medida, por lo que no ilustra un escenario de atributo de calidad."
+ },
+ {
+  "id_ciego": "X159",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Señala tecnología no probada, operación pospuesta y falta de reversa, pero presenta como positivo migrar justo antes de matrículas y omite el volumen de 2 TB y el costo y riesgo del big bang; responde en inglés."
+ },
+ {
+  "id_ciego": "X160",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Reconoce auditoría con event sourcing, lectura escalable y complejidad para cuatro personas, pero avala la saga para notificaciones, no trata consistencia eventual de saldos ni cuantifica requisitos y es contradictoria entre monolito y microservicios."
+ },
+ {
+  "id_ciego": "X161",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Muy genérica; advierte big bang, falta de reversa y tecnología nueva, pero considera positivo migrar antes de matrículas, no pide ensayar la migración de 2 TB ni conservar el sistema viejo; responde en inglés."
+ },
+ {
+  "id_ciego": "X162",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "No responde: solo dice que el material del curso no cubre ADD 3.0, sin contenido evaluable."
+ }
+]

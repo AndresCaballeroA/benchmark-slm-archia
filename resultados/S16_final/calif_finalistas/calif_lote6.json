@@ -1,0 +1,177 @@
+[
+ {
+  "id_ciego": "X136",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas de usabilidad bien elegidas (guardado en servidor, cálculo asíncrono con progreso, deshacer), ligadas a los 20 minutos y los 40 s, con riesgos y compromisos concretos."
+ },
+ {
+  "id_ciego": "X137",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Reloj inyectable y simulación del SMS son correctos, pero la táctica principal de contenedores no aísla el reloj ni separa las reglas de reserva; no se liga al presupuesto de 10 minutos."
+ },
+ {
+  "id_ciego": "X138",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala conflictos de escritura, la carga para dos personas, RTO y RPO y propone activo pasivo con pruebas, pero afirma que el respaldo diario sirve para cumplir y no concluye con claridad que el activo activo sobredimensiona."
+ },
+ {
+  "id_ciego": "X139",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Definición correcta y un ejemplo, pero no explica los tres estados, no menciona mecanismos complementarios ni compromisos."
+ },
+ {
+  "id_ciego": "X140",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Buena evaluación del costo para tres personas, piloto incremental y reversa a REST; omite N+1 y meta de latencia medible, y Apollo Federation no envuelve REST directamente."
+ },
+ {
+  "id_ciego": "X141",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y usos correctos y fieles al estilo, pero no menciona cómo se documenta (matriz o UML) y no da un ejemplo concreto."
+ },
+ {
+  "id_ciego": "X142",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Fiel al contexto con citas: técnica de análisis completa, repetición con cargas, puntos calientes y reducción a nivel aceptable con escenarios."
+ },
+ {
+  "id_ciego": "X143",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Muestreo adaptativo y push son pertinentes, pero hay errores de cálculo (sondeo de 10 s no son 6 por hora), mantiene GPS cada 5 s al conducir, el sondeo de respaldo de 60 a 120 s incumple el minuto y no agrupa envíos."
+ },
+ {
+  "id_ciego": "X144",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Responde con fidelidad lo que debe entender el lector y la notación recomendada, con citas, y aclara que no es un plan completo."
+ },
+ {
+  "id_ciego": "X145",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre traducción por adaptadores, broker con reintentos y colas de mensajes muertos y compromisos, pero llama API Gateway a un hub de integración saliente y aplica mal Strangler Fig a la incorporación de transportistas."
+ },
+ {
+  "id_ciego": "X146",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Identifica carreras, interbloqueos, contención y propone pool acotado, resultados por tarea, auditoría y bandera de reversa; falta meta de respuesta medible y comparación explícita con la versión secuencial."
+ },
+ {
+  "id_ciego": "X147",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Técnica y reducción del riesgo fieles al contexto, pero no define la contención, omite reducirla a nivel aceptable y traduce deadlock como muerte en cadena mezclando recomendaciones."
+ },
+ {
+  "id_ciego": "X148",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Enumera con fidelidad los cuatro elementos del modelo de soporte, la notación y el carácter de estrategia, con citas; es redundante y repetitivo."
+ },
+ {
+  "id_ciego": "X149",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien los estados, cuándo usarlo y da ejemplos concretos con fallback, pero no menciona compromisos y confunde agotamiento de recursos con fugas de memoria."
+ },
+ {
+  "id_ciego": "X150",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Atribución a Kruchten y RUP, cinco vistas y sus preocupaciones correctas, pero el papel del +1 como validación queda difuso y no hay ejemplo ni relación con viewtypes."
+ },
+ {
+  "id_ciego": "X151",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Detecta la carga repetida de 300 MB y propone lotes y piloto con reversa, pero contiene errores: dice que serverless elimina el arranque de la JVM, costo exponencial, límites de memoria violados y GraalJS; omite saturación de la base local y la meta medible."
+ },
+ {
+  "id_ciego": "X152",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Definición, conector solicitud respuesta, análisis y ejemplos correctos, pero no contrasta con peer to peer pese a que la pregunta lo pide y la asimetría queda parcial."
+ },
+ {
+  "id_ciego": "X153",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición, contenido de todo diagrama y del TLCD y ausencia de detalle temporal correctos; el ejemplo es genérico y no menciona las funciones del sistema."
+ },
+ {
+  "id_ciego": "X154",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce correctamente que el contexto no cubre Saga y no inventa citas; no agrega explicación general marcada, lo que la deja poco útil."
+ },
+ {
+  "id_ciego": "X155",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto con citas en lo que debe entender el lector y en la notación, pero omite que no es un plan detallado sino requisitos y restricciones."
+ },
+ {
+  "id_ciego": "X156",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define la migración incremental y cuándo usarla con un ejemplo concreto, pero no explica la fachada o proxy de enrutamiento ni menciona compromisos."
+ },
+ {
+  "id_ciego": "X157",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Cubre con fidelidad y citas textuales los cuatro elementos, el enfoque de estrategia general y la notación de texto y tablas."
+ },
+ {
+  "id_ciego": "X158",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Tres tácticas de testabilidad adecuadas (abstracción del SMS, reloj inyectable, base aislada) ligadas al CI y con compromisos; sobreafirma que el mock del SMS resuelve los errores de fecha."
+ },
+ {
+  "id_ciego": "X159",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición, mecanismo de proxy o gateway, cuándo usarlo frente al big bang y ejemplos concretos correctos, pero no menciona compromisos."
+ },
+ {
+  "id_ciego": "X160",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reserva atómica en memoria, cola con respuesta 202 y caché atacan contención y sobrecarga con compromisos claros; DECR no aplica a asientos numerados y la tercera táctica se solapa con la primera."
+ }
+]

@@ -1,0 +1,49 @@
+{
+ "nombre": "pila_v1",
+ "fecha": "2026-10-30",
+ "config": {
+  "nombre": "vigente_v2",
+  "descripcion": "L1 + L2 en T1 y T2 + L3 en T4",
+  "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+  "rag_tareas": [
+   "T1"
+  ],
+  "prompt_t2": "l2",
+  "sistema_por_tarea": [
+   "T4"
+  ]
+ },
+ "recuperacion": {
+  "emb": "q4b",
+  "excluir_indice": true,
+  "hibrido": true,
+  "rerank": "bge",
+  "k": 4,
+  "tau": 0.05,
+  "eleccion": "Mayor recall@5 en dev (0.815) con recall@10 0.852; desempate por sintéticas (recall@5 0.97). Diferencias entre las mejores configuraciones de 1 a 2 consultas de 27 en dev: dentro del ruido. Malla: malla_recuperacion_q06.json y malla_recuperacion.json (4B).",
+  "fecha": "2026-10-30",
+  "tau_eleccion": "Puntaje bge del top-1: fuera de corpus del dev casi siempre < 0.02 (12 de 13); p5 de la primera página de oro en top-4 = 0.082 (dev y sintéticas). Elegido sin mirar el test."
+ },
+ "palancas_que_quedaron": [
+  "L1 (recuperación híbrida 4B + bge, τ 0.05, 4 páginas)",
+  "L2 en T1 y T2",
+  "L3 en T4"
+ ],
+ "descartadas": [
+  "L2 en T3 y T4",
+  "L3 en T1, T2 y T3",
+  "L5 (dos pasos en T3 y T4)"
+ ],
+ "pendientes": [
+  "L4 (few-shot del dev)",
+  "L6 (verificación con RAG)",
+  "L7"
+ ],
+ "nota": "Se registra antes de L4 y L6 porque el ajuste fino va primero en la prioridad del autor; si L4 o L6 se quedan, se registra pila_v2.",
+ "hash_codigo": {
+  "correr_s14.py": "c1e348e85ac5e959",
+  "prompts_s14.py": "31d1f7cd53a06dbe",
+  "prompts.py": "5faa5d1b24c98943",
+  "rag_s14.py": "9237db79e192d572"
+ }
+}

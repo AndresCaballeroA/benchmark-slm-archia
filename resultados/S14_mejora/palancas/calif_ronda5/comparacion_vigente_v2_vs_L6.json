@@ -1,0 +1,119 @@
+{
+ "base": "vigente_v2",
+ "candidata": "L6",
+ "excluidos": [],
+ "tareas": [
+  "T1",
+  "T4"
+ ],
+ "calidad": {
+  "vigente_v2": {
+   "correccion": 3.8,
+   "viabilidad": 2.9,
+   "alineacion": 3.0,
+   "media": 3.233,
+   "por_tarea": {
+    "T1": 3.333,
+    "T4": 3.133
+   },
+   "n": 20
+  },
+  "L6": {
+   "correccion": 3.35,
+   "viabilidad": 2.8,
+   "alineacion": 2.8,
+   "media": 2.983,
+   "por_tarea": {
+    "T1": 3.167,
+    "T4": 2.8
+   },
+   "n": 20
+  }
+ },
+ "pareada_cand_menos_base": {
+  "correccion": {
+   "diferencia": -0.45,
+   "ic95": [
+    -0.75,
+    -0.15
+   ],
+   "n": 20
+  },
+  "viabilidad": {
+   "diferencia": -0.1,
+   "ic95": [
+    -0.35,
+    0.15
+   ],
+   "n": 20
+  },
+  "alineacion": {
+   "diferencia": -0.2,
+   "ic95": [
+    -0.45,
+    0.05
+   ],
+   "n": 20
+  },
+  "media": {
+   "diferencia": -0.25,
+   "ic95": [
+    -0.433,
+    -0.067
+   ],
+   "n": 20
+  }
+ },
+ "pareada_por_tarea": {
+  "T1": {
+   "diferencia": -0.167,
+   "ic95": [
+    -0.433,
+    0.1
+   ],
+   "n": 10
+  },
+  "T4": {
+   "diferencia": -0.333,
+   "ic95": [
+    -0.533,
+    -0.133
+   ],
+   "n": 10
+  }
+ },
+ "runner": {
+  "vigente_v2": {
+   "validez_primer_intento": 0.9889,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 1,
+   "llamada_p50_s": 1.49,
+   "llamada_p95_s": 4.83,
+   "consulta_p50_s": 4.0,
+   "consulta_p95_s": 6.9,
+   "ttft_p50_ms": 71.85
+  },
+  "L6": {
+   "validez_primer_intento": 1.0,
+   "n_estructuradas": 90,
+   "fallos_finales": 0,
+   "llamadas": 100,
+   "reintentos": 0,
+   "llamada_p50_s": 4.34,
+   "llamada_p95_s": 10.96,
+   "consulta_p50_s": 7.57,
+   "consulta_p95_s": 23.8,
+   "ttft_p50_ms": 136.85
+  }
+ },
+ "criterio": {
+  "sube_media": false,
+  "ningun_eje_baja_mas_de_0.2": false,
+  "validez_ok": true,
+  "latencia_ok": true,
+  "se_queda": false
+ },
+ "nota": "IC95 bootstrap percentil, 10000 remuestreos por caso; latencia de consulta = suma de llamadas del caso (sin recuperación)"
+}

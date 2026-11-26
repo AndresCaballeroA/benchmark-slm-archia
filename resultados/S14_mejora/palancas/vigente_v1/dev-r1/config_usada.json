@@ -1,0 +1,29 @@
+{
+  "id_corrida": "dev-r1",
+  "config": {
+    "modelo": "qwen2.5:7b-instruct-q4_K_M",
+    "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json",
+    "rag_tareas": [
+      "T1"
+    ],
+    "prompt_t2": "l2",
+    "sistema_por_tarea": false,
+    "fewshot": "",
+    "max_tokens": 2048,
+    "nombre": "vigente_v1",
+    "descripcion": "L1 + L2 en T1 y T2 (T3 y T4 como la base)"
+  },
+  "casos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/dev.jsonl",
+  "casos_sha256": "11361a235e576e5dd1b6d10c45b2a0f922c694818760cc0bd603b6d1ddbeddda",
+  "modo_formato": "descrito",
+  "retro": true,
+  "num_ctx": 8192,
+  "temperatura": 0,
+  "semilla": 42,
+  "reintentos": 1,
+  "hash_codigo": {
+    "prompts.py": "5faa5d1b24c98943",
+    "correr_s14.py": "9caeb2addb9d5db1",
+    "prompts_s14.py": "31d1f7cd53a06dbe"
+  }
+}

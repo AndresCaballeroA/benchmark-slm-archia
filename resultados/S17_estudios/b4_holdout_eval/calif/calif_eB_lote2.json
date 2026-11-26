@@ -1,0 +1,198 @@
+[
+ {
+  "id_ciego": "X029",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Fiel a los fragmentos, pero es un volcado de citas que no sintetiza, omite grupos y dependencias sin advertir que el contexto está truncado y cita un pasaje irrelevante como modo de construcción."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Se niega a definir el concepto alegando que no está en el texto; no hay contenido evaluable."
+ },
+ {
+  "id_ciego": "X031",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Definición y alcance fieles y bien sintetizados, pero afirma que el texto solo lista State como entidad básica, ignora transiciones y acciones disponibles y no liga el modelo con la confiabilidad."
+ },
+ {
+  "id_ciego": "X032",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Crítica genérica centrada en la falta de justificación; valora el diagrama sin leyenda y el código como documentación, no menciona vistas C&C ni de despliegue ni revisión con contratistas."
+ },
+ {
+  "id_ciego": "X033",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Define bien el dinamismo y sus formas y clasifica el caso, pero no lo distingue de la variabilidad ni explica cómo documentarlo."
+ },
+ {
+  "id_ciego": "X034",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Muy concreta: conflicto inmutabilidad y privacidad, solo hash, firma digital, piloto y costos; no cuestiona a fondo que un solo actor controle todos los nodos y en un punto propone notas en la cadena."
+ },
+ {
+  "id_ciego": "X035",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición, problema y ejemplo correctos, pero no describe formas de composición ni compromisos."
+ },
+ {
+  "id_ciego": "X036",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Critica bien la reunión, el envío tardío y la aprobación por silencio con sugerencias concretas, pero no propone una revisión activa por roles ni menciona su costo."
+ },
+ {
+  "id_ciego": "X037",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Capta la consistencia semántica, el uso arquitectónico y un buen ejemplo clínico, pero confunde entidades con contextos y omite el mapa de contextos y los compromisos."
+ },
+ {
+  "id_ciego": "X038",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Describe bien las responsabilidades con reglas y ejemplo de duplicación, pero no define los requisitos ni explica en qué se diferencian, que era el centro de la pregunta."
+ },
+ {
+  "id_ciego": "X039",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Lo presenta como área de responsabilidades más que como límite de modelo y lenguaje; ejemplo funcional sin término ambiguo, sin relaciones entre contextos ni compromisos."
+ },
+ {
+  "id_ciego": "X040",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 3,
+  "justificacion": "Detecta conexiones por llamada, cadena HTTP y carga para seis personas, pero elogia la escalabilidad y el beneficio para el equipo, sugiere serverless y service mesh y no identifica Tarifas como cuello de botella."
+ },
+ {
+  "id_ciego": "X041",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Correcta sobre responsabilidades, solapamiento y trazabilidad, pero no define los requisitos ni explica la diferencia con ellos."
+ },
+ {
+  "id_ciego": "X042",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Señala bien la falta de experiencia, contratistas y herramientas y propone Java asíncrono, pero avala la plataforma para una carga que es modesta y sugiere Go o Node, que repiten el problema de habilidades."
+ },
+ {
+  "id_ciego": "X043",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Tácticas pertinentes de idempotencia, asincronía y conciliación, pero la idempotencia vía event sourcing es vaga, no hay acuse rápido explícito, los rangos no siguen las probabilidades y no declara compromisos."
+ },
+ {
+  "id_ciego": "X044",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre analítica y auditoría con compromisos genéricos, pero el enmascaramiento de respaldos y la purga del log inmutable no resuelven el problema central y los rangos no siguen las probabilidades."
+ },
+ {
+  "id_ciego": "X045",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto y reconoce que la lista está cortada, pero es repetitiva, filtra razonamiento interno, niega que el contexto trate el punto de vista y omite actividades y el vínculo con la confiabilidad."
+ },
+ {
+  "id_ciego": "X046",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Completa: definición, problema, composición en tiempo de construcción y ejecución con shell, Web Components e iframes, compromisos y cuándo usarlos; algunos umbrales numéricos son arbitrarios."
+ },
+ {
+  "id_ciego": "X047",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Escalado y cola ayudan, pero la prioridad de alarmas es vaga, no hay cola durable ni control de la ráfaga en origen y el circuit breaker que rechaza lecturas contradice el requisito de no perderlas."
+ },
+ {
+  "id_ciego": "X048",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Critica bien la falta de ADR, el diagrama sin leyenda y la transferencia a contratistas, pero no habla de vistas C&C ni de despliegue y mezcla pruebas de carga ajenas a la documentación."
+ },
+ {
+  "id_ciego": "X049",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición vaga sin consistencia de modelo ni lenguaje, ejemplo genérico de dos sistemas, sin relaciones del mapa de contextos ni compromisos."
+ },
+ {
+  "id_ciego": "X050",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre piloto, energía, climatización y pruebas de compatibilidad, pero se contradice al llamar razonable el enlace de 100 Mbps y compatible la compra posterior, y supone un proveedor único que nadie propuso."
+ },
+ {
+  "id_ciego": "X051",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Define correctamente el componente C&C con ejemplo de tuberías y filtros, pero no aborda la relación con el componente UML ni con el de CBSE."
+ },
+ {
+  "id_ciego": "X052",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define bien el dinamismo, clasifica el caso y detalla condiciones, momento de enlace, interfaz y punto de extensión, aunque no lo contrasta con la variabilidad ni nombra las vistas a usar."
+ },
+ {
+  "id_ciego": "X053",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien el conector y defiende modelarlo como tal, pero no trata el framework por nombre, usa un ejemplo forzado y da un criterio equivocado para cuándo usar la representación como componente."
+ },
+ {
+  "id_ciego": "X054",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Definición correcta, pero concluye que un framework complejo debe ser componente, al revés de la guía, y no da razones de abstracción ni de separación de infraestructura."
+ },
+ {
+  "id_ciego": "X055",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Núcleo compartido y plugins van en la dirección correcta, pero monorepo y fusión automática de forks no son tácticas válidas y supone que los feature flags propagan correcciones."
+ },
+ {
+  "id_ciego": "X056",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Reproduce fielmente la tabla de interesados y trata bien CTO y CIO como inferencia, pero clientes, usuarios finales y analistas quedan vagos y no usa la lista ni las vistas de la tabla 22."
+ }
+]

@@ -1,0 +1,376 @@
+{
+ "items": "../resultados/S14_mejora/dev/dev.jsonl",
+ "contra": "test",
+ "n": 40,
+ "descartados": 0,
+ "por_13grama": 0,
+ "por_coseno": 0,
+ "max_coseno_global": 0.7185,
+ "umbral_coseno": 0.85,
+ "n_grama": 13,
+ "modelo_embeddings": "Qwen/Qwen3-Embedding-0.6B",
+ "con_respuesta": true,
+ "nota": "Se quitan las instrucciones fijas de formato del arnes antes de comparar: Return exactly three architectural tactics as a JSON array;.*$ | Devuelve exactamente tres tácticas arquitectónicas como un arreglo JSON;.*$ | Is this (proposal|architectural shift).*$ | ¿(La propuesta|Es una propuesta) .*$",
+ "detalle": [
+  {
+   "id": "D-T1-01",
+   "max_coseno": 0.6796,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-02",
+   "max_coseno": 0.7111,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-03",
+   "max_coseno": 0.4022,
+   "mas_parecido": "T1-05",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-04",
+   "max_coseno": 0.6719,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-05",
+   "max_coseno": 0.4225,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-06",
+   "max_coseno": 0.5385,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-07",
+   "max_coseno": 0.5474,
+   "mas_parecido": "T1-03",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-08",
+   "max_coseno": 0.5635,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-09",
+   "max_coseno": 0.7185,
+   "mas_parecido": "T2-05",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-10",
+   "max_coseno": 0.4649,
+   "mas_parecido": "T2-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-01",
+   "max_coseno": 0.4843,
+   "mas_parecido": "T2-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-02",
+   "max_coseno": 0.5116,
+   "mas_parecido": "T2-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-03",
+   "max_coseno": 0.5245,
+   "mas_parecido": "T2-02",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-04",
+   "max_coseno": 0.5673,
+   "mas_parecido": "T2-05",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-05",
+   "max_coseno": 0.4875,
+   "mas_parecido": "T2-01",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-06",
+   "max_coseno": 0.5229,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-07",
+   "max_coseno": 0.6128,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-08",
+   "max_coseno": 0.4194,
+   "mas_parecido": "T4-03",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-09",
+   "max_coseno": 0.4791,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T2-10",
+   "max_coseno": 0.4925,
+   "mas_parecido": "T4-01",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-01",
+   "max_coseno": 0.4633,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-02",
+   "max_coseno": 0.5044,
+   "mas_parecido": "T3-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-03",
+   "max_coseno": 0.4734,
+   "mas_parecido": "T3-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-04",
+   "max_coseno": 0.5124,
+   "mas_parecido": "T3-02",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-05",
+   "max_coseno": 0.5768,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-06",
+   "max_coseno": 0.5446,
+   "mas_parecido": "T3-01",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-07",
+   "max_coseno": 0.4376,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-08",
+   "max_coseno": 0.6752,
+   "mas_parecido": "T3-02",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-09",
+   "max_coseno": 0.458,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T3-10",
+   "max_coseno": 0.5313,
+   "mas_parecido": "T3-01",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-01",
+   "max_coseno": 0.574,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-02",
+   "max_coseno": 0.5581,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-03",
+   "max_coseno": 0.5211,
+   "mas_parecido": "T3-03",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-04",
+   "max_coseno": 0.448,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-05",
+   "max_coseno": 0.4768,
+   "mas_parecido": "T4-03",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-06",
+   "max_coseno": 0.644,
+   "mas_parecido": "T2-02",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-07",
+   "max_coseno": 0.4481,
+   "mas_parecido": "T2-01",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-08",
+   "max_coseno": 0.5739,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-09",
+   "max_coseno": 0.6002,
+   "mas_parecido": "T4-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T4-10",
+   "max_coseno": 0.5205,
+   "mas_parecido": "T4-02",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  }
+ ]
+}

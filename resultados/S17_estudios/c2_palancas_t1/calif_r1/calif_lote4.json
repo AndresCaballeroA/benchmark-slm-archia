@@ -1,0 +1,212 @@
+[
+ {
+  "id_ciego": "X091",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien la migración incremental y da ejemplos concretos, pero no explica la fachada o proxy de enrutamiento y omite los compromisos; la traducción de strangle como gotee es imprecisa."
+ },
+ {
+  "id_ciego": "X092",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica con precisión los estados y cuándo usarlo, con ejemplos concretos con umbrales y fallback, pero no menciona ningún compromiso como el ajuste de umbrales."
+ },
+ {
+  "id_ciego": "X093",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta pero escueta; el modelo de lectura desnormalizado aparece solo en el ejemplo y faltan la consistencia eventual, la complejidad añadida y que no conviene para CRUD simple."
+ },
+ {
+  "id_ciego": "X094",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre elementos, relaciones asignado a y contención, propiedades requeridas y provistas, uso en check out y check in y un ejemplo concreto, aunque es algo redundante y sin compromisos."
+ },
+ {
+  "id_ciego": "X095",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Buena definición de Harel con jerarquía y regiones ortogonales y ejemplo rico con compromisos, pero no contrasta con notaciones de trazas ni menciona la limitación de transiciones instantáneas; ubicarlo en un viewpoint de concurrencia es impreciso."
+ },
+ {
+  "id_ciego": "X096",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien la relación es un, módulos abstractos, extensión y evolución y distingue los dos tipos de herencia con ejemplo concreto, aunque no nombra la sustituibilidad ni la diferencia con la descomposición."
+ },
+ {
+  "id_ciego": "X097",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Define bien alcance y límites, lo que muestra y que no tiene detalle interno ni temporal, pero omite las funciones del sistema en el TLCD, trata la declaración de misión como opcional y el ejemplo es genérico."
+ },
+ {
+  "id_ciego": "X098",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Buena cobertura de características, ventajas y compromisos con ejemplo detallado y saga, pero no menciona que cada servicio es dueño de sus datos ni el riesgo de monolito distribuido; el ejemplo de consistencia pedido y envío con stock es algo confuso."
+ },
+ {
+  "id_ciego": "X099",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Correcta en elementos, relaciones asignado a y contención jerárquica y uso en desarrollo, pero no menciona propiedades y el ejemplo es genérico."
+ },
+ {
+  "id_ciego": "X100",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien la relación de descomposición, sus reglas, visibilidad y el ejemplo A-7E con ocultamiento de información, pero no señala que no basta para el análisis de impacto y afirma sin sustento que la visibilidad externa es el valor por defecto."
+ },
+ {
+  "id_ciego": "X101",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Distingue con precisión variabilidad y dinamismo, cubre puntos de variación, tiempos de enlace, réplicas, reasignación y guía de variabilidad con ejemplos y compromisos, aunque responde en inglés a una pregunta en español."
+ },
+ {
+  "id_ciego": "X102",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Explica bien la capa de comunicación, los sidecars, varias funciones trasladadas y los compromisos con ejemplo concreto en Kubernetes, pero no menciona el plano de control; responde en inglés a una pregunta en español."
+ },
+ {
+  "id_ciego": "X103",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Define la vista combinada y distingue bien híbrido de overlay con ejemplos de mismo y distinto viewtype, pero no trata el compromiso entre claridad y costo de sincronizar vistas ni la necesidad de un interesado."
+ },
+ {
+  "id_ciego": "X104",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien la saga y las compensaciones con un ejemplo concreto, pero no responde la diferencia entre coreografía y orquestación pedida y apenas menciona los compromisos."
+ },
+ {
+  "id_ciego": "X105",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica rutas, contención y utilidad para concurrencia con ejemplo y límites, pero no describe la notación (inicio, fin, responsabilidades, stubs), traduce mal la idea central y llama deadlock a lo que es una condición de carrera."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Define la migración incremental, menciona gateway o rutas y la contrasta con migrar de una vez, con ejemplos concretos, pero no menciona compromisos como convivencia o sincronización de datos."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Correcta con los tres estados descritos en un ejemplo concreto con fallback y tiempo de espera, pero no menciona compromisos como el ajuste de umbrales o el monitoreo."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Confunde la función de aptitud de arquitectura evolutiva con la de algoritmos genéticos para elegir diseños candidatos; no habla de verificaciones automatizadas, erosión, dimensiones ni implementaciones en el pipeline."
+ },
+ {
+  "id_ciego": "X109",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Enumera bien las siete reglas y el ejemplo incluye clave de notación y revisión con usuarios, pero el porqué de cada regla es superficial, no explica la ambigüedad ni las alternativas descartadas y añade prescripciones rígidas que el libro no plantea."
+ },
+ {
+  "id_ciego": "X110",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Define bien la completitud y su uso para restricciones en capas, pero no contrasta con la estrategia sin completitud, no dice que debe declararse en la clave y afirma erróneamente que un refinamiento puede agregar la relación ausente; responde en inglés y cita figuras que el usuario no ve."
+ },
+ {
+  "id_ciego": "X111",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Describe con precisión filtros, tuberías, cómputo dirigido por datos, variantes y el ejemplo Unix, pero no menciona ningún compromiso o caso en que no conviene y el ejemplo dice que los datos llegan a ls."
+ },
+ {
+  "id_ciego": "X112",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien los ADL y describe varios con rasgos distintivos, pero no menciona ninguna limitación pedida en la pregunta ni da un ejemplo de uso concreto; alude a un contexto inexistente."
+ },
+ {
+  "id_ciego": "X113",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define la vista combinada y distingue bien híbrido de overlay con ejemplos de mapeo, pero apenas dice cuándo combinar (sin mapeo claro, relación fuerte ni interesado) y omite los compromisos."
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Explica bien la capa, los sidecars, el plano de control y las funciones que traslada, pero no menciona compromisos ni la diferencia con un API gateway y el ejemplo es genérico; responde en inglés a una pregunta en español."
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Define bien la secuencia inmutable, la reproducción y las ventajas con ejemplos concretos, pero omite por completo las desventajas pedidas y las instantáneas; presenta la consistencia entre componentes como beneficio y responde en inglés."
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Atribuye bien la notación a Buhr, explica comunicación, concurrencia y deadlock por rutas opuestas y su paso a diagramas de interacción, pero no describe los símbolos (inicio, fin, responsabilidades, stubs) y el ejemplo remite a una figura que el usuario no ve."
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Define el aislamiento del núcleo con puertos y adaptadores y da un ejemplo concreto de pagos, pero no distingue adaptadores primarios y secundarios, no explica la dirección de dependencias ni da compromisos, y sugiere que los adaptadores de UI implementan puertos."
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica con detalle el propósito, las tres vistas, los productos esenciales y de apoyo y la limitación con planes A y B, pero no da un ejemplo concreto de uso y agrega detalles dudosos como las vistas de Siemens."
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien el backend por cliente y cuándo usarlo con ejemplos concretos de banca, pero no menciona que la lógica de negocio queda en servicios compartidos, la propiedad del equipo ni la duplicación como compromiso."
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Enumera las siete reglas con un ejemplo práctico para cada una, incluidas claves de notación, alternativas, actualización en revisiones programadas y revisión con usuarios, aunque el porqué de escribir para el lector es débil y cita páginas sin respaldo."
+ }
+]

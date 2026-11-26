@@ -1,0 +1,327 @@
+{
+ "conjunto": "resultados/S17_estudios/holdout/holdout_fresco.jsonl",
+ "sha256": "aafec09ebc70c901862a39c4ea9fa266b883ae2cb5e450d487d23e04de85bb2d",
+ "sellado": "2026-11-24 17:22 hora de Colombia",
+ "n_total": 32,
+ "conteos": {
+  "tarea": {
+   "T1": 8,
+   "T2": 8,
+   "T3": 8,
+   "T4": 8
+  },
+  "idioma": {
+   "en": 16,
+   "es": 16
+  },
+  "cobertura": {
+   "fuera_de_corpus": 8,
+   "indexado": 16,
+   "no_indexado": 8
+  },
+  "origen": {
+   "libro_discusion": 12,
+   "redactado_S17": 20
+  },
+  "esquema_archia": {
+   "TACTICS_ARRAY_SCHEMA": 8,
+   "evaluatorSchema": 8,
+   "investigatorSchema": 8,
+   "texto_con_fuentes": 8
+  },
+  "verificacion": {
+   "OK": 32
+  }
+ },
+ "por_tarea": {
+  "T1": {
+   "n": 8,
+   "idioma": {
+    "en": 4,
+    "es": 4
+   },
+   "cobertura": {
+    "fuera_de_corpus": 3,
+    "indexado": 5
+   },
+   "origen": {
+    "libro_discusion": 5,
+    "redactado_S17": 3
+   }
+  },
+  "T2": {
+   "n": 8,
+   "idioma": {
+    "en": 4,
+    "es": 4
+   },
+   "cobertura": {
+    "fuera_de_corpus": 1,
+    "indexado": 4,
+    "no_indexado": 3
+   },
+   "origen": {
+    "libro_discusion": 7,
+    "redactado_S17": 1
+   }
+  },
+  "T3": {
+   "n": 8,
+   "idioma": {
+    "en": 4,
+    "es": 4
+   },
+   "cobertura": {
+    "fuera_de_corpus": 2,
+    "indexado": 4,
+    "no_indexado": 2
+   },
+   "origen": {
+    "redactado_S17": 8
+   }
+  },
+  "T4": {
+   "n": 8,
+   "idioma": {
+    "en": 4,
+    "es": 4
+   },
+   "cobertura": {
+    "fuera_de_corpus": 2,
+    "indexado": 3,
+    "no_indexado": 3
+   },
+   "origen": {
+    "redactado_S17": 8
+   }
+  }
+ },
+ "preguntas_de_los_libros": {
+  "n_casos": 12,
+  "nota": "Casos con origen libro_discusion: la pregunta viene de una sección 'Discussion Questions' (EVAL) o de un ítem de la sección 'CHECKLIST' (SSA18, SSA20, SSA21) del libro, traducida o adaptada; la pregunta original queda en 'notas'. SSA20 p16-p17: los ítems usados empiezan en p16 y siguen en p17. Además, 2 casos T4 redactados usan una pregunta de discusión solo como semilla (EVAL p317, SAIP p37) y cuentan como redactado_S17.",
+  "por_libro": {
+   "EVAL": {
+    "n_casos": 9,
+    "paginas": [
+     52,
+     65,
+     124,
+     156,
+     177,
+     208
+    ]
+   },
+   "SSA18": {
+    "n_casos": 1,
+    "paginas": [
+     22
+    ]
+   },
+   "SSA20": {
+    "n_casos": 1,
+    "paginas": [
+     16,
+     17
+    ]
+   },
+   "SSA21": {
+    "n_casos": 1,
+    "paginas": [
+     28
+    ]
+   }
+  },
+  "semillas_en_casos_redactados": {
+   "EVAL": [
+    317
+   ],
+   "SAIP": [
+    37
+   ]
+  }
+ },
+ "descontaminacion": {
+  "contra": "test,dev",
+  "umbral_coseno": 0.85,
+  "n_grama": 13,
+  "modelo_embeddings": "Qwen/Qwen3-Embedding-0.6B",
+  "con_respuesta": true,
+  "intentos": [
+   {
+    "intento": 1,
+    "archivo": "descontaminacion_holdout.json",
+    "n": 32,
+    "descartados": 0,
+    "por_13grama": 0,
+    "por_coseno": 0,
+    "max_coseno_global": 0.818
+   }
+  ],
+  "n_intentos": 1,
+  "max_coseno_global": 0.818,
+  "por_caso": [
+   {
+    "id": "H-T1-01",
+    "max_coseno": 0.5411,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-02",
+    "max_coseno": 0.818,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-03",
+    "max_coseno": 0.536,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-04",
+    "max_coseno": 0.7581,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-05",
+    "max_coseno": 0.6392,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-06",
+    "max_coseno": 0.4765,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-07",
+    "max_coseno": 0.5967,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T1-08",
+    "max_coseno": 0.5254,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-01",
+    "max_coseno": 0.5502,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-02",
+    "max_coseno": 0.7295,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-03",
+    "max_coseno": 0.4574,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-04",
+    "max_coseno": 0.5926,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-05",
+    "max_coseno": 0.6027,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-06",
+    "max_coseno": 0.5631,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-07",
+    "max_coseno": 0.6072,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T2-08",
+    "max_coseno": 0.546,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-01",
+    "max_coseno": 0.5968,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-02",
+    "max_coseno": 0.4666,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-03",
+    "max_coseno": 0.5658,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-04",
+    "max_coseno": 0.5394,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-05",
+    "max_coseno": 0.695,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-06",
+    "max_coseno": 0.5466,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-07",
+    "max_coseno": 0.6206,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T3-08",
+    "max_coseno": 0.5631,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-01",
+    "max_coseno": 0.6126,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-02",
+    "max_coseno": 0.508,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-03",
+    "max_coseno": 0.5176,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-04",
+    "max_coseno": 0.5484,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-05",
+    "max_coseno": 0.4548,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-06",
+    "max_coseno": 0.6462,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-07",
+    "max_coseno": 0.5369,
+    "n_13gramas_compartidos": 0
+   },
+   {
+    "id": "H-T4-08",
+    "max_coseno": 0.5665,
+    "n_13gramas_compartidos": 0
+   }
+  ]
+ },
+ "verificacion_contra_corpus": "Cada caso con fuentes se verificó leyendo las páginas citadas y con una comprobación automática de términos clave en esas páginas (0 fallos); los casos fuera_de_corpus se comprobaron con grep -ril en los seis libros. Los 32 casos quedaron con verificacion OK.",
+ "confidencialidad": "Este informe no contiene preguntas, respuestas, conceptos ni n-gramas de los casos."
+}

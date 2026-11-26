@@ -1,0 +1,202 @@
+{
+ "items": "../resultados/S17_estudios/c2_palancas_t1/dev_T1_nuevos_borrador.jsonl",
+ "contra": "test,dev,../resultados/S17_estudios/holdout/holdout_fresco.jsonl",
+ "n": 20,
+ "descartados": 2,
+ "por_13grama": 2,
+ "por_coseno": 2,
+ "max_coseno_global": 0.9804,
+ "umbral_coseno": 0.85,
+ "n_grama": 13,
+ "modelo_embeddings": "Qwen/Qwen3-Embedding-0.6B",
+ "con_respuesta": true,
+ "nota": "Se quitan las instrucciones fijas de formato del arnes antes de comparar: Return exactly three architectural tactics as a JSON array;.*$ | Devuelve exactamente tres tácticas arquitectónicas como un arreglo JSON;.*$ | Is this (proposal|architectural shift).*$ | ¿(La propuesta|Es una propuesta) .*$",
+ "detalle": [
+  {
+   "id": "D-T1-11",
+   "max_coseno": 0.5994,
+   "mas_parecido": "D-T1-01",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-12",
+   "max_coseno": 0.9074,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 7,
+   "ejemplo_13grama": "",
+   "descartado": true,
+   "motivo": [
+    "13grama",
+    "coseno"
+   ]
+  },
+  {
+   "id": "D-T1-13",
+   "max_coseno": 0.5894,
+   "mas_parecido": "T4-05",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-14",
+   "max_coseno": 0.7743,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-15",
+   "max_coseno": 0.658,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-16",
+   "max_coseno": 0.5459,
+   "mas_parecido": "T4-05",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-17",
+   "max_coseno": 0.6083,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-18",
+   "max_coseno": 0.5861,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-19",
+   "max_coseno": 0.5734,
+   "mas_parecido": "T4-02",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-20",
+   "max_coseno": 0.603,
+   "mas_parecido": "T2-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-21",
+   "max_coseno": 0.5617,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-22",
+   "max_coseno": 0.7295,
+   "mas_parecido": "D-T2-10",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-23",
+   "max_coseno": 0.5933,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-24",
+   "max_coseno": 0.5297,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-25",
+   "max_coseno": 0.5525,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-26",
+   "max_coseno": 0.9804,
+   "mas_parecido": "holdout",
+   "n_13gramas_compartidos": 2,
+   "ejemplo_13grama": "",
+   "descartado": true,
+   "motivo": [
+    "13grama",
+    "coseno"
+   ]
+  },
+  {
+   "id": "D-T1-27",
+   "max_coseno": 0.4712,
+   "mas_parecido": "D-T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-28",
+   "max_coseno": 0.7214,
+   "mas_parecido": "T1-06",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-29",
+   "max_coseno": 0.4667,
+   "mas_parecido": "T2-04",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  },
+  {
+   "id": "D-T1-30",
+   "max_coseno": 0.6062,
+   "mas_parecido": "D-T4-08",
+   "n_13gramas_compartidos": 0,
+   "ejemplo_13grama": "",
+   "descartado": false,
+   "motivo": []
+  }
+ ]
+}

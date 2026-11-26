@@ -1,0 +1,163 @@
+{
+ "generado_con": "arnes/e2_sistema_s17.py",
+ "corridas": {
+  "r1": {
+   "n": 21,
+   "latencia_p50_s": 19.77,
+   "latencia_p95_s": 38.0,
+   "latencia_max_s": 69.15,
+   "consultas_con_error": 0,
+   "ids_con_error": [],
+   "llamadas_chat_por_consulta": 5.0,
+   "llamadas_chat_total": 105,
+   "llamadas_chat_fallidas": 0,
+   "llamadas_estructuradas": 80,
+   "llamadas_embeddings": 0,
+   "por_tarea_p50_s": {
+    "T1": 9.54,
+    "T2": 15.93,
+    "T3": 24.51,
+    "T4": 35.1
+   },
+   "proxy_peticiones": 105,
+   "proxy_destinos": [
+    "ollama"
+   ],
+   "proxy_errores": 0,
+   "vram_total_al_terminar_mib": 20796,
+   "ollama_ps": {
+    "granite4.2:8b-q4_K_M": {
+     "size_vram_gb": 6.68,
+     "context_length": 8192
+    },
+    "qwen2.5:7b-instruct-q4_K_M": {
+     "size_vram_gb": 4.09,
+     "context_length": 8192
+    }
+   }
+  },
+  "r2": {
+   "n": 21,
+   "latencia_p50_s": 19.68,
+   "latencia_p95_s": 32.8,
+   "latencia_max_s": 35.49,
+   "consultas_con_error": 0,
+   "ids_con_error": [],
+   "llamadas_chat_por_consulta": 5.0,
+   "llamadas_chat_total": 105,
+   "llamadas_chat_fallidas": 0,
+   "llamadas_estructuradas": 80,
+   "llamadas_embeddings": 0,
+   "por_tarea_p50_s": {
+    "T1": 9.43,
+    "T2": 15.88,
+    "T3": 24.44,
+    "T4": 28.58
+   },
+   "proxy_peticiones": 105,
+   "proxy_destinos": [
+    "ollama"
+   ],
+   "proxy_errores": 0,
+   "vram_total_al_terminar_mib": 16401,
+   "ollama_ps": {
+    "granite4.2:8b-q4_K_M": {
+     "size_vram_gb": 6.68,
+     "context_length": 8192
+    }
+   }
+  },
+  "r3": {
+   "n": 21,
+   "latencia_p50_s": 19.67,
+   "latencia_p95_s": 32.77,
+   "latencia_max_s": 35.58,
+   "consultas_con_error": 0,
+   "ids_con_error": [],
+   "llamadas_chat_por_consulta": 5.0,
+   "llamadas_chat_total": 105,
+   "llamadas_chat_fallidas": 0,
+   "llamadas_estructuradas": 80,
+   "llamadas_embeddings": 0,
+   "por_tarea_p50_s": {
+    "T1": 9.47,
+    "T2": 15.92,
+    "T3": 24.29,
+    "T4": 28.55
+   },
+   "proxy_peticiones": 105,
+   "proxy_destinos": [
+    "ollama"
+   ],
+   "proxy_errores": 0,
+   "vram_total_al_terminar_mib": 16401,
+   "ollama_ps": {
+    "granite4.2:8b-q4_K_M": {
+     "size_vram_gb": 6.68,
+     "context_length": 8192
+    }
+   }
+  }
+ },
+ "S16_sin_parche": {
+  "n": 21,
+  "latencia_p50_s": 23.18,
+  "latencia_p95_s": 44.58,
+  "latencia_max_s": 64.24,
+  "consultas_con_error": 2,
+  "ids_con_error": [
+   "T4-04",
+   "T4-05"
+  ],
+  "llamadas_chat_por_consulta": 4.86,
+  "llamadas_chat_total": 102,
+  "llamadas_chat_fallidas": 2,
+  "llamadas_estructuradas": 80,
+  "llamadas_embeddings": 0,
+  "por_tarea_p50_s": {
+   "T1": 19.26,
+   "T2": 19.1,
+   "T3": 23.42,
+   "T4": 35.37
+  },
+  "proxy_peticiones": 102,
+  "proxy_destinos": [
+   "ollama"
+  ],
+  "proxy_errores": 2,
+  "vram_total_al_terminar_mib": 21287,
+  "ollama_ps": {
+   "granite4.2:8b-q4_K_M": {
+    "size_vram_gb": 6.68,
+    "context_length": 8192
+   },
+   "qwen2.5:7b-instruct-q4_K_M": {
+    "size_vram_gb": 5.13,
+    "context_length": 8192
+   }
+  }
+ },
+ "total_3_corridas": {
+  "n": 63,
+  "latencia_p50_s": 19.68,
+  "latencia_p95_s": 35.45,
+  "latencia_max_s": 69.15,
+  "consultas_con_error": 0,
+  "ids_con_error": [],
+  "llamadas_chat_por_consulta": 5.0,
+  "llamadas_chat_total": 315,
+  "llamadas_chat_fallidas": 0,
+  "llamadas_estructuradas": 240,
+  "llamadas_embeddings": 0,
+  "por_tarea_p50_s": {
+   "T1": 9.43,
+   "T2": 15.92,
+   "T3": 24.34,
+   "T4": 30.86
+  },
+  "proxy_peticiones": 315,
+  "proxy_destinos": [
+   "ollama"
+  ]
+ }
+}

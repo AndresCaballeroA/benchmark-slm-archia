@@ -1,0 +1,212 @@
+[
+  {
+    "id_ciego": "X031",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Definición y compensaciones correctas con ejemplo concreto y consistencia eventual, pero omite por completo la diferencia entre coreografía y orquestación."
+  },
+  {
+    "id_ciego": "X032",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Explica bien el análisis global y la documentación de apoyo, pero llama a la vista de código 'deployment', describe vagamente la de ejecución y no relaciona las vistas con viewtypes ni estilos."
+  },
+  {
+    "id_ciego": "X033",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define y contrasta bien ambas estrategias, cuándo usar cada una y cómo declararlas en la clave; el ejemplo es el abstracto A, B, C y no menciona el costo de diagramas más cargados."
+  },
+  {
+    "id_ciego": "X034",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Describe con precisión rutas, responsabilidades, stubs, concurrencia y el ejemplo de telefonía con usos y límites; no menciona inicio y fin de ruta ni el puente explícito entre requisitos y diseño detallado."
+  },
+  {
+    "id_ciego": "X035",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Definición, interacciones directas e indirectas, tiempo de respuesta y promesa de estabilidad correctos con ejemplo concreto; no menciona que distintos interesados requieren documentos distintos."
+  },
+  {
+    "id_ciego": "X036",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Distingue correctamente quién y cuándo decide, cubre puntos de variación, tiempo de enlace, creación y reasignación con condiciones, recomendaciones y ejemplos de ambos casos con compromisos."
+  },
+  {
+    "id_ciego": "X037",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Define el núcleo aislado con puertos y adaptadores, pero no distingue adaptadores primarios y secundarios, no da compromisos ni relación con Onion o Clean, afirma pruebas sin mocks y el ejemplo confunde puertos de entrada y salida."
+  },
+  {
+    "id_ciego": "X038",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre la relación es un, extensión y evolución, herencia de interfaz frente a implementación y ejemplo concreto sin confundirla con descomposición; afirma de forma dudosa que los hijos pueden no implementar operaciones nuevas del padre."
+  },
+  {
+    "id_ciego": "X039",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Explica estados anidados, regiones ortogonales, límite de tiempo cero y da ejemplo con restricción de apagado; no menciona a Harel, el etiquetado evento y acción ni el contraste con notaciones de trazas."
+  },
+  {
+    "id_ciego": "X040",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Definición, reproducción, ventajas, desventajas y ejemplo concretos con cuándo evitarlo; omite proyecciones y presenta como ventaja no guardar instantáneas, lo que es impreciso."
+  },
+  {
+    "id_ciego": "X041",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre relación es parte de, un solo padre y sin ciclos, visibilidad, los tres criterios, usos y límite para análisis de impacto, con el ejemplo A-7E bien explicado."
+  },
+  {
+    "id_ciego": "X042",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre definición, motivo, hermanos y padre e hijo con recorridos y relaciones entre vistas con ejemplo; en el ejemplo llama elemento puente a lo que es un padre e hijo entre vistas y mezcla completitud descriptiva sin necesidad."
+  },
+  {
+    "id_ciego": "X043",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Define bien clientes, servidores, conector síncrono, asimetría, cuatro análisis y contraste con peer-to-peer; el ejemplo es genérico (EJB, N capas) y no hay compromisos."
+  },
+  {
+    "id_ciego": "X044",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Explica sidecars, funciones, compromisos y un ejemplo detallado de comercio electrónico; no menciona el plano de control y presenta Istio como si fuera el proxy sidecar."
+  },
+  {
+    "id_ciego": "X045",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Migración incremental, cuándo usarla frente a reescritura, compromisos y ejemplo bancario detallado; no nombra la fachada o proxy de enrutamiento y usa metáforas confusas sobre el árbol."
+  },
+  {
+    "id_ciego": "X046",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Distingue correctamente variabilidad y dinamismo, puntos de variación con tiempo de enlace, creación, réplicas y reasignación con condiciones y ejemplos concretos; las recomendaciones de documentación quedan implícitas y no hay compromisos."
+  },
+  {
+    "id_ciego": "X047",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Atribuye a Kruchten y RUP, enumera y explica las cinco vistas y el papel integrador de los casos de uso con ejemplo hospitalario; no aborda compromisos ni el papel de validación."
+  },
+  {
+    "id_ciego": "X048",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define correctamente la relación uses, sus propósitos y da un ejemplo concreto con subconjuntos y ciclos; no menciona cómo se documenta (matriz, tabla o UML use)."
+  },
+  {
+    "id_ciego": "X049",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Separación de modelos, proyecciones desnormalizadas asíncronas, cuándo aplicarlo y cuándo no, compromisos y ejemplo concreto, todo correcto."
+  },
+  {
+    "id_ciego": "X050",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Identifica bien el marco, las tres vistas, la separación descripción e implementación y los productos; la limitación sobre software queda difusa, los productos esenciales citados son imprecisos y no hay ejemplo concreto."
+  },
+  {
+    "id_ciego": "X051",
+    "correccion": 5,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición, sidecars, plano de control y funciones correctos, pero no menciona compromisos ni la diferencia con un API gateway y el ejemplo es una descripción genérica."
+  },
+  {
+    "id_ciego": "X052",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 3,
+    "justificacion": "Define bien componentes, conector síncrono y asimetría con ejemplo y compromisos, pero no presenta explícitamente los análisis que permite el estilo ni nombra el contraste con peer-to-peer."
+  },
+  {
+    "id_ciego": "X053",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Filtros, tuberías, computación dirigida por datos, restricciones y ejemplos concretos correctos; no indica ningún compromiso ni situación donde no conviene."
+  },
+  {
+    "id_ciego": "X054",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Definición, reproducción, ventajas y ejemplos concretos, pero no menciona ninguna desventaja ni instantáneas y lo asocia dudosamente a consistencia entre componentes distribuidos."
+  },
+  {
+    "id_ciego": "X055",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Definición, interacciones, interfaces provistas y requeridas, equilibrio y regla práctica con ejemplo concreto; la idea de que la vista de asignación de trabajo documenta el init es dudosa y no trata documentos por interesado."
+  },
+  {
+    "id_ciego": "X056",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Define bien la función como criterio medible para guiar el cambio, con usos en CI y ejemplos de latencia y acoplamiento; omite las dimensiones (atómica, holística, disparada, continua) y a los autores."
+  },
+  {
+    "id_ciego": "X057",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Enumera las siete reglas correctamente pero no explica por qué importa cada una, atribuye la clave de notación a la regla 4 en vez de la de ambigüedad y simplifica la regla de actualización."
+  },
+  {
+    "id_ciego": "X058",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Definición y propósitos correctos y fieles, pero sin ejemplo concreto de módulos, sin indicar cómo se documenta y sin compromisos más allá de los ciclos."
+  },
+  {
+    "id_ciego": "X059",
+    "correccion": 2,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Confunde la función de aptitud de la arquitectura evolutiva con una búsqueda de variantes por puntaje al estilo de computación evolutiva; trae compromisos y ejemplo concreto pero omite dimensiones y erosión."
+  },
+  {
+    "id_ciego": "X060",
+    "correccion": 5,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Backend por tipo de cliente, agregación y adaptación con lógica en servicios centrales, cuándo usarlo, compromisos y ejemplo de tres BFF muy concreto."
+  }
+]

@@ -1,0 +1,28 @@
+{"t": 1795562972.458803, "q": "What is ADD 3.0?", "k": 4, "tau": 0.05, "n": 0, "s": 0.728}
+{"t": 1795562978.8861885, "q": "What is a proxy used for in software architecture?", "k": 4, "tau": 0.05, "n": 0, "s": 0.101}
+{"t": 1795562986.719216, "q": "In what case is the Factory pattern used?", "k": 4, "tau": 0.05, "n": 0, "s": 0.111}
+{"t": 1795562994.7351987, "q": "¿Qué es un escenario de atributo de calidad? Explica sus partes, en qué casos se usa y da un ejemplo.", "k": 4, "tau": 0.05, "n": 4, "s": 0.151}
+{"t": 1795563012.5473397, "q": "¿Qué es un utility tree en arquitectura de software, para qué se usa y cómo se vería un ejemplo?", "k": 4, "tau": 0.05, "n": 2, "s": 0.111}
+{"t": 1795563025.799857, "q": "¿Qué es un viewtype en la documentación de arquitecturas de software y qué ejemplos existen?", "k": 4, "tau": 0.05, "n": 4, "s": 0.115}
+{"t": 1795563039.6307278, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.099}
+{"t": 1795563039.7318316, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.101}
+{"t": 1795563066.4979537, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.109}
+{"t": 1795563066.609947, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.095}
+{"t": 1795563090.2340071, "q": "According to Software Architecture in Practice, what are the six parts of a quality attribute scenario, and how does a general scenario differ from a concrete scenario?", "k": 4, "tau": 0.05, "n": 4, "s": 0.098}
+{"t": 1795563094.4674442, "q": "performance quality attribute scenario latency measure stimulus environment artifact response response measure", "k": 4, "tau": 0.05, "n": 4, "s": 0.095}
+{"t": 1795563098.949793, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.093}
+{"t": 1795563099.0451021, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.092}
+{"t": 1795563139.442865, "q": "In Rozanski and Woods' Operational viewpoint, what functional migration approaches are described for replacing an existing system, and what tradeoff drives the choice among them?", "k": 4, "tau": 0.05, "n": 4, "s": 0.124}
+{"t": 1795563149.8138812, "q": "latency architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.093}
+{"t": 1795563149.9093108, "q": "latency tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.095}
+{"t": 1795563167.474733, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.098}
+{"t": 1795563167.5752602, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.091}
+{"t": 1795563197.531687, "q": "security architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.094}
+{"t": 1795563197.6283207, "q": "security tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.096}
+{"t": 1795563218.5099058, "q": "performance architectural tactics", "k": 4, "tau": 0.05, "n": 4, "s": 0.099}
+{"t": 1795563218.611534, "q": "performance tactics performance scalability latency availability security modifiability", "k": 4, "tau": 0.05, "n": 4, "s": 0.091}
+{"t": 1795563251.172995, "q": "Is implementing an event-driven architecture with Kafka a theoretically sound, feasible, and aligned solution for a university student services portal that currently uses microservices supporting ~5,000 concurrent users, now facing latency and service coordination issues after user count doubled? Co", "k": 4, "tau": 0.05, "n": 0, "s": 45.27}
+{"t": 1795563321.1033561, "q": "Evaluate the proposal to migrate from a layered monolithic on-premises architecture to a cloud-native Kubernetes-based hexagonal architecture. Consider theoretical validity, realism given budget and skill limitations, and alignment with long-term institutional needs (24/7 availability, multi-interna", "k": 4, "tau": 0.05, "n": 4, "s": 0.109}
+{"t": 1795563343.2830975, "q": "Responda brevemente si la propuesta de escalar el servidor de base de datos, procesar todo de forma asíncrona mediante cola de mensajes y añadir una capa de acceso a datos genérica son teóricamente sólidos, viables y alineados con el requisito \"el sistema debe ser rápido y escalable\", considerando q", "k": 4, "tau": 0.05, "n": 4, "s": 2.507}
+{"t": 1795563380.1466181, "q": "Evaluar la propuesta de migrar el sistema de matrícula de una universidad con 2 TB de datos y 15 años de historia en un solo fin de semana (big bang) usando una base de datos distribuida y un service mesh sin experiencia en producción, sin monitorizar, sin herramientas de administración ni procedimi", "k": 4, "tau": 0.05, "n": 2, "s": 2.526}
+{"t": 1795563411.5941768, "q": "Evaluar si adoptar CQRS con event sourcing para todo el dominio (incluyendo perfil de usuario y configuración), y usar saga orquestada para transferencias entre cuentas y notificaciones, es teóricamente correcta, viable para un equipo de 4 desarrolladores y alineada con requisitos regulatorios de au", "k": 4, "tau": 0.05, "n": 0, "s": 2.451}

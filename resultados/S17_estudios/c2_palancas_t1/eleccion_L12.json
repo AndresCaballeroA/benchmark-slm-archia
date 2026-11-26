@@ -1,0 +1,32 @@
+{
+ "regla": [
+  "(antes de calificar nada): máximo acierto (alguna página de oro entregada) en los casos de T1 dentro del corpus del dev",
+  "ampliado, con falso contexto en los casos fuera del corpus menor o igual que el de L1 (modo q, k 4, τ 0.05);",
+  "desempate: mayor recall de páginas, después menos páginas entregadas, después modo q (sin la llamada extra)."
+ ],
+ "referencia_L1": {
+  "modo": "q",
+  "k": 4,
+  "tau": 0.05,
+  "n_dentro": 20,
+  "n_fuera": 10,
+  "acierto_dentro": 1.0,
+  "recall_paginas_dentro": 0.648,
+  "precision_dentro": 0.438,
+  "paginas_medias_dentro": 4.0,
+  "falso_contexto_fuera": 0.0
+ },
+ "elegida": {
+  "modo": "hyde",
+  "k": 6,
+  "tau": 0.05,
+  "n_dentro": 20,
+  "n_fuera": 10,
+  "acierto_dentro": 1.0,
+  "recall_paginas_dentro": 0.816,
+  "precision_dentro": 0.4,
+  "paginas_medias_dentro": 6.0,
+  "falso_contexto_fuera": 0.0
+ },
+ "igual_a_L1": false
+}

@@ -1,0 +1,12 @@
+ollama reiniciado en frío 2026-11-22T23:00:29Z MAX_LOADED=1 CTX=8192
+precarga del modelo en frío (curl /api/generate, keep_alive 60m): 137.5 s
+--- ollama ps tras la precarga
+NAME                  ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL               
+qwen3.8:27b-q4_K_M    25b843619e94    17 GB    100% GPU     8192       llamacpp    59 minutes from now    
+memory.used [MiB], memory.total [MiB]
+17468 MiB, 24576 MiB
+--- ollama ps al terminar
+NAME                  ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL               
+qwen3.8:27b-q4_K_M    25b843619e94    17 GB    100% GPU     8192       llamacpp    59 minutes from now    
+memory.used [MiB]
+17516 MiB

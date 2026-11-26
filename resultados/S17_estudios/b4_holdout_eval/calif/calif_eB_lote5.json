@@ -1,0 +1,170 @@
+[
+ {
+  "id_ciego": "X113",
+  "correccion": 1,
+  "viabilidad": 1,
+  "alineacion": 1,
+  "justificacion": "Confunde el contexto delimitado de DDD con el límite de una vista o un diagrama de contexto; no menciona modelo, lenguaje ubicuo ni mapa de contextos y lo apoya en el material del corpus."
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce con fidelidad que el contexto no trata sharding ni hashing consistente y no atribuye recomendaciones a los autores; es correcta aunque escueta."
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Critica bien la falta de justificación, la ambigüedad del diagrama y propone ADR, leyendas, contratos de interfaz y revisión con contratistas; no explica viewtypes ni vistas C&C y de despliegue y se contradice sobre la revisión externa."
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cola y escalamiento horizontal sirven para no perder lecturas, pero no prioriza las alarmas ni controla la ráfaga en el origen y presenta microservicios como táctica; compromisos superficiales."
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Propone orden de bloqueo consistente y prioridad para la parada de emergencia, pero la tercera táctica es pruebas de estrés, no una táctica arquitectónica, y no reduce recursos compartidos."
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel al contexto en la definición, el papel de los especialistas y la estimación de capacidad con citas; reduce los elementos a los nodos de procesamiento y omite el hardware de red y el ancho de banda que el fragmento sí menciona."
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Concluye que el memorando no es una vista de implementación, en contra del fragmento que muestra la asignación por convención de nombres como vista válida; acierta en la falta de soporte de herramientas y en ventajas y desventajas, pero es repetitiva y vacilante."
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Define bien el dinamismo y da un ejemplo documentado con condiciones, réplicas y tiempo de enlace; no responde un sí explícito, no distingue dinamismo de variabilidad ni menciona la vista C&C o la interfaz del punto de extensión."
+ },
+ {
+  "id_ciego": "X121",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "La definición del conector y su refinamiento en componentes de infraestructura son correctos, pero no responde si EJB, CORBA o COM deben modelarse como conector o como componente."
+ },
+ {
+  "id_ciego": "X122",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Modo autónomo, registro de transacciones y servidor de respaldo son tácticas de disponibilidad adecuadas, pero falta la detección en 3 segundos, no trata los duplicados y el rank no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X123",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Define el conector correctamente pero sin roles ni protocolo, y la respuesta sobre el framework es confusa: no concluye que en la vista de aplicación conviene el conector ni justifica con claridad."
+ },
+ {
+  "id_ciego": "X124",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien configuración, servicios de respaldo y procesos sin estado con un ejemplo concreto; la lista de factores es imprecisa (variables de entorno y disponibilidad como factores) y no ubica el estado persistente en servicios de respaldo ni da limitaciones."
+ },
+ {
+  "id_ciego": "X125",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Señala falta de ingenieros y costo, pero no advierte que data mesh apunta a organizaciones grandes, no lo juzga inviable ni propone un almacén central con BI de autoservicio; sugerencias genéricas como contratar y pilotear."
+ },
+ {
+  "id_ciego": "X126",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en la definición y el alcance a nivel de sistema, pero solo nombra estados, omite máquinas de estado, transiciones con eventos y acciones que el contexto trae y el vínculo con la confiabilidad."
+ },
+ {
+  "id_ciego": "X127",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "CDN e índices atacan parcialmente la consulta y microservicios no es una táctica; no precalcula resultados, no replica la lectura ni prioriza los pagos de forma explícita; compromisos genéricos."
+ },
+ {
+  "id_ciego": "X128",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Identifica la falta de experiencia, de contratistas y de herramientas y sugiere prototipo o tecnología conocida, pero acepta que la carga requiere alta concurrencia sin notar que 60 posiciones por segundo es modesta."
+ },
+ {
+  "id_ciego": "X129",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce con fidelidad que el contexto no trae las propiedades de seguridad ni las vistas del analista, pero no aprovecha el fragmento sobre propiedades elegidas según el uso y no cubre casi ningún punto clave."
+ },
+ {
+  "id_ciego": "X130",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Critica la pasividad, el envío tardío y la aprobación por silencio, pero propone ajustes de reunión (menos láminas, un día completo) en lugar de una revisión activa con objetivos y revisores por rol."
+ },
+ {
+  "id_ciego": "X131",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Diagnostica el interbloqueo por orden inverso, propone orden fijo, ruta prioritaria para la parada y tabla versionada con CAS, con riesgos e inversión de prioridad; el rank no sigue las probabilidades y traces_to_asr invierte el orden de bloqueo."
+ },
+ {
+  "id_ciego": "X132",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Se apoya solo en la Tabla 1, ignora la Tabla 22 que lista gerente, cliente, usuario final y analista, ubica mal a los analistas y es repetitiva y truncada; solo acierta al tratar CTO y CIO como inferencia."
+ },
+ {
+  "id_ciego": "X133",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Caché distribuida, optimización de consultas y separación de pagos atacan el escenario, pero son vagas, la categoría seguridad no corresponde y el rank no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X134",
+  "correccion": 1,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Concluye sin sustento en el contexto que no es vista de implementación y la llama vista lógica, error conceptual; ventajas y desventajas razonables pero presentadas como si vinieran del fragmento."
+ },
+ {
+  "id_ciego": "X135",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "TLS mutuo, limitación de tráfico y modo local seguro atacan el escenario con riesgos como la gestión de certificados; la repetición no tiene mecanismo explícito, falta la notificación al operador y el rank no es coherente."
+ },
+ {
+  "id_ciego": "X136",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Critica la aprobación por silencio y la carga cognitiva y pide comentarios escritos por subcontratista y trazabilidad, pero valora la aprobación por defecto y el envío previo, propone un plan de reversión incoherente y no plantea una revisión activa ni sus costos."
+ }
+]

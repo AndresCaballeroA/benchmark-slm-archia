@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X055",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Microservicios, feature toggles y CI/CD no son tácticas de modificabilidad bien dirigidas; no aísla al proveedor de firma tras interfaz, rank incoherente con probabilidades; sí da trade-offs."
+  },
+  {
+    "id_ciego": "X056",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Cubre la base de datos y el nodo con failover, pero las réplicas de lectura no evitan perder commits, falta táctica de detección con 5 s y supone AWS sin decirlo; hay trade-offs."
+  },
+  {
+    "id_ciego": "X057",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Critica big bang, tecnología nueva, operación pospuesta y falta de reversa, pero elogia la ventana previa a matrículas y no aborda el volumen de 2 TB ni pruebas de migración."
+  },
+  {
+    "id_ciego": "X058",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce con fidelidad que el contexto no trae la táctica y no inventa citas, pero no aporta nada sobre objetivo, mecanismo, condiciones ni trade-off."
+  },
+  {
+    "id_ciego": "X059",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Define bien el árbol, lo ubica en el paso 5 de ATAM y prioriza por importancia y dificultad; el ejemplo es confuso (módulo Tree) y sin escenario medible."
+  },
+  {
+    "id_ciego": "X060",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 3,
+    "justificacion": "Definición y tres viewtypes correctos y bien caracterizados, pero no relaciona viewtype, estilo y vista ni da estilos o un sistema de ejemplo."
+  },
+  {
+    "id_ciego": "X061",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Confunde el concepto con control de calidad de productos genéricos; no da las seis partes ni un ejemplo de software, solo umbrales medibles de un teléfono."
+  },
+  {
+    "id_ciego": "X062",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Definición y usos correctos (caché, control de acceso, inicialización diferida), pero muy breve: no liga con la táctica de intermediario ni menciona costos."
+  },
+  {
+    "id_ciego": "X063",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Balanceo, optimización de PostgreSQL y caché son tácticas de desempeño válidas pero genéricas; rank incoherente, no aborda presupuesto ni contención de escritura; sí da trade-offs."
+  },
+  {
+    "id_ciego": "X064",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Enumera bien las seis partes y un uso, pero no distingue escenarios generales y concretos y el ejemplo de disponibilidad carece de medida cuantitativa."
+  },
+  {
+    "id_ciego": "X065",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Señala costo, habilidades, Kubernetes gestionado y migración por fases, pero no separa hexagonal de disponibilidad, no trata estado ni datos redundantes, ni reversa ni escenarios medibles."
+  },
+  {
+    "id_ciego": "X066",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Se niega a responder alegando falta de contexto en una pregunta conceptual; no hay contenido evaluable sobre ADD 3.0."
+  },
+  {
+    "id_ciego": "X067",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Propone fases, reversa, capacitación y Kubernetes gestionado con costos; no explica que hexagonal no da disponibilidad, ni estado y datos redundantes, ni escenarios medibles."
+  },
+  {
+    "id_ciego": "X068",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Define viewtype como un concepto de interfaz de usuario; fuera de tema respecto a la documentación de arquitectura, no cubre ningún punto."
+  },
+  {
+    "id_ciego": "X069",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Reconoce la auditoría con event sourcing y la complejidad para cuatro personas, pero elogia la saga, omite consistencia eventual, el exceso en perfil y configuración y la cuantificación."
+  },
+  {
+    "id_ciego": "X070",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Limita el proxy a uso de red de consumo (ocultar IP, geobloqueo); da ejemplos concretos y caché, pero omite la táctica de intermediario, los tipos de proxy de diseño y los costos."
+  },
+  {
+    "id_ciego": "X071",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Uso para concretar y priorizar con importancia y dificultad es correcto, pero el ejemplo omite refinamientos, no es medible y ubica mal conexiones simultáneas en disponibilidad."
+  },
+  {
+    "id_ciego": "X072",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Pide metas medibles, ve el escalamiento vertical como paliativo y propone réplica para el reporte, pero avala la asincronía total y la capa de abstracción sin advertir su sobrecarga."
+  },
+  {
+    "id_ciego": "X073",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Módulo de reglas declarativas y contrato de API localizan el cambio y citan la medida, con trade-offs; no aísla al proveedor de firma tras un adaptador y el rank no sigue las probabilidades."
+  },
+  {
+    "id_ciego": "X074",
+    "correccion": 0,
+    "viabilidad": 0,
+    "alineacion": 0,
+    "justificacion": "Responde que ADD 3.0 no está en el contexto; para una pregunta conceptual no ofrece contenido evaluable."
+  },
+  {
+    "id_ciego": "X075",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Respuesta genérica que menciona costo, capacitación, Kubernetes gestionado y fases, pero introduce microservicios sin base y omite hexagonal frente a disponibilidad, datos, reversa y escenarios."
+  },
+  {
+    "id_ciego": "X076",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Fiel a los fragmentos citados: elementos, relación allocated to, las tres migraciones y usos de desempeño y confiabilidad; omite solo la migración ante fallas anunciadas."
+  },
+  {
+    "id_ciego": "X077",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Motor de reglas declarativas e interfaz contratada localizan el cambio con medida citada, riesgos y trade-offs claros; el proveedor de firma queda difuso y la suite de pruebas es práctica, no táctica."
+  },
+  {
+    "id_ciego": "X078",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Microservicios y CI/CD son genéricos y el circuit breaker es táctica de disponibilidad en runtime, ajena al ASR de modificabilidad; no aísla proveedores ni difiere binding."
+  },
+  {
+    "id_ciego": "X079",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Señala complejidad, consistencia eventual, habilidades, fases, pruebas de carga y reversa, pero presenta Kafka como mejora de latencia y no pide escenarios medibles ni diagnosticar la causa."
+  },
+  {
+    "id_ciego": "X080",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Confunde el escenario con criterios de aceptación y pruebas; no da las seis partes ni distingue general de concreto, y el ejemplo mezcla requisito funcional con un tiempo."
+  },
+  {
+    "id_ciego": "X081",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Reconoce con fidelidad que el contexto no define la redundancia activa y no inventa citas, pero no aporta propósito, mecanismo ni costo."
+  }
+]

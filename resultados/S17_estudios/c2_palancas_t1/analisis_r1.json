@@ -1,0 +1,385 @@
+{
+ "generado_con": "arnes/c2_analisis_s17.py",
+ "hoja": "c2_palancas_t1/calif_r1",
+ "faltan": [],
+ "regla": "Una variante de T1 se adopta si, en el dev ampliado de T1 (30 casos, 1 evaluador ciego, en la MISMA hoja que la referencia), la diferencia pareada de la media de T1 (variante menos referencia) tiene IC95 bootstrap con límite inferior mayor que 0, y ninguno de los tres ejes baja más de 0.2 (diferencia media por eje mayor o igual a -0.2).",
+ "configs": {
+  "ref": {
+   "correccion": 4.433,
+   "viabilidad": 3.433,
+   "alineacion": 3.567,
+   "media": 3.811,
+   "n": 30,
+   "dentro_corpus_media": 3.9,
+   "fuera_corpus_media": 3.633,
+   "runner": {
+    "validez_primer_intento": 0.9833,
+    "n_estructuradas": 60,
+    "fallos_finales": 0,
+    "llamadas": 60,
+    "reintentos": 1,
+    "llamada_p50_s": 1.18,
+    "llamada_p95_s": 6.31,
+    "consulta_p50_s": 4.08,
+    "consulta_p95_s": 7.4,
+    "ttft_p50_ms": 343.8
+   }
+  },
+  "L14": {
+   "correccion": 4.533,
+   "viabilidad": 3.3,
+   "alineacion": 3.467,
+   "media": 3.767,
+   "n": 30,
+   "dentro_corpus_media": 3.717,
+   "fuera_corpus_media": 3.867,
+   "runner": {
+    "validez_primer_intento": 0.9833,
+    "n_estructuradas": 60,
+    "fallos_finales": 0,
+    "llamadas": 60,
+    "reintentos": 1,
+    "llamada_p50_s": 4.66,
+    "llamada_p95_s": 24.72,
+    "consulta_p50_s": 13.8,
+    "consulta_p95_s": 26.03,
+    "ttft_p50_ms": 98.0
+   }
+  },
+  "L11": {
+   "correccion": 4.1,
+   "viabilidad": 4.733,
+   "alineacion": 4.267,
+   "media": 4.367,
+   "n": 30,
+   "dentro_corpus_media": 4.367,
+   "fuera_corpus_media": 4.367,
+   "runner": {
+    "validez_primer_intento": 1.0,
+    "n_estructuradas": 60,
+    "fallos_finales": 0,
+    "llamadas": 60,
+    "reintentos": 0,
+    "llamada_p50_s": 2.49,
+    "llamada_p95_s": 9.5,
+    "consulta_p50_s": 7.8,
+    "consulta_p95_s": 11.18,
+    "ttft_p50_ms": 383.35
+   }
+  },
+  "L15": {
+   "correccion": 4.433,
+   "viabilidad": 3.533,
+   "alineacion": 3.733,
+   "media": 3.9,
+   "n": 30,
+   "dentro_corpus_media": 3.9,
+   "fuera_corpus_media": 3.9,
+   "runner": {
+    "validez_primer_intento": 0.9833,
+    "n_estructuradas": 60,
+    "fallos_finales": 0,
+    "llamadas": 60,
+    "reintentos": 1,
+    "llamada_p50_s": 1.63,
+    "llamada_p95_s": 6.73,
+    "consulta_p50_s": 5.24,
+    "consulta_p95_s": 7.64,
+    "ttft_p50_ms": 336.5
+   }
+  },
+  "L13": {
+   "correccion": 4.367,
+   "viabilidad": 2.767,
+   "alineacion": 3.167,
+   "media": 3.433,
+   "n": 30,
+   "dentro_corpus_media": 3.367,
+   "fuera_corpus_media": 3.567,
+   "runner": {
+    "validez_primer_intento": 1.0,
+    "n_estructuradas": 60,
+    "fallos_finales": 0,
+    "llamadas": 60,
+    "reintentos": 0,
+    "llamada_p50_s": 5.64,
+    "llamada_p95_s": 50.0,
+    "consulta_p50_s": 26.97,
+    "consulta_p95_s": 70.36,
+    "ttft_p50_ms": 4773.85
+   }
+  },
+  "L12": {
+   "correccion": 4.333,
+   "viabilidad": 3.533,
+   "alineacion": 3.6,
+   "media": 3.822,
+   "n": 30,
+   "dentro_corpus_media": 3.95,
+   "fuera_corpus_media": 3.567,
+   "runner": {
+    "validez_primer_intento": 1.0,
+    "n_estructuradas": 60,
+    "fallos_finales": 0,
+    "llamadas": 60,
+    "reintentos": 0,
+    "llamada_p50_s": 1.51,
+    "llamada_p95_s": 6.93,
+    "consulta_p50_s": 4.72,
+    "consulta_p95_s": 8.24,
+    "ttft_p50_ms": 457.45
+   }
+  }
+ },
+ "comparaciones": {
+  "L11_menos_ref": {
+   "correccion": {
+    "dif": -0.333,
+    "ic95": [
+     -0.6,
+     -0.067
+    ]
+   },
+   "viabilidad": {
+    "dif": 1.3,
+    "ic95": [
+     1.1,
+     1.5
+    ]
+   },
+   "alineacion": {
+    "dif": 0.7,
+    "ic95": [
+     0.4,
+     0.967
+    ]
+   },
+   "media": {
+    "dif": 0.556,
+    "ic95": [
+     0.378,
+     0.722
+    ]
+   },
+   "dentro_corpus": {
+    "n": 20,
+    "dif": 0.467,
+    "ic95": [
+     0.267,
+     0.667
+    ]
+   },
+   "fuera_corpus": {
+    "n": 10,
+    "dif": 0.733,
+    "ic95": [
+     0.433,
+     1.0
+    ]
+   },
+   "n": 30,
+   "cumple_regla": false,
+   "sube_puntual": true
+  },
+  "L12_menos_ref": {
+   "correccion": {
+    "dif": -0.1,
+    "ic95": [
+     -0.4,
+     0.2
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.1,
+    "ic95": [
+     -0.3,
+     0.467
+    ]
+   },
+   "alineacion": {
+    "dif": 0.033,
+    "ic95": [
+     -0.267,
+     0.3
+    ]
+   },
+   "media": {
+    "dif": 0.011,
+    "ic95": [
+     -0.267,
+     0.256
+    ]
+   },
+   "dentro_corpus": {
+    "n": 20,
+    "dif": 0.05,
+    "ic95": [
+     -0.217,
+     0.317
+    ]
+   },
+   "fuera_corpus": {
+    "n": 10,
+    "dif": -0.067,
+    "ic95": [
+     -0.7,
+     0.367
+    ]
+   },
+   "n": 30,
+   "cumple_regla": false,
+   "sube_puntual": true
+  },
+  "L13_menos_ref": {
+   "correccion": {
+    "dif": -0.067,
+    "ic95": [
+     -0.4,
+     0.233
+    ]
+   },
+   "viabilidad": {
+    "dif": -0.667,
+    "ic95": [
+     -0.967,
+     -0.367
+    ]
+   },
+   "alineacion": {
+    "dif": -0.4,
+    "ic95": [
+     -0.667,
+     -0.133
+    ]
+   },
+   "media": {
+    "dif": -0.378,
+    "ic95": [
+     -0.6,
+     -0.178
+    ]
+   },
+   "dentro_corpus": {
+    "n": 20,
+    "dif": -0.533,
+    "ic95": [
+     -0.817,
+     -0.267
+    ]
+   },
+   "fuera_corpus": {
+    "n": 10,
+    "dif": -0.067,
+    "ic95": [
+     -0.267,
+     0.167
+    ]
+   },
+   "n": 30,
+   "cumple_regla": false,
+   "sube_puntual": false
+  },
+  "L14_menos_ref": {
+   "correccion": {
+    "dif": 0.1,
+    "ic95": [
+     -0.133,
+     0.333
+    ]
+   },
+   "viabilidad": {
+    "dif": -0.133,
+    "ic95": [
+     -0.4,
+     0.133
+    ]
+   },
+   "alineacion": {
+    "dif": -0.1,
+    "ic95": [
+     -0.367,
+     0.133
+    ]
+   },
+   "media": {
+    "dif": -0.044,
+    "ic95": [
+     -0.233,
+     0.144
+    ]
+   },
+   "dentro_corpus": {
+    "n": 20,
+    "dif": -0.183,
+    "ic95": [
+     -0.4,
+     0.05
+    ]
+   },
+   "fuera_corpus": {
+    "n": 10,
+    "dif": 0.233,
+    "ic95": [
+     -0.0,
+     0.467
+    ]
+   },
+   "n": 30,
+   "cumple_regla": false,
+   "sube_puntual": false
+  },
+  "L15_menos_ref": {
+   "correccion": {
+    "dif": 0.0,
+    "ic95": [
+     -0.2,
+     0.2
+    ]
+   },
+   "viabilidad": {
+    "dif": 0.1,
+    "ic95": [
+     -0.133,
+     0.333
+    ]
+   },
+   "alineacion": {
+    "dif": 0.167,
+    "ic95": [
+     -0.067,
+     0.4
+    ]
+   },
+   "media": {
+    "dif": 0.089,
+    "ic95": [
+     -0.056,
+     0.233
+    ]
+   },
+   "dentro_corpus": {
+    "n": 20,
+    "dif": 0.0,
+    "ic95": [
+     -0.167,
+     0.167
+    ]
+   },
+   "fuera_corpus": {
+    "n": 10,
+    "dif": 0.267,
+    "ic95": [
+     0.0,
+     0.5
+    ]
+   },
+   "n": 30,
+   "cumple_regla": false,
+   "sube_puntual": true
+  }
+ },
+ "L12_respuesta_hipotetica_s": {
+  "p50": 1.76,
+  "p95": 2.1
+ }
+}

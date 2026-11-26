@@ -1,0 +1,3 @@
+ollama reiniciado en frío 2026-11-06T05:06:20Z MAX_LOADED=2 CTX=8192
+memory.used [MiB]
+18149 MiB

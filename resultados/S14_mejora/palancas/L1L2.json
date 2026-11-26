@@ -1,0 +1,1 @@
+{"nombre": "L1L2", "descripcion": "L1 + RAG en T1, T3 y T4; instrucción de citar [libro p.N] y declarar límites; T2 con la misma instrucción", "contextos": "/home/jovyan/paquete_S10/benchmark-slm/resultados/S14_mejora/dev/contextos_L1.json", "rag_tareas": ["T1","T3","T4"], "prompt_t2": "l2"}

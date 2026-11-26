@@ -1,0 +1,191 @@
+[
+  {
+    "id_ciego": "X001",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Reconoce con fidelidad que el contexto no lista las seis partes y distingue bien escenario general y concreto, pero no cubre partes, medida de respuesta ni entorno y artefacto."
+  },
+  {
+    "id_ciego": "X002",
+    "correccion": 5,
+    "viabilidad": 2,
+    "alineacion": 1,
+    "justificacion": "Fiel al contexto y reconoce que el fragmento no describe la táctica, pero no extrae propósito, mecanismo, condiciones ni tradeoff; solo cumple no inventar citas."
+  },
+  {
+    "id_ciego": "X003",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Fiel y bien citada en elementos y relaciones del estilo de despliegue; reconoce que el contexto no detalla el uso para desempeño y confiabilidad, que quedan sin cubrir."
+  },
+  {
+    "id_ciego": "X004",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Define bien el escenario, sus seis partes, usos y general frente a concreto, con ejemplo cuantitativo completo; la fuente del estímulo del ejemplo es imprecisa."
+  },
+  {
+    "id_ciego": "X005",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Terna adecuada (OAuth con token binding, detección de anomalías, gateway con registro) con tradeoffs; categorías algo genéricas y la trazabilidad al actor identificado es implícita."
+  },
+  {
+    "id_ciego": "X006",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Reconoce auditoría y escalado de lecturas y la complejidad para cuatro personas, pero no cuestiona aplicarlo a todo el dominio, la consistencia eventual ni la saga para notificaciones."
+  },
+  {
+    "id_ciego": "X007",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Propone microservicios, CI/CD y feature toggles, que no son tácticas de modificabilidad; no aísla proveedores de firma tras una interfaz y los rangos no siguen las probabilidades."
+  },
+  {
+    "id_ciego": "X008",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Pide definir qué es rápido y nota que el servidor grande no ataca la causa, pero elogia la capa de abstracción, no defiende la consulta síncrona del cajero ni pide pruebas de carga."
+  },
+  {
+    "id_ciego": "X009",
+    "correccion": 4,
+    "viabilidad": 3,
+    "alineacion": 4,
+    "justificacion": "Explica fielmente y cita la diferencia en tradeoffs entre tácticas y patrones, pero niega que haya definición cuando el contexto la sostiene y omite el foco en un solo atributo."
+  },
+  {
+    "id_ciego": "X010",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Evaluación razonable con piloto, capacitación, servicio gestionado y causa raíz, pero no explica que la asincronía no reduce carga ni pide escenarios medibles ni manejo de fallas."
+  },
+  {
+    "id_ciego": "X011",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Muy concreta: diagnóstico de cuellos de botella, asincronía solo en flujos no críticos, piloto, servicio gestionado, idempotencia, DLQ y metas medibles; usa 5k usuarios como meta tras duplicarse."
+  },
+  {
+    "id_ciego": "X012",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 3,
+    "justificacion": "Señala riesgos del big bang, falta de reversa, tecnología desconocida y operación pospuesta con propuesta por fases, pero omite el conflicto con la semana de matrículas y el ensayo de la migración."
+  },
+  {
+    "id_ciego": "X013",
+    "correccion": 4,
+    "viabilidad": 4,
+    "alineacion": 5,
+    "justificacion": "Cubre detección en menos de 5 s, failover en 30 s y replicación síncrona con tradeoffs concretos; la tercera táctica con circuit breaker y replay del WAL es confusa."
+  },
+  {
+    "id_ciego": "X014",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Plan escalonado muy concreto con piloto, capacitación, servicio gestionado, reversa y escenarios medibles; confunde hexagonal con contextos acotados y no exige instancias sin estado ni datos redundantes."
+  },
+  {
+    "id_ciego": "X015",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Detecta sobrecarga de la capa genérica, contención con el reporte y réplicas de lectura, pero no cuestiona el requisito vago, no defiende la consulta síncrona y la viabilidad es genérica."
+  },
+  {
+    "id_ciego": "X016",
+    "correccion": 3,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Afirma que el contexto no describe enfoques aunque define el big bang como migración irrevocable en un solo momento; no aporta nada usable de lo recuperado."
+  },
+  {
+    "id_ciego": "X017",
+    "correccion": 1,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Define el utility tree como jerarquía de funcionalidades y servicios, no de atributos de calidad y escenarios priorizados; sin ATAM, priorización ni ejemplo válido."
+  },
+  {
+    "id_ciego": "X018",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 3,
+    "justificacion": "Cubre réplica de base de datos y clúster de aplicación, pero sin táctica de detección, sin exigir replicación síncrona (admite rezago) y con rangos incoherentes con las probabilidades."
+  },
+  {
+    "id_ciego": "X019",
+    "correccion": 5,
+    "viabilidad": 4,
+    "alineacion": 4,
+    "justificacion": "Fiel al contexto: objetivo de reducir el tiempo de respuesta y las cuatro condiciones de efectividad; no presenta el tradeoff de eficiencia ni de recursos."
+  },
+  {
+    "id_ciego": "X020",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Muy concreta con piloto, consultoría, Kubernetes gestionado, reversa, residencia de datos y escenarios medibles; no aclara que hexagonal no aporta disponibilidad ni el requisito de datos redundantes."
+  },
+  {
+    "id_ciego": "X021",
+    "correccion": 3,
+    "viabilidad": 3,
+    "alineacion": 2,
+    "justificacion": "Genérica: señala riesgos de big bang, reversa y operación; valora como positivo el momento de la migración e ignora la semana de matrículas y el volumen de 2 TB."
+  },
+  {
+    "id_ciego": "X022",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Reduce el proxy a un servidor de red para ocultar IP o evadir bloqueos; omite el patrón sustituto, sus variantes, la táctica de intermediario y los costos."
+  },
+  {
+    "id_ciego": "X023",
+    "correccion": 2,
+    "viabilidad": 1,
+    "alineacion": 1,
+    "justificacion": "Reconoce que el contexto no trata la táctica, pero la asimila a la redundancia de las revisiones activas de diseño y no explica su propósito de disponibilidad."
+  },
+  {
+    "id_ciego": "X024",
+    "correccion": 2,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Superficial: avala la saga para notificaciones y afirma que event sourcing mejora la consistencia; no detecta la sobreingeniería en perfil y configuración ni la consistencia eventual."
+  },
+  {
+    "id_ciego": "X025",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 5,
+    "justificacion": "Cubre requisito no verificable, consulta síncrona del cajero, aislamiento del reporte con réplica, sobrecarga de la abstracción, límites del servidor y pruebas de carga; contradicción menor en positivos."
+  },
+  {
+    "id_ciego": "X026",
+    "correccion": 4,
+    "viabilidad": 5,
+    "alineacion": 4,
+    "justificacion": "Limita event sourcing a cuentas, aborda versionado, piloto, tabla de eventos simple y consistencia fuerte para saldo, pero avala la saga orquestada para notificaciones."
+  },
+  {
+    "id_ciego": "X027",
+    "correccion": 3,
+    "viabilidad": 2,
+    "alineacion": 2,
+    "justificacion": "Replicación, balanceo y registro de transacciones genéricos; sin detección, sin replicación síncrona ni límites de 5 y 30 s, y rangos incoherentes con las probabilidades."
+  }
+]

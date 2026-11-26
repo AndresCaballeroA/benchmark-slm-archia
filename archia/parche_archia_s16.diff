@@ -1,0 +1,8 @@
+3a4
+> import json
+140c141,143
+<             extra_body={"max_tokens": max_tokens if max_tokens is not None else 2048},
+---
+>             extra_body={"max_tokens": max_tokens if max_tokens is not None else 2048,
+>                         # S16: cuerpo extra por variable de entorno (p. ej. {"reasoning_effort": "none"}, como en el dev)
+>                         **json.loads(os.getenv("S16_EXTRA_BODY") or "{}")},

@@ -1,0 +1,156 @@
+[
+ {
+  "id_ciego": "X105",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Definición y partes correctas con ejemplos cuantitativos y usos claros; solo faltó distinguir explícitamente escenarios generales vs. concretos."
+ },
+ {
+  "id_ciego": "X106",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Incluye tres tácticas con campos y orden correctos y dos aceptables, pero la “single writer/async for writes” contradice la necesidad de persistir en <200ms y es teóricamente débil; las demás son aplicables y de bajo costo, aunque las justificaciones no siempre atan explícitamente 10k usuarios y 200ms."
+ },
+ {
+  "id_ciego": "X107",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Propone tácticas plausibles pero genéricas; cumple el formato y riesgos, mantiene PostgreSQL, pero no aborda claramente la ruta de escritura ni pooling/colas, y el vínculo con <200 ms y 10k usuarios es superficial."
+ },
+ {
+  "id_ciego": "X108",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "No define la táctica como control de la respuesta ni contrasta su manejo de tradeoffs con patrones; se limita a generalidades del contexto y una cita incorrecta, quedando genérica y sin cubrir los puntos clave."
+ },
+ {
+  "id_ciego": "X109",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "La respuesta es fiel al contexto y correcta en lo dicho, reconoce la falta de fragmentos y responde en consecuencia, pero no cubre la lista completa de las seis partes ni explica environment ni response measure, aunque sí distingue y cita bien general vs. concreto."
+ },
+ {
+  "id_ciego": "X110",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "No explica la estructura de seis partes ni distingue escenarios generales vs concretos; mezcla el concepto con criterios/pruebas, da un ejemplo parcialmente medible pero sin mapear partes y menciona usos genéricos no alineados con los puntos clave."
+ },
+ {
+  "id_ciego": "X111",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Correcta y coherente con Factory Method con ejemplos y uso típico en tiempo de ejecución, pero no distingue Abstract Factory ni explicita la separación creación/uso y trade-offs en detalle."
+ },
+ {
+  "id_ciego": "X112",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Correcta y fiel al contexto citando DSA y relaciones dinámicas, pero es genérica en cómo la vista apoya rendimiento y confiabilidad, omitiendo detalles clave como eliminación de cuellos de botella, balanceo, co-ubicación y replicas/migración ante fallos."
+ },
+ {
+  "id_ciego": "X113",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 1,
+  "justificacion": "Reconoce la falta de contexto de forma correcta y no inventa información, pero no cubre los puntos clave de la táctica ni ofrece detalles adicionales útiles."
+ },
+ {
+  "id_ciego": "X114",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Correcta y fiel al contexto sobre objetivo y mecanismo, pero es genérica y omite condiciones de efectividad y tradeoffs, aunque no atribuye citas erróneas."
+ },
+ {
+  "id_ciego": "X115",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y útil del utility tree con ejemplos medibles y priorización, pero omite el nivel de refinamientos en el ejemplo y menciona “AAD” en vez de ADD, cubriendo 3 de 5 puntos clave."
+ },
+ {
+  "id_ciego": "X116",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Responde fiel al contexto de SSA: propósito (reducir latencia), mecanismo (particionar, paralelizar y consolidar), cuatro condiciones de efectividad y tradeoff de sobrecarga/recursos, sin citas inventadas."
+ },
+ {
+  "id_ciego": "X117",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Enumera y describe fielmente las tres estrategias (big bang, paralela y escalonada) y explica con precisión el trade-off riesgo vs costo tal como indica el contexto."
+ },
+ {
+  "id_ciego": "X118",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Precisa y fiel al contexto de SAIP, enumera las seis partes y diferencia escenarios generales y concretos, pero omite ejemplos de métricas de respuesta (p. ej., latencia o throughput)."
+ },
+ {
+  "id_ciego": "X119",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Reconoce bien que ES/CQRS ayudan a auditoría y lecturas y recomienda limitar el alcance y usar outbox, pero comete una imprecisión relevante al validar la saga para notificaciones y no aborda claramente lecturas fuertemente consistentes ni la tensión inmutabilidad/borrado; aun así ofrece un plan y pasos aplicables."
+ },
+ {
+  "id_ciego": "X120",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición correcta y ejemplos válidos, pero no menciona la misma interfaz ni el trade-off; cubre usos comunes y un ejemplo de HTTP proxy sin conectar con la táctica de intermediario ni costos."
+ },
+ {
+  "id_ciego": "X121",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Es teóricamente correcta en lo esencial pero genérica; no aborda riesgos clave (consistencia eventual, operación de ES) ni cuestiona la saga de notificaciones, cubriendo solo el punto de auditoría/escala de lecturas."
+ },
+ {
+  "id_ciego": "X122",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "Niega la existencia de ADD 3.0 y confunde el término, sin describir método, pasos, drivers ni ejemplo, resultando incorrecta, inaplicable y sin cubrir los puntos clave."
+ },
+ {
+  "id_ciego": "X123",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Reconoce bien que CQRS+Event Sourcing satisface auditoría y sugiere limitarlo a cuentas, pero omite riesgos de consistencia y mitigaciones (lecturas fuertes, outbox), detalles operativos clave y la cuantificación solicitada, quedando útil pero genérica y parcialmente alineada."
+ },
+ {
+  "id_ciego": "X124",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Propone tres tácticas de modificabilidad correctas y coherentes (plugins/adapter, extracción modular y reglas externalizadas), con riesgos y trade-offs claros, y cubre todos los puntos clave incluyendo un solo módulo, <2 días y aislamiento de proveedores."
+ },
+ {
+  "id_ciego": "X125",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "La respuesta es fiel y correcta según DSA (elementos, relación “allocated to” y relaciones dinámicas) y cita el contexto, pero es genérica en cómo la vista apoya el análisis y no detalla las estrategias específicas de rendimiento y confiabilidad pedidas, cubriendo solo parte de los puntos clave."
+ },
+ {
+  "id_ciego": "X126",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Propone tres tácticas válidas y bien fundamentadas (pooling, colas asíncronas, réplicas de lectura) con riesgos y ajuste al presupuesto y PostgreSQL; ligera duda teórica por hacer asíncrona la generación completa de la factura, pero en general es correcta, aplicable y cubre todos los puntos clave."
+ }
+]

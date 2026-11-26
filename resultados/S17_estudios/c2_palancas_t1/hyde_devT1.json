@@ -1,0 +1,152 @@
+{
+ "D-T1-01": {
+  "hyde": "The module viewtype style is a naming and organizational convention used in certain software development environments (such as some IDEs or modeling tools) to define the type of view associated with a module. It typically classifies the view as logical (e.g., \"view\", \"moduleview\"), physical (e.g., \"ui\", \"service\"), or a combination reflecting the module's role and interaction pattern. It is used to categorize and standardize module views for clarity, navigation, dependency management, and tooling support, helping developers identify a module's purpose, interface, and typical usage context within the system. It does not prescribe implementation details but provides a consistent descriptive label for views related to modules.",
+  "s": 46.339,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-02": {
+  "hyde": "El estilo de generalización en el viewtype de módulos se refiere a una forma de organizar módulos definiendo relaciones de generalización entre tipos, ya sea clases, interfaces o otros elementos de alto nivel. Sirve para expresar jerarquías conceptuales, permitir la reutilización de estructura y comportamiento, y facilitar la especificación de variantes de módulos mediante especialización. La herencia de interfaz consiste en que un módulo implementa una interfaz definida por otro módulo, comprometiéndose a cumplir con sus contractos (signaturas, operaciones, pre‑ y postcondiciones) sin heredar código concreto; permite múltiples implementaciones y enfatiza la compatibilidad mediante acuerdos. La herencia de implementación implica que un módulo hereda directamente el código, métodos y datos de otro módulo, reutilizando así la implementación concreta; reduce la carga de desarrollo pero fija dependencias de",
+  "s": 2.05,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-03": {
+  "hyde": "The pipe-and-filter style is a software architecture pattern that structures computation as a series of filters (processing modules) connected by pipes (data channels) that transmit well-defined, bounded data structures. Each filter transforms input data according to a specific function and produces output in a consistent format, without accessing internal state of other filters. Pipes define the interface between filters, ensuring data flows unidirectionally and filters operate independently. Computation proceeds as data moves step-by-step from the first filter through subsequent filters via the pipes, with each filter processing only its input and emitting its output. Filters can be combined in series, parallel, or branched configurations as needed. An example is a text processing pipeline: a filter reads raw text, a second filter tokenizes it, a third filters out stop words, and a fourth generates a frequency list, with each stage receiving output from the prior stage via the pipe.",
+  "s": 1.767,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-04": {
+  "hyde": "El estilo cliente-servidor en el viewtype de componentes y conectores define una arquitectura en la que los componentes se organizan en capas: los clientes solicitan servicios y los servidores proporcionan funcionalidad centralizada a través de conectores que gestionan la comunicación. Este estilo permite un análisis centrado en la carga de trabajo, la escalabilidad, la gestión de permisos y la localización de servicios. Se diferencia del estilo peer-to-peer, donde los componentes son equivalentes y se comunican directamente entre sí sin una distinción clara de cliente o servidor; en el peer-to-peer, la responsabilidad y la lógica están distribuidas uniformemente, y no hay un nodo central que ofrezca servicios de forma estructurada.\n\n(98 words)",
+  "s": 1.694,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-05": {
+  "hyde": "A context diagram in software architecture documentation is a high‑level graphical representation that shows the system’s primary components and their interactions with external entities, without detailing internal structure. It uses simple symbols (e.g., boxes for major system parts and ovals or clouds for external actors) and connects them with labeled arrows that indicate the nature of the interaction (e.g., request, data flow, or interface). A top‑level context diagram should include the main software system or product as a single bounded element, identify all directly interacting external systems, users, or environments (such as databases, third‑party services, hardware, or regulatory constraints), and show only the most relevant, coarse‑grained relationships between them; it omits internal modules, algorithms, and lower‑level technical details.",
+  "s": 1.538,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-06": {
+  "hyde": "According to software architecture documentation, an interface of an element defines the set of operations, messages, data structures, and communication protocols that allow the element to interact with other parts of the system. It specifies the contract—inputs, outputs, preconditions, postconditions, and error handling—without detailing internal implementation. Documentation of an interface should include its purpose, role within the architecture, list of operations or messages with signatures (names, parameters, return types), data formats (e.g., schemas or examples), communication mechanism (e.g., REST API, message queue, shared memory), versioning information, assumptions (e.g., thread safety), constraints (e.g., latency, security), and any relevant dependencies or interfaces it depends on. The documentation should be clear, concise, and consistent with the overall architectural style.",
+  "s": 1.564,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-07": {
+  "hyde": "The Circuit Breaker pattern is a software design pattern used to detect failures in external service calls and prevent repeated failures by temporarily stopping requests to a failing dependency. When a predefined threshold of failures or timeouts is reached, the circuit breaker transitions to an open state, causing requests to fail fast without attempting the call. In the open state, requests are typically blocked for a configurable timeout period. After the timeout expires, the circuit breaker moves to a half-open state, allowing a small number of test requests through to check if the dependency has recovered. If these test requests succeed, the circuit breaker closes, restoring normal operation; otherwise, it remains open. The Circuit Breaker pattern should be used when calling external services or components that can fail intermittently, such as remote APIs, databases, or microservices, to improve system resilience, reduce cascade failures, and provide faster failure detection and recovery.\n\n(Word count: 118 words)",
+  "s": 1.735,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-08": {
+  "hyde": "El modelo de vistas 4+1 de Kruchten es un enfoque estructurado para describir la arquitectura de software mediante cinco vistas complementarias: la vista de vista de uso (Use-Case View), que describe los casos de uso y los actores; la vista lógica (Logical View), que muestra los componentes del sistema y sus relaciones funcionales; la vista de despliegue (Deployment View), que indica cómo los componentes se distribuyen en los nodos físicos o entornos; la vista de desarrollo (Development View), que incluye los paquetes, módulos y organización del código fuente; y la vista de vista de proceso (Process View), que describe las transacciones y flujos de tiempo entre componentes en ejecución. La vista 4+1 (el “+1”) es la vista de proceso, utilizada para análisis dinámico, mientras que las otras cuatro abordan aspectos estáticos y funcionales desde diferentes perspectivas.",
+  "s": 2.053,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-09": {
+  "hyde": "The allocation viewtype uses a work assignment style that defines how software tasks or components are assigned to specific team members or sub‑teams based on functional responsibilities, skill sets, and workload balance. This style emphasizes explicit mapping of responsibilities to individuals or groups rather than generic role descriptions, allowing the view to show who performs which allocation units. A project's team structure is considered architectural because the arrangement of teams, their interactions, and the division of responsibilities directly influence the system’s modularity, communication patterns, deployment topology, and overall maintainability—key architectural concerns that affect design decisions, integration, and long‑term evolution.",
+  "s": 1.234,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-10": {
+  "hyde": "El patrón Strangler Fig es una estrategia de modernización de sistemas en la que se desarrolla gradualmente una nueva aplicación o sistema mientras se deprecia gradualmente el sistema antiguo, sin reemplazarlo todo de una vez. Se identifican partes del sistema legacy que se pueden aislar y reemplazar con módulos nuevos, típicamente mediante la extracción de funcionalidad a través de APIs, microservicios o aplicaciones independientes. El tronco del sistema original (\"la figuera\") permanece activo, pero cada vez más funciones se enrutan hacia la nueva arquitectura. Esta aproximación permite probar la nueva solución en producción, mantener la funcionalidad operativa y reducir riesgos, permitiendo una migración incremental y controlada. Se aplica típicamente en entornos donde la reescritura completa es demasiado riesgosa o costosa, y se busca una transición gradual con mantenimiento paralelo.",
+  "s": 1.971,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-11": {
+  "hyde": "In the module decomposition style, a system is broken into discrete modules, each representing a cohesive set of functionality, and modules may further contain submodules for finer-grained organization. Decomposition criteria typically include functional cohesion (grouping related operations), stability (minimizing changes to interfaces), reuse potential (identifying reusable components), and domain boundaries (reflecting logical or business domains). Modules aim to reduce interdependencies, simplify maintenance, and enable independent development or testing. This style is useful for medium- to large-scale systems where clarity, modularity, and manageable interfaces are priorities; it works well when functional boundaries are clear and change isolation is important. Limits include potential overhead from defining and managing module interfaces, risk of over-decomposition (creating overly small modules), and difficulty in optimizing cross-module interactions (e.g., performance or consistency), especially when tight integration is required.\n\n(Word count: 98)",
+  "s": 1.798,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-12": {
+  "hyde": "The U.S. Department of Defense (DoD) does not have an official software‑architecture framework called “C4ISR.” “C4ISR” is a well‑known DoD concept that refers to Command, Control, Communications, Computers, Intelligence, Surveillance, and Reconnaissance—a set of capabilities rather than a formal architecture model. The DoD does use C4ISR terminology in system‑level descriptions, but it does not define a specific “C4ISR architecture framework” for software documentation. Consequently, there is no defined set of views (e.g., context, containers, components, code) that the C4ISR framework mandates for software architectures, nor does it impose a formal limitation on documenting software architectures. In practice, DoD organizations apply existing architecture standards (e.g., DoD Architecture Framework, DISA STIGs) when producing software architecture artifacts, and any internal use of C4ISR language follows those standards rather than a separate constraint.",
+  "s": 1.878,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-13": {
+  "hyde": "CQRS (Command Query Responsibility Segregation) is an architectural pattern that separates the handling of write operations (commands) from read operations (queries) in a system. Commands modify state and typically trigger validation, business logic, and persistence, while queries retrieve data without changing state and are optimized for read performance. This separation allows each side to be designed, scaled, and maintained independently—for example, using different data models, storage mechanisms, or query optimizations. CQRS is most beneficial when a system experiences complex business logic in writes, high read volume, performance requirements for queries, or needs for scalability and maintainability across read and write paths. It is less suitable for simple applications with minimal read/write complexity, where the overhead of maintaining two models and infrastructure outweighs benefits.",
+  "s": 1.474,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-14": {
+  "hyde": "El estilo de implementación del viewtype de asignación no corresponde a un término estándar o ampliamente reconocido en la arquitectura de software; sin embargo, interpretado en contexto, probablemente se refiera a un mecanismo donde un \"viewtype\" (tipo de vista) representa una asignación entre elementos de dominio y elementos de presentación o proceso. Sus elementos típicos incluirían un elemento de origen (por ejemplo, un objeto de negocio o dato), un elemento de destino (por ejemplo, una capa de presentación, componente de interfaz o recurso de salida) y una regla o lógica de asignación que define cómo se mapea o transforma el origen al destino. Las relaciones suelen ser de mapeo (mapping), invocación o dependencia: el origen depende lógicamente del destino mediante la regla, y la vista (o componente que expone el viewtype) utiliza esta asignación para mostrar, procesar o transmitir datos. Se usa para defin",
+  "s": 2.062,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-15": {
+  "hyde": "A view packet in software architecture documentation is a concise, self-contained description of a specific architectural view—such as a module, component, interface, or subsystem—along with its key responsibilities, interfaces, and relevant dependencies. It typically includes minimal necessary details (e.g., purpose, inputs/outputs, interactions) without exhaustive implementation specifics. View packets are organized to reflect the architecture’s structure: each packet describes one view, and relationships between packets are indicated through explicit references (e.g., “Component A depends on Interface B,” or “View Packet X includes View Packet Y as a submodule”). These references define how views interconnect—such as inclusion, dependency, or communication—ensuring consistency, avoiding duplication, and enabling clear navigation across the documentation. Packets are not hierarchical by default; instead, explicit relational statements (e.g., “View Packet Y is part of View Packet X”) clarify the structural or functional links. Thus, view packets collectively form a coherent, linked description of the architecture, where each packet’s content and its stated relationships to other packets determine the",
+  "s": 2.08,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-16": {
+  "hyde": "Event sourcing is a software architecture pattern in which the state of a system is derived by storing all events that have occurred since the system began, rather than storing only the current state. Each event—such as a user action, data change, or external trigger—is recorded in chronological order as an immutable log. To reconstruct the current state, the system replays the sequence of events from the beginning. This approach enables auditability, temporal queries, and the ability to rebuild state at any point in time. Advantages include strong consistency guarantees, complete historical traceability, support for debugging and compliance, and scalability through event-driven processing. Disadvantages include increased complexity in event schema evolution, higher storage requirements, longer replay times for large event streams, and the need for robust event versioning and read‑model maintenance.",
+  "s": 1.572,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-17": {
+  "hyde": "A combined view in architecture documentation is a single view that integrates information from multiple perspectives or views to present a unified representation of a system’s relevant aspects. A hybrid style combines elements from multiple architectural styles (e.g., procedural and object-oriented approaches) in a cohesive manner, typically by adopting core principles of each style where appropriate for the system’s needs. An overlay, by contrast, adds supplementary information or annotations to an existing view without altering its fundamental structure or representation. Views should be combined when the goal is to provide a clearer, more complete understanding of the system for a specific audience or purpose—such as improving communication, reducing redundancy, or addressing multiple concerns (e.g., functional behavior, implementation details, and deployment) in a single, manageable view.",
+  "s": 1.507,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-18": {
+  "hyde": "La completitud descriptiva en la documentación de arquitecturas de software se refiere al grado en que la documentación explica completamente las partes relevantes del sistema, sus componentes, sus relaciones, comportamiento y decisiones clave, sin ambigüedades ni omisiones esenciales. Al leer un diagrama, se debe verificar que todas las entidades principales (por ejemplo, módulos, servicios, interfaces) estén representadas con nombres claros, y que las relaciones (por ejemplo, dependencias, comunicaciones) se muestren con precisión y consistencia. Al refinar el diagrama, se corrige cualquier inexactitud, se eliminan elementos irrelevantes, se añaden detalles necesarios para la comprensión (por ejemplo, límites, flujos críticos), se asegura la coherencia con la descripción textual y se actualiza según cambios detectados. El objetivo es que el diagrama y la documentación juntos ofrezcan una visión completa, clara y verific",
+  "s": 2.116,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-19": {
+  "hyde": "Hexagonal architecture, also known as ports and adapters architecture, is a design approach that structures software around a core business logic (the hexagon) with clearly defined interfaces—called ports—through which external elements interact. Adapters connect external systems, frameworks, or tools to these ports without the core depending on them. The goal is to keep the internal domain logic independent of external concerns such as databases, user interfaces, or third‑party services. This separation solves the problem of tight coupling between business rules and technical details, making the system easier to test, modify, and extend while preserving stability of the core functionality.",
+  "s": 1.206,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-20": {
+  "hyde": "Variabilidad en una arquitectura de software se refiere a la capacidad de incluir o excluir componentes, módulos o comportamientos según condiciones predefinidas (por ejemplo, configuraciones, entornos o requisitos específicos). Por ejemplo, un módulo de autenticación puede estar activo o desactivado basándose en el tipo de usuario. Dinamismo se refiere a la capacidad de cambiar estructura, comportamiento o estado durante la ejecución en respuesta a eventos en tiempo real, sin requerir reconfiguración previa (por ejemplo, ajustes de carga, respuestas a fallos o adaptaciones a nuevas entradas). En la documentación, para la variabilidad se deben describir las condiciones bajo las cuales cada elemento es incluido o excluido, las opciones configurables y los efectos esperados de cada combinación. Para el dinamismo, se deben describir los mecanismos de cambio (por ejemplo, puntos de inserción, reglas de ajuste), los eventos que des",
+  "s": 2.083,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-21": {
+  "hyde": "There are no universally agreed‑upon “seven rules” for sound software architecture documentation; the field does not define a fixed set of seven items. Good documentation should be concise, purpose‑driven, audience‑aware, up‑to‑date, traceable to requirements, reviewed, and stored with accessible formats. Conciseness avoids overload; purpose‑driven content ensures relevance; audience awareness tailors detail level; up‑to‑date information reflects current design; traceability links docs to requirements for verification; review catches errors and omissions; accessible formats support usability. These principles collectively improve understanding, reduce errors, aid maintenance, and support informed decision‑making.",
+  "s": 1.319,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-22": {
+  "hyde": "El patrón Saga es un enfoque para gestionar transacciones distribuidas en sistemas donde no se puede usar una única transacción atómica. Cada paso de una saga es una operación local que puede ser revertida mediante una compensación si posteriormente ocurre un error. Una saga coreografiada coordina los pasos mediante señales distribuidas: cada componente decide independientemente qué paso siguiente ejecutar basándose en el resultado del paso anterior, sin un punto central que supervise el flujo. Una saga orquestada utiliza un orquestador central (un componente o servicio) que dirige explícitamente el orden de los pasos, invoca los servicios y gestiona las compensaciones en caso de fallo. La diferencia clave es que en la coreografía el flujo se coordina implícitamente entre los servicios, mientras que en la orquestación un componente central controla explícitamente el proceso y las respuestas a errores.",
+  "s": 1.945,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-23": {
+  "hyde": "Statecharts are a formal graphical modeling language that extend finite-state machines by adding hierarchical states, transitions, and concurrency constructs. They allow representation of complex dynamic behavior through states that can contain substates, transitions that may be conditional or triggered by events, and parallelism among states or transitions. Statecharts are useful for documenting the behavior of architectural elements because they provide a clear, concise, and mathematically sound way to specify how components transition between modes, respond to inputs, and interact over time. This improves understanding, facilitates verification, supports communication among stakeholders, and aids in early detection of inconsistencies or missing behaviors in the system’s design.",
+  "s": 1.278,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-24": {
+  "hyde": "Los mapes de casos de uso (use-case maps) son representaciones gráficas estructuradas que describen los flujos de interacción entre actores externos y los elementos funcionales de un sistema, mostrando secuencias, decisiones, bucles y condiciones bajo las cuales se ejecutan los casos de uso. Sirven para documentar el comportamiento del sistema desde la perspectiva de los usuarios o partes interesadas, mostrando cómo los casos de uso se activan, se combinan y se modulan en diferentes situaciones. Ayudan a identificar requisitos funcionales, aclarar escenarios de uso, detectar dependencias y ambiguidades, y facilitan la comunicación entre desarrolladores, testers y stakeholders. Son útiles en la fase de diseño y validación temprana de una arquitectura, permitiendo verificar que el sistema responde adecuadamente a situaciones reales de uso.",
+  "s": 1.877,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-25": {
+  "hyde": "The Backends for Frontends (BFF) pattern is a design approach in which a dedicated backend service is created specifically to serve the needs of a particular frontend client or set of clients, rather than exposing a single general‑purpose API to all consumers. The BFF aggregates data from one or more back‑end systems, transforms it to match the frontend’s requirements (e.g., UI‑focused data shapes, reduced payloads, appropriate caching), and handles client‑specific concerns such as authentication flow, presentation logic, and performance optimizations. It should be used when the frontend has distinct needs—such as different data views, varying latency or bandwidth constraints, or specialized interaction patterns—that would make a single general‑purpose API inefficient, overly complex, or difficult to evolve for all clients; otherwise, a simpler shared API may be preferable.",
+  "s": 1.653,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-26": {
+  "hyde": "A service mesh is a dedicated infrastructure layer for handling service-to-service communication in a microservices architecture. It typically uses sidecar proxies—small network proxies deployed alongside each service instance—that intercept, route, secure, and monitor traffic between services. The sidecars implement protocols such as mutual TLS, retries, timeouts, circuit breaking, and observability features without requiring code changes in the services themselves. The mesh centralizes policy enforcement, configuration, and monitoring through a control plane, while sidecars handle low‑latency, per‑connection decisions. This architecture resolves common microservices problems including network reliability (retry logic, timeouts), security (encrypted, authenticated traffic), traffic management (canary releases, traffic splitting), observability (distributed tracing, metrics), and operational complexity (centralized policy instead of per‑service code). It reduces burden on application developers and improves resilience, security, and visibility across the system.",
+  "s": 1.751,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-27": {
+  "hyde": "Architecture Description Languages (ADLs) are formal languages designed to specify, represent, and manipulate software architecture descriptions. They provide standardized syntax and semantics for defining components, interfaces, dependencies, and other architectural elements, often supporting visualization, analysis, and transformation. ADLs offer precision, consistency, and tool support for documenting architectural decisions, facilitating communication among stakeholders, and enabling automated reasoning about properties such as correctness, performance, or modifiability. However, ADLs have limits: they may not capture informal aspects like team dynamics, implementation tacit knowledge, or emergent behavior; their formal rigor can be overly restrictive for rapidly evolving systems; and widespread adoption is limited by learning curves, lack of interoperability, and insufficient modeling of runtime or operational contexts. Thus, ADLs are useful for structured, well-defined aspects of architecture but complement rather than fully replace natural language or diagram-based descriptions for broader contextual understanding.",
+  "s": 1.818,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-28": {
+  "hyde": "In the Siemens Four Views approach, each view addresses a specific aspect of software architecture: the logical view describes structure and behavior of components and their interactions; the physical view shows deployment of components on hardware and network topology; the development view outlines team organization, repository layout, and build processes; and the operational view covers runtime concerns such as monitoring, fault handling, and service interfaces. Global analysis evaluates consistency, quality attributes, and architectural decisions across all views, ensuring alignment with business goals and non‑functional requirements. Views are documented using viewtypes (logical, physical, development, operational) and styles (e.g., component diagram, deployment diagram, team structure chart, runtime flow diagram), which prescribe notation, level of detail, and visual conventions for each view. This standardized use of viewtypes and styles ensures clarity, traceability, and comparability across documentation.",
+  "s": 1.679,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-29": {
+  "hyde": "An architectural fitness function in evolutionary architecture is a quantitative metric used to evaluate how well a software architecture meets predefined quality goals, such as performance, scalability, maintainability, or compliance with domain constraints. It assigns a fitness score—typically lower is better or higher is better—based on measurable attributes of the architecture (e.g., number of components, coupling degree, response time, fault tolerance). In practice, the fitness function guides automated evolutionary processes: architecture variants are generated, the function computes their scores, and variants with higher fitness (or lower penalty) are selected for refinement, mutation, or recombination. Engineers use it to explore trade-offs, detect regressions, and converge toward architectures that satisfy requirements while avoiding over-optimization. The function must be precise, fast to evaluate, and aligned with business or technical goals to ensure practical utility.",
+  "s": 1.608,
+  "modelo": "granite4.2:8b-q4_K_M"
+ },
+ "D-T1-30": {
+  "hyde": "La arquitectura de microservicios es un estilo de diseño de software en el que una aplicación se construye como un conjunto de servicios independientes, cada uno que realiza una funcionalidad específica y se comunica con otros mediante interfaces bien definidas, típicamente a través de APIs REST, gRPC o mensajería. Cada microservicio suele tener su propio código, base de datos, ciclo de vida y capacidad de escalamiento independientes. Las características que la definen incluyen la descentralización (por ejemplo, decisiones técnicas locales), la autonomía (cada servicio puede ser desarrollado, desplegado y escalado por separado), la coherencia de dominio (los servicios reflejan límites de dominio claros), el uso de tecnologías heterogéneas cuando sea necesario y la comunicación asíncrona o sincrónica mediante APIs. Los principales compromisos frente a un monolito incluyen mayor complejidad operativa (por ejemplo, gestión de múltiples",
+  "s": 2.066,
+  "modelo": "granite4.2:8b-q4_K_M"
+ }
+}

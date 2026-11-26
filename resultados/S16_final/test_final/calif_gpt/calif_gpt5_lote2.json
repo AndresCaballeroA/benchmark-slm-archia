@@ -1,0 +1,184 @@
+[
+ {
+  "id_ciego": "X027",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Definición y casos de uso del patrón Factory correctos con ejemplos claros y beneficios; faltó mencionar explícitamente trade-offs, por eso la viabilidad no es máxima."
+ },
+ {
+  "id_ciego": "X028",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Explica fielmente desde el contexto que la táctica reduce latencia particionando y ejecutando en paralelo con consolidación, detalla condiciones y tradeoffs, y responde directo a lo pedido sin atribuciones indebidas."
+ },
+ {
+  "id_ciego": "X029",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Responde fielmente al contexto de SSA: nombra los tres enfoques y explica el trade-off riesgo vs costo con los matices de big bang vs paralelo/etapas, sin atribuciones erróneas."
+ },
+ {
+  "id_ciego": "X030",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "Reconoce adecuadamente ES/CQRS para auditoría y lecturas, limita su alcance a ledger evitando sobreingeniería, advierte consistencia eventual y estrategias de mitigación, evalúa complejidad para 4 devs con opciones más simples y PoC, y descarta saga para notificaciones proponiendo outbox y mediciones previas."
+ },
+ {
+  "id_ciego": "X031",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Análisis acertado y técnicamente sólido que propone réplicas de lectura, mantener consultas del cajero síncronas y metas medibles; muy aplicable y concreto, aunque no detalla explícitamente la estrategia de fallos en procesos asíncronos, por lo que la alineación es casi completa."
+ },
+ {
+  "id_ciego": "X032",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "La respuesta no aporta definición ni detalles de ADD 3.0, carece de contenido aplicable y no cubre ningún punto clave solicitado."
+ },
+ {
+  "id_ciego": "X033",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Propone microservicios, CI/CD y feature toggles, que no abordan la modificabilidad en desarrollo del caso (aislar reglas y proveedores), omiten interfaz/adaptador y binding tardío, e incluso el ranking no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X034",
+  "correccion": 0,
+  "viabilidad": 0,
+  "alineacion": 0,
+  "justificacion": "No reconoce ADD 3.0 como Attribute-Driven Design y responde con ambigüedad fuera de arquitectura, sin contenido aplicable ni cubrir los puntos clave."
+ },
+ {
+  "id_ciego": "X035",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "La respuesta es teóricamente sólida, ofrece un plan accionable con costos/compromisos y cubre todos los puntos clave (SLAs, asíncrono selectivo, contención OLTP/OLAP, crítica a abstracción genérica, límites del scale-up y validación con pruebas de carga)."
+ },
+ {
+  "id_ciego": "X036",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce la falta de contexto y ofrece una explicación general correcta pero imprecisa (confunde con active-active para escalado), es aplicable de forma genérica, y apenas cubre un punto clave sin detallar sincronización, conmutación en milisegundos ni costos/contrastes."
+ },
+ {
+  "id_ciego": "X037",
+  "correccion": 4,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Correcta en lo dicho y fiel al contexto, pero incompleta: solo lista 2 de 6 partes y no explica medida de respuesta ni ambiente/artifact, por lo que aporta poco y cubre casi ninguno de los puntos clave."
+ },
+ {
+  "id_ciego": "X038",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 1,
+  "justificacion": "Correcta en lo dicho y con ejemplo aplicable, pero no menciona separación creación/uso, ni Factory Method vs Abstract Factory ni beneficios/compromisos, cubriendo solo el caso de selección en runtime y un ejemplo."
+ },
+ {
+  "id_ciego": "X039",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición y caracterización de los tres viewtypes son correctas, pero carece de ejemplos concretos y no explica la relación viewtype–estilo–vista, por lo que la aplicabilidad y la cobertura de puntos clave quedan incompletas."
+ },
+ {
+  "id_ciego": "X040",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Es fiel al contexto en elementos y usos para performance y confiabilidad, pero omite la relación principal “allocated to” y las relaciones dinámicas, y la respuesta es algo genérica en su aplicabilidad."
+ },
+ {
+  "id_ciego": "X041",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Propone tres tácticas plausibles con trade-offs y detección en <1 min y trazabilidad, pero sobrestima el efecto de blacklist/rate limiting y omite una táctica explícita de autenticación/autorización para sostener el 100% de rechazo."
+ },
+ {
+  "id_ciego": "X042",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 1,
+  "justificacion": "Reconoce correctamente que no hay contexto para sostener la respuesta, pero no aporta contenido útil ni cubre los puntos clave salvo evitar inventar citas."
+ },
+ {
+  "id_ciego": "X043",
+  "correccion": 5,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición y partes correctas con buen uso y distinción general/concreto, pero el ejemplo dado es genérico y sin métrica cuantitativa, lo que limita aplicabilidad y deja un punto clave sin cubrir."
+ },
+ {
+  "id_ciego": "X044",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "La respuesta es razonablemente correcta y propone una migración por fases con acciones concretas, pero omite aspectos clave como la necesidad de replicas y redundancia del dato para disponibilidad y no distingue explícitamente que hexagonal no aporta disponibilidad, cubriendo solo parcialmente los puntos clave."
+ },
+ {
+  "id_ciego": "X045",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 3,
+  "justificacion": "La respuesta es técnicamente correcta y con ejemplos concretos de uso y herramientas, pero no menciona la interfaz/sustituto del patrón ni el vínculo con la táctica de intermediario ni los trade-offs, cubriendo solo parte de los puntos clave."
+ },
+ {
+  "id_ciego": "X046",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "La respuesta es teóricamente sólida y práctica con plan por fases, costos, riesgos y mitigaciones, y cubre casi todos los puntos clave (escenarios medibles, evitar big bang, habilidades y costes, data/latencia), aunque no explicita claramente la necesidad de instancias sin estado y la eliminación del SPOF en la base de datos."
+ },
+ {
+  "id_ciego": "X047",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Respuesta conceptualmente correcta y ubicada en ATAM con priorización adecuada, pero no menciona explícitamente la raíz ‘utilidad’ y el ejemplo carece de métricas operables, quedando algo genérico para aplicar."
+ },
+ {
+  "id_ciego": "X048",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Reconoce riesgos del big bang y falta de rollback, pero afirma erróneamente que la ventana es de baja disrupción, ofrece recomendaciones genéricas sin costos ni ensayos detallados y cubre solo parcialmente los puntos clave como ventana previa a matrículas, ETL/reconciliación y plan de reversa con sistema en solo lectura."
+ },
+ {
+  "id_ciego": "X049",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Definición mayormente correcta con ejemplos útiles (Nginx, caché), pero omite la misma interfaz, no vincula la táctica de intermediario ni costos, y el ejemplo de “DNS proxy del navegador” es impreciso."
+ },
+ {
+  "id_ciego": "X050",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Reconoce la falta de contexto y no atribuye al corpus, ofrece una explicación mayormente correcta de redundancia activa, útil y directa, pero omite el detalle de entradas paralelas/estado sincronizado y el tiempo de conmutación en milisegundos."
+ },
+ {
+  "id_ciego": "X051",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Propone tres tácticas arquitectónicas correctas y aplicables (autenticación/autorización, gateway con auditoría, y detección/alerta ≤1 min) con costos y riesgos, pero la alineación falla levemente porque el ranking no es consistente con las probabilidades (0.98 quedó con rank 2)."
+ },
+ {
+  "id_ciego": "X052",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 5,
+  "justificacion": "La respuesta reproduce fielmente las tres estrategias y el tradeoff riesgo vs costo según Rozanski y Woods, es directa y suficiente para la consulta, y cubre todos los puntos clave indicados."
+ }
+]

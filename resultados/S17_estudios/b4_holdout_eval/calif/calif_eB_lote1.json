@@ -1,0 +1,198 @@
+[
+ {
+  "id_ciego": "X001",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Definición, composición por fragmentos, iframes, shell y Web Components y ejemplo correctos, pero omite por completo los compromisos que pide la pregunta."
+ },
+ {
+  "id_ciego": "X002",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Desacopla con colas pero no propone idempotencia ni manejo de reversos; limitar la tasa es inadecuado y el monitoreo no equivale a conciliación con la pasarela."
+ },
+ {
+  "id_ciego": "X003",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Critica bien el escenario no representativo y la extrapolación lineal y pide metas por percentil, pero descarta el modelado de desempeño en lugar de combinarlo con las pruebas."
+ },
+ {
+  "id_ciego": "X004",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Fiel en cuándo se necesita el modelo, notación y actividades, pero afirma dos veces que el ítem del checklist no está en el contexto cuando sí está, enumera solo un elemento de lo que debe explicar y no da ejemplo."
+ },
+ {
+  "id_ciego": "X005",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce que el contexto no trata sharding ni hashing consistente y no atribuye recomendaciones a los autores; no ofrece conocimiento general marcado como tal."
+ },
+ {
+  "id_ciego": "X006",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Señala la falta de justificación de decisiones y la necesidad de interfaces para contratistas, pero no explica que el diagrama de clases omite vistas C&C y de despliegue ni critica la falta de leyenda; varias sugerencias son irrelevantes."
+ },
+ {
+  "id_ciego": "X007",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre autenticación y alerta al operador con compromisos como falsas alarmas, pero no da mecanismo contra repetición, usa canales redundantes en vez de modo local seguro y el rango contradice las probabilidades."
+ },
+ {
+  "id_ciego": "X008",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Explica bien la especialización de depende de en envía datos a, pero usa citas que no sostienen lo afirmado, afirma sin matiz que se sabe qué módulos interactúan y omite lo estático y lo que no se puede saber."
+ },
+ {
+  "id_ciego": "X009",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "No diagnostica el interbloqueo por orden inverso de adquisición ni propone orden fijo; los semáforos no evitan el interbloqueo y el rango no es coherente con las probabilidades; solo la prioridad del paro de emergencia acierta."
+ },
+ {
+  "id_ciego": "X010",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 2,
+  "justificacion": "Define bien el componente C&C con puertos y presencia en ejecución, pero presenta el componente UML como una clase, no menciona limitaciones de UML y la noción de CBSE queda incompleta."
+ },
+ {
+  "id_ciego": "X011",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Reconoce que no se recuperó contexto relevante y no inventa recomendaciones ni citas de los autores."
+ },
+ {
+  "id_ciego": "X012",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Define correctamente repositorios y accesores y menciona servicios y análisis del repositorio, pero no responde si el sistema es de datos compartidos, tres niveles o cliente servidor ni propone documentarlo como híbrido."
+ },
+ {
+  "id_ciego": "X013",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Tácticas de disponibilidad pertinentes (redundancia, buffer local, detección) con rangos coherentes y compromisos de costo y falsas alertas, pero sin deduplicación al recuperar ni validación local de etiquetas."
+ },
+ {
+  "id_ciego": "X014",
+  "correccion": 4,
+  "viabilidad": 4,
+  "alineacion": 5,
+  "justificacion": "Cubre idempotencia, desacople con cola y conciliación periódica con compromisos explícitos; imprecisión al sugerir un UUID generado al recibir, que no deduplica reintentos, y verificación no atómica."
+ },
+ {
+  "id_ciego": "X015",
+  "correccion": 3,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Responde que sí es dinámica con una definición imprecisa, sin distinguir variabilidad, sin formas de cambio y sin explicar cómo documentar el caso."
+ },
+ {
+  "id_ciego": "X016",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 2,
+  "justificacion": "Definición y ejemplo correctos con equipos independientes, pero no describe enfoques de composición ni menciona compromisos."
+ },
+ {
+  "id_ciego": "X017",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 1,
+  "justificacion": "Reduce las responsabilidades a funciones de interfaz de usuario y no explica que los requisitos son del sistema, el reparto entre módulos ni la trazabilidad."
+ },
+ {
+  "id_ciego": "X018",
+  "correccion": 5,
+  "viabilidad": 4,
+  "alineacion": 3,
+  "justificacion": "Fiel al contexto en la definición y el alcance del modelo de estados, pero los elementos básicos se limitan a estados y transiciones y omite actividades, notación y relación con la confiabilidad."
+ },
+ {
+  "id_ciego": "X019",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Critica las conexiones por llamada y propone pools y agrupar reglas considerando el equipo, pero no identifica el cuello de botella de Tarifas y afirma que la propuesta favorece el desempeño."
+ },
+ {
+  "id_ciego": "X020",
+  "correccion": 3,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Señala falta de experiencia, contratistas y herramientas y propone prototipo en la pila Java, pero calcula mal la carga como miles de actualizaciones, llama propietaria a Erlang y no concluye que la carga es modesta."
+ },
+ {
+  "id_ciego": "X021",
+  "correccion": 2,
+  "viabilidad": 4,
+  "alineacion": 4,
+  "justificacion": "Explica bien configuración en variables de entorno y servicios de respaldo con ejemplo concreto, pero la lista de factores es errónea y el factor de procesos omite que deben ser sin estado y sin compartir nada."
+ },
+ {
+  "id_ciego": "X022",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 4,
+  "justificacion": "Cubre cola asíncrona, limitación de tasa, priorización de alarmas y escalamiento con compromisos, pero aplica mal el circuit breaker y rechazar lecturas contradice que ninguna se pierda."
+ },
+ {
+  "id_ciego": "X023",
+  "correccion": 5,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Tácticas precisas y concretas de detección por heartbeat en 3 s, operación autónoma con buffer durable y reenvío idempotente, con compromisos explícitos; el rango no es coherente con las probabilidades."
+ },
+ {
+  "id_ciego": "X024",
+  "correccion": 4,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Cubre operación local, buffer persistente y reconciliación idempotente con identificadores únicos, pero no incluye detección en 3 s y el rango contradice las probabilidades."
+ },
+ {
+  "id_ciego": "X025",
+  "correccion": 2,
+  "viabilidad": 2,
+  "alineacion": 2,
+  "justificacion": "Concluye que el memorando no constituye explícitamente una vista de implementación pese a que el contexto respalda la asignación por convención de nombres; ventajas genéricas y desventajas poco pertinentes."
+ },
+ {
+  "id_ciego": "X026",
+  "correccion": 2,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Advierte la complejidad para un equipo sin experiencia y sugiere certificados con sello de tiempo, pero no ve el conflicto entre datos personales inmutables y la corrección, y afirma que contratos inteligentes corregirían diplomas inmutables."
+ },
+ {
+  "id_ciego": "X027",
+  "correccion": 3,
+  "viabilidad": 3,
+  "alineacion": 3,
+  "justificacion": "Identifica restricciones físicas, energía, red supuesta y la falta de piloto, pero no critica dejar modelos y controladores a compras tras el software y afirma que réplicas locales mejoran la privacidad."
+ },
+ {
+  "id_ciego": "X028",
+  "correccion": 4,
+  "viabilidad": 5,
+  "alineacion": 4,
+  "justificacion": "Análisis concreto de conexiones, cadena de llamadas, tamaño del equipo y reagrupación en pocos servicios o motor de reglas con validación por carga, pero elogia Tarifas como fuente única sin señalarlo como cuello de botella."
+ }
+]
